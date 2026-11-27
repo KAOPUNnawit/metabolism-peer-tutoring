@@ -39,6 +39,11 @@ CVS.add({
       ],
       a: 0,
       ex: "PEST sequences (Pro-Glu-Ser-Thr) and destabilizing N-terminal residues (Arg, Asp, Leu, Lys, Phe) mark proteins for rapid ubiquitin-proteasome degradation. (K48 is on ubiquitin itself, not the target protein; Met at N-terminus gives slow degradation.)" },
+    { t: "q", id: "A28", src: "AC82 draft", core: false, keep: true,
+      q: "การทำลาย polyubiquitin bind protein เกิดโดยเอนไซม์ใด <span class=\"muted\">(Degradation of a polyubiquitin-bound protein is carried out by which enzyme/complex?)</span>",
+      o: ["E1", "E2", "E3", "Proteasome", "Lysine 48"],
+      a: 3,
+      ex: "E1, E2, and E3 sequentially tag the target protein with a Lys48-linked polyubiquitin chain, and the 26S proteasome actually degrades the polyubiquitinated protein into short peptides." },
 
     { t: "c", id: "A-C2", title: "α-Amino Group Removal: Transamination & Glutamate Dehydrogenase", src: "Amino slides p.25–35",
       html: CVS.fig("a-gdh", "Oxidative deamination in liver mitochondria and its energy-state regulation", "amino", 35) },

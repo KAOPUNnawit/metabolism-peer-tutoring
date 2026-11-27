@@ -69,6 +69,30 @@ CVS.add({
       q: "Biotin (B7) serves as a CO₂ carrier for acetyl-CoA carboxylase, pyruvate carboxylase, and propionyl-CoA carboxylase, and raw egg-white avidin binds biotin tightly to induce deficiency.",
       a: true,
       ex: "True. Meanwhile, B6 (PLP) is required for transamination (ALT/AST), ALA synthase (heme → sideroblastic anemia if low), and glutamate decarboxylase (GABA → seizures if low)." },
+    { t: "q", id: "W13", src: "AC82 draft", core: false, keep: true,
+      q: "acylCoA <span class=\"muted\">(Which water-soluble vitamin is an essential structural component of Coenzyme A / acyl-CoA?)</span>",
+      o: [
+        "Vitamin B5 (pantothenic acid)",
+        "Vitamin B1 (thiamine)",
+        "Vitamin B2 (riboflavin)",
+        "Vitamin B6 (pyridoxine)",
+        "Vitamin B7 (biotin)"
+      ],
+      a: 0,
+      flag: "AC82 draft only recalled the prompt keyword ('acylCoA' → key: B5); distractors B1/B2/B6/B7 were added for practice.",
+      ex: "Pantothenic acid (vitamin B5) is required to build Coenzyme A (forming acetyl-CoA and fatty acyl-CoA) as well as acyl carrier protein (ACP)." },
+    { t: "q", id: "W14", src: "AC82 draft", core: true, keep: true,
+      q: "รูปชี้จาก Pyruvate ไป Lactate, Oxaloacetate, Acetyl CoA, … คนไข้กินไข่ขาว 12 ฟองบ่อย ขัด pathway ไหน <span class=\"muted\">(A patient frequently eats 12 raw egg whites; which pyruvate-conversion pathway is blocked?)</span>",
+      o: [
+        "Pyruvate → Oxaloacetate (pyruvate carboxylase)",
+        "Pyruvate → Lactate (lactate dehydrogenase)",
+        "Pyruvate → Acetyl-CoA (PDH complex)",
+        "Pyruvate → Alanine (ALT)",
+        "Pyruvate → Ethanol (pyruvate decarboxylase)"
+      ],
+      a: 0,
+      flag: "AC82 draft recalled a pyruvate branch diagram with A–E arrows ('อันที่ชี้ไป OAA'); choices are written out as the named arrows.",
+      ex: "Raw egg whites contain avidin, which binds biotin (vitamin B7) tightly and blocks its absorption. Among pyruvate's fates, pyruvate → oxaloacetate (pyruvate carboxylase) is biotin-dependent (PDH uses B1/B2/B3/B5/lipoate, ALT uses B6, and LDH uses NADH)." },
 
     { t: "c", id: "W-C5", title: "Folate (B9) & Vitamin B12 Absorption and Biochemical Roles", src: "Water-soluble vit slides p.53–71",
       html: CVS.fig("w-folate", "Two-step reduction of B9 to active THF and its pharmacologic blocks", "vitw", 57) +
@@ -104,6 +128,18 @@ CVS.add({
       fig: CVS.fig("w-macro", "Peripheral blood smear from AC80 showing macrocytes and a hypersegmented neutrophil", "ac80", 15),
       flag: "AC80 only recalled the blood smear image ('ให้รูป macrocytic anemia มา · ไม่มีข้อมูลคำถามและตัวเลือก'). Turned into an image-reading Think & Explain item.",
       ans: "The smear shows macrocytic ovalocytes (MCV &gt; 100 fL) and a hypersegmented neutrophil (≥ 6 nuclear lobes) = megaloblastic anemia from impaired DNA synthesis (folate B9 or cobalamin B12 deficiency). Both elevate homocysteine and FIGLU; ONLY B12 deficiency elevates methylmalonic acid (MMA) and causes subacute combined degeneration / peripheral neuropathy." },
+    { t: "q", id: "W15", src: "AC82 draft", core: true, keep: true,
+      q: "รูป megaloblastic anemia บอก homocysteine สูง methylmalonic ปกติ มีอาการ fatigue, dizziness และ palpitation <span class=\"muted\">(Megaloblastic anemia with HIGH homocysteine, NORMAL methylmalonic acid, fatigue, dizziness, and palpitation — which vitamin is deficient?)</span>",
+      o: [
+        "Folate (vitamin B9)",
+        "Cobalamin (vitamin B12)",
+        "Pyridoxine (vitamin B6)",
+        "Thiamine (vitamin B1)",
+        "Ascorbic acid (vitamin C)"
+      ],
+      a: 0,
+      flag: "Recall note (DRAFT KEY CONFLICT): The raw AC82 draft table wrote 'cobalamin' in the answer column, which contradicts the recalled lab ('methylmalonic ปกติ' = normal MMA). Per Water-soluble vit slides p.68–69, ONLY B12 deficiency elevates MMA (methylmalonyl-CoA mutase); megaloblastic anemia with HIGH homocysteine + NORMAL MMA is Folate (B9) deficiency. Distractors B6/B1/C were added since the draft only listed 'folate, cobalamin, …'.",
+      ex: "Both folate (B9) and cobalamin (B12) deficiencies cause megaloblastic anemia with high homocysteine, but ONLY B12 deficiency raises methylmalonic acid (MMA). Normal MMA + high homocysteine identifies Folate (B9) deficiency." },
 
     { t: "c", id: "W-C7", title: "Vitamin C (Ascorbic Acid): Collagen Hydroxylation & Scurvy", src: "Water-soluble vit slides p.77–83",
       html: CVS.fig("w-scurvy", "Scorbutic gingivitis (swollen, bleeding gums) in Vitamin C deficiency", "vitw", 80) },
@@ -116,6 +152,17 @@ CVS.add({
       q: "A 25-year-old patient presents with coiled hair, thickened skin, and edema in the gum. Which vitamin deficiency is most likely responsible for these clinical findings?",
       o: ["Ascorbic acid", "Thiamine", "Biotin", "Folate", "Cobalamin"],
       a: 0,
-      ex: "Corkscrew/coiled hairs, hyperkeratosis/thickened skin, and gingival swelling/bleeding are classic collagen-synthesis defects in scurvy (ascorbic acid / vitamin C deficiency)." }
+      ex: "Corkscrew/coiled hairs, hyperkeratosis/thickened skin, and gingival swelling/bleeding are classic collagen-synthesis defects in scurvy (ascorbic acid / vitamin C deficiency)." },
+    { t: "q", id: "W16", src: "AC82 draft", core: true, keep: true,
+      q: "scurvy แล้วถามว่าขั้นตอนไหนผิดปกติ <span class=\"muted\">(In a patient with scurvy / vitamin C deficiency, which metabolic reaction is impaired?)</span>",
+      o: [
+        "Propionyl-CoA → acetyl-CoA",
+        "Dopamine → adrenaline (via noradrenaline)",
+        "Homocysteine → cysteine",
+        "Pyruvate → oxaloacetate"
+      ],
+      a: 1,
+      flag: "AC82 draft recalled choices 1–3 without filling an answer key; choice 4 was added for practice. Vitamin C (ascorbic acid) is a required hydrogen donor for dopamine β-monooxygenase in catecholamine synthesis (Dopamine → Noradrenaline → Adrenaline, boxed in red on Water-soluble vit slide p.78).",
+      ex: "In addition to proline/lysine hydroxylation in collagen, Vitamin C serves as a required reducing cofactor for dopamine β-monooxygenase (Dopamine → Noradrenaline → Adrenaline, Water-soluble vit slide p.78). Propionyl-CoA carboxylation needs biotin (B7), and homocysteine → cysteine needs B6 (PLP)." }
   ]
 });

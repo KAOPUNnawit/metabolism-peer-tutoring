@@ -438,7 +438,7 @@ S_('W-C6', [
   '@flow:anemia'
 ]);
 S_('W-C7', [
-  '- {{Ascorbic acid}} (fresh citrus/vegetables; heat-labile): cofactor for proline/lysine {{hydroxylation}} in collagen + antioxidant + enhances Fe²⁺ absorption',
+  '- {{Ascorbic acid}} (fresh citrus/vegetables; heat-labile): cofactor for proline/lysine {{hydroxylation}} in collagen + catecholamine synthesis (dopamine → noradrenaline/adrenaline) + antioxidant + enhances Fe²⁺ absorption',
   '- Risks: elderly, alcoholism, IV drug use, {{smokers}}, chronic aspirin (blocks platelet uptake)',
   '> Deficiency = {{scurvy}}: swollen bleeding gums (scorbutic gingivitis), loose teeth, easy bruising, {{perifollicular}} petechiae, {{corkscrew}} hairs, non-healing wounds',
   '! Megadose (&gt; 2–9 g/d) degrades to dicarboxylic acid → risk of calcium {{oxalate}} kidney stones'

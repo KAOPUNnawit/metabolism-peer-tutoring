@@ -67,6 +67,17 @@ CVS.add({
       ],
       a: 3,
       ex: "Elevated VLCFAs (&gt; C22) indicate peroxisomal dysfunction (Zellweger syndrome). In addition to VLCFA β-oxidation (and plasmalogen synthesis), peroxisomes complete bile acid synthesis from cholesterol." },
+    { t: "q", id: "O12", src: "AC82 draft", core: true, keep: true,
+      q: "A 1-year-old infant presents with profound muscle weakness, seizures, and facial deformity, and laboratory testing reveals dangerously elevated very-long-chain fatty acids. Which organelle function is absent or found at low levels?",
+      o: [
+        "Mitochondria",
+        "Peroxisome",
+        "Smooth endoplasmic reticulum",
+        "Lysosome",
+        "Nucleus"
+      ],
+      a: 1,
+      ex: "Zellweger (cerebrohepatorenal) syndrome is caused by absent/defective peroxisomes: very-long-chain fatty acids (&gt; C22) cannot undergo initial peroxisomal β-oxidation and accumulate dangerously, causing profound hypotonia, seizures, and craniofacial dysmorphism." },
     { t: "q", id: "O6", src: "AC80", core: false, keep: true,
       q: "According to the figure, the affected individual has a condition caused by an enzyme deficiency. Which metabolic pathway could be inhibited?",
       o: [

@@ -184,6 +184,8 @@ window.THAI_Q = {
   "I7": ["<b>ตอบ A</b>: Uncoupler (DNP, FCCP, thermogenin) ทำลายความต่างศักย์โปรตอน (proton gradient) ระหว่าง intermembrane space กับ matrix", "ผลคือ ETC ยังเดินและใช้ O₂ มากขึ้น แต่ไม่เกิด chemiosmosis สร้าง ATP พลังงานจึงออกเป็นความร้อน"],
   "I8": ["<b>ตอบ E (ตามเฉลย PS81)</b>: Cyanide ยับยั้ง Complex IV ทำให้การส่ง 4 e⁻ ให้ O₂ เสียการควบคุม เกิดการสะสมของ ROS ทำลายเยื่อหุ้มเซลล์", "หมายเหตุ: ทางชีวเคมี ช้อยส์ A (O₂ consumption ลดลง) และ B (glycolysis เพิ่มชดเชย) ก็เกิดขึ้นจริงในพิษไซยาไนด์เช่นกัน"],
   "I9": ["Oligomycin อุดช่องโปรตอน F₀ ของ ATP synthase ทำให้สร้าง ATP ไม่ได้และกดการใช้ O₂ ตามไปด้วย (จนกว่าจะเติม uncoupler)", "Rotenone บล็อก I · Antimycin A บล็อก III · DNP เป็น uncoupler"],
+  "I10": ["<b>ตอบ A (Decrease temperature)</b>: จาก ΔG = ΔH − TΔS เมื่อทั้ง ΔH &lt; 0 และ ΔS &lt; 0 พจน์ −TΔS จะเป็นบวก → ต้อง<b>ลดอุณหภูมิ (T)</b> เพื่อลดพจน์บวกให้ ΔG &lt; 0"],
+  "I11": ["<b>ตอบ B (Lactate dehydrogenase)</b>: เม็ดเลือดแดงไม่มีไมโทคอนเดรีย จึงต้องใช้ <b>LDH</b> เปลี่ยน pyruvate + NADH → lactate + NAD⁺ เพื่อคืน NAD⁺ ให้ GAPDH เดิน glycolysis ต่อได้"],
 
   /* ---------- C ---------- */
   "C1": ["<b>ตอบ A</b>: D-Glucose และ D-Galactose มีสูตรโครงสร้างต่างกันแค่ตำแหน่งคาร์บอนเดียว (C-4) จึงเป็น C-4 epimer กัน", "Anomer ต่างที่ C-1 (α/β) · Enantiomer คือภาพสะท้อนกระจก (D/L)"],
@@ -202,6 +204,9 @@ window.THAI_Q = {
   "C14": ["<b>ตอบ A</b>: นมแม่มีแลกโตส (กลูโคส + กาแลกโตส) ทารกที่ขาด GALT จึงมีอาการท้องเสียและพิษจาก galactose-1-P และ galactitol"],
   "C15": ["<b>ตอบ A</b>: Fructose ถูกเปลี่ยนเป็น F1P แล้วแตกเป็น DHAP + glyceraldehyde เข้า glycolysis <b>โดยข้าม PFK-1</b> (ด่านควบคุมหลัก)", "เมื่อกินฟรักโทสมากเกิน สารตัวกลางจึงท่วมเกิน aerobic respiration → เปลี่ยนเป็น lactate เกิด lactic acidosis"],
   "C16": ["GLUT2 (Km ~15 mM) อยู่ที่ตับ/β-cell ทำงานเด่นหลังมื้ออาหาร · GLUT4 (Km ~5 mM) อยู่ที่กล้ามเนื้อและไขมัน ตอบสนองต่อ insulin"],
+  "C17": ["<b>ตอบ A (Hyaluronic acid)</b>: Hyaluronic acid เป็นคาร์โบไฮเดรตพอลิเมอร์ (GAG) ที่เชื่อมหน่วยน้ำตาลด้วย <b>glycosidic bond</b>", "Phosphatidylserine = ester bond · Insulin = peptide bond · tRNA = phosphodiester backbone"],
+  "C18": ["<b>ตอบ A (α-1,6)</b>: Glycogen phosphorylase ตัดสายตรง α-1,4 ส่วน <b>glycogen debranching enzyme</b> ตัดพันธะตรงกิ่ง <b>α-1,6</b> เพื่อปล่อย free glucose"],
+  "C19": ["<b>ตอบ C (Facilitated diffusion via GLUT-2)</b>: กลูโคสเข้าฝั่ง apical ผ่าน SGLT1 ร่วมกับ Na⁺ จนในเซลล์สูง แล้วไหลออกฝั่ง basolateral ตามความเข้มข้นแบบ <b>facilitated diffusion (uniport) ผ่าน GLUT2</b>"],
 
   /* ---------- A ---------- */
   "A1": ["<b>ตอบ B</b>: Histidine สร้างไม่พอในเด็กเพราะ gut microbiota ยังไม่พัฒนาเต็มที่ (ผู้ใหญ่ได้จากจุลินทรีย์ลำไส้)", "Arginine ในผู้ใหญ่สร้างจาก urea cycle (ไม่ใช่ gut microbiota)"],
@@ -231,6 +236,7 @@ window.THAI_Q = {
   "A25": ["<b>ตอบ B</b>: ขาดเม็ดสีเมลานินแต่สุขภาพและสมองปกติ ('otherwise healthy') = ผิวเผือก (albinism) จากการขาด <b>Tyrosinase</b>", "ถ้าขาด PAH จะมีอาการทางระบบประสาทของ PKU ร่วมด้วย"],
   "A26": ["<b>ตอบ C</b>: <b>Tyrosine</b> เป็นกรดอะมิโนตั้งต้นของ melanin (ผ่าน tyrosinase → L-DOPA → melanin)"],
   "A27": ["<b>ตอบ A</b>: Creatine สร้างจาก Glycine + Arginine + Methionine · <b>Lysine</b> ไม่เกี่ยว (Lys + Met ใช้สร้าง carnitine)"],
+  "A28": ["<b>ตอบ D (Proteasome)</b>: E1, E2 และ E3 ทำหน้าที่ติดป้าย K48-polyubiquitin ส่วนตัวที่<b>ทำลาย</b>โปรตีนที่ติด polyubiquitin แล้วคือ <b>26S proteasome</b>"],
 
   /* ---------- N ---------- */
   "N1": ["<b>PRPP amidotransferase</b> คือ committed step ของ purine de novo: ถูกกระตุ้นแบบ feed-forward ด้วย PRPP และยับยั้งแบบ feedback ด้วย IMP, AMP, GMP"],
@@ -263,6 +269,7 @@ window.THAI_Q = {
   "L15": ["DM Type 1 ขาดอินซูลิน → HSL สลายไขมัน → ตับสร้าง ketone bodies พุ่ง → <b>DKA</b> (เลือดเป็นกรด, ketonuria, ลมหายใจกลิ่นผลไม้จาก acetone, หายใจ Kussmaul)"],
   "L16": ["<b>ตอบ A</b>: Aspirin ยับยั้ง COX (เพื่อลด TXA₂ กัน MI) ทำให้ arachidonic acid ถูกเบี่ยงไปเข้าทาง <b>leukotriene (5-LOX)</b> แทน → หลอดลมหดเกร็งคล้ายหอบหืด"],
   "L17": ["<b>ตอบ A</b>: เอนไซม์ที่เปลี่ยน arachidonic acid ไปสร้าง cysteinyl leukotrienes (LTC₄/D₄/E₄) จนหลอดลมหดตัวโดยตรงคือ <b>5-Lipoxygenase</b>"],
+  "L18": ["<b>ตอบ A (Signal induction)</b>: Phosphatidylinositol (PI) ถูกเติมฟอสเฟตเป็น PIP₂ แล้วแตกเป็น IP₃ และ DAG เพื่อทำหน้าที่ <b>cell signaling</b>", "DPPC = lung surfactant · TG = energy storage · Cholesterol = steroid precursor / fluidity"],
 
   /* ---------- E ---------- */
   "E1": ["Units = 12% × 100 mL ÷ 1,000 = 1.2 units · ร่างกายกำจัด BAC เฉลี่ย ~15 mg%/ชม. (~1 standard drink/ชม.)"],
@@ -298,6 +305,10 @@ window.THAI_Q = {
   "W10": ["สเมียร์เลือดพบเม็ดเลือดแดงขนาดใหญ่ (macrocytes) และ <b>hypersegmented neutrophil</b> (≥6 lobes) = megaloblastic anemia (ขาด B9 หรือ B12)", "แยกกันด้วย MMA และอาการระบบประสาทซึ่งพบสูง/ผิดปกติเฉพาะใน B12 deficiency"],
   "W11": ["<b>ตอบ A</b>: ฟกช้ำง่าย เหงือกบวม จุดเลือดออกรอบรูขุมขน แผลไม่หาย (กลุ่มเสี่ยง: สูรา/บุหรี่/สูงอายุ) = Scurvy จากขาด <b>Ascorbic acid (Vit C)</b>"],
   "W12": ["<b>ตอบ A</b>: ขนหยิกงอ (coiled/corkscrew hair), ผิวหนา และเหงือกบวม เป็นความผิดปกติของคอลลาเจนจากขาด <b>Ascorbic acid (Vit C)</b>"],
+  "W13": ["<b>ตอบ A (Vitamin B5)</b>: Pantothenic acid (B5) เป็นองค์ประกอบโครงสร้างหลักของ <b>Coenzyme A (acyl-CoA / acetyl-CoA)</b> และ ACP"],
+  "W14": ["<b>ตอบ A (Pyruvate → Oxaloacetate)</b>: ไข่ขาวดิบมี <b>avidin</b> จับ <b>biotin (B7)</b> ทำให้ขาด B7 → บล็อก <b>pyruvate carboxylase</b> (Pyruvate → OAA)", "PDH ใช้ B1/B2/B3/B5/lipoate · ALT ใช้ B6 · LDH ใช้ NADH"],
+  "W15": ["<b>ตอบ A (Folate / B9)</b>: Megaloblastic anemia + homocysteine สูง แต่ <b>methylmalonic acid (MMA) ปกติ</b> = ขาด <b>Folate (B9)</b> ไม่ใช่ B12", "ดู Recall note: ตาราง AC82 draft พิมพ์เฉลยว่า cobalamin ซึ่งขัดกับผล MMA ปกติ (B12 ต้องทำให้ MMA สูงด้วย)"],
+  "W16": ["<b>ตอบ B (Dopamine → adrenaline)</b>: นอกจากไฮดรอกซิเลชันของคอลลาเจนแล้ว วิตามินซียังเป็น hydrogen donor ของ <b>dopamine β-monooxygenase</b> (Dopamine → Noradrenaline → Adrenaline, สไลด์หน้า 78)", "Propionyl-CoA ใช้ B7/B12 · Homocysteine → cysteine ใช้ B6 · Pyruvate → OAA ใช้ B7"],
 
   /* ---------- F ---------- */
   "F1": ["ผักใบเขียวไม่ก่อ steatorrhea · ส่วน Celiac, Cystic fibrosis, Cholestasis, Orlistat และ Mineral oil ล้วนทำให้ดูดซึมไขมันและวิตามิน A, D, E, K ไม่ได้"],
@@ -321,5 +332,6 @@ window.THAI_Q = {
   "O8": ["ขาด G6Pase ปิดทางออกของทั้ง glycogenolysis และ GNG → น้ำตาลต่ำตอนอด, G6P ล้นเข้า glycolysis (lactic acidosis) และไขมัน (hyperlipidemia)", "งด sucrose/fructose/galactose เพราะเข้าเป็น G6P แต่ปล่อยกลูโคสไม่ได้ · กินบ่อย + แป้งข้าวโพดดิบเพื่อปล่อยกลูโคสเข้าเลือดต่อเนื่อง"],
   "O9": ["บล็อก OTC (ขั้น 2) → Carbamoyl-P คั่งรั่วเป็น <b>orotic acid สูงมาก</b>, NH₃ &amp; glutamine สูง, ส่วน citrulline &amp; BUN ต่ำลง"],
   "O10": ["Urine pH ต่ำจาก chronic acidosis ร่วมกับ hyperammonemia · ป้องกันด้วยการจำกัดโปรตีนแต่ให้พลังงานพอ, เสริม Arg/citrulline และให้ยาจับไนโตรเจน (benzoate/phenylbutyrate)"],
-  "O11": ["<b>Methyl-folate trap</b>: MTHFR เปลี่ยน 5,10-CH₂-THF → 5-methyl-THF แบบผันกลับไม่ได้ · เมื่อขาด B12 เอนไซม์ methionine synthase หยุด → โฟเลตที่กินจึงติดค้างเป็น 5-methyl-THF ทำให้ serum THF ยังต่ำ"]
+  "O11": ["<b>Methyl-folate trap</b>: MTHFR เปลี่ยน 5,10-CH₂-THF → 5-methyl-THF แบบผันกลับไม่ได้ · เมื่อขาด B12 เอนไซม์ methionine synthase หยุด → โฟเลตที่กินจึงติดค้างเป็น 5-methyl-THF ทำให้ serum THF ยังต่ำ"],
+  "O12": ["<b>ตอบ B (Peroxisome)</b>: ทารกกล้ามเนื้ออ่อนแรง ชัก ใบหน้าผิดรูป + <b>VLCFA สูงมาก</b> = Zellweger syndrome จากความบกพร่องของ <b>Peroxisome</b> (ซึ่งทำหน้าที่ β-oxidation ของ VLCFA &gt; C22)"]
 };

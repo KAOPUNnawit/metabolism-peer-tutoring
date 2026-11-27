@@ -18,6 +18,17 @@ CVS.add({
       ],
       a: 0,
       ex: "Lecithin (DPPC) lowers alveolar surface tension; an amniotic fluid L/S ratio &gt; 2 signals adequate surfactant production (maternal dexamethasone accelerates maturation)." },
+    { t: "q", id: "L18", src: "AC82 draft", core: true, keep: true,
+      q: "In which process does Phosphatidylinositol play a critical role?",
+      o: [
+        "Signal induction",
+        "Energy storage in adipose tissue",
+        "Steroid precursor",
+        "Lung surfactant",
+        "Membrane fluidity regulation"
+      ],
+      a: 0,
+      ex: "Phosphatidylinositol (PI) is phosphorylated to PIP₂, which PLC cleaves into IP₃ and DAG second messengers for intracellular cell signaling (Lipid slide p.7). DPPC is lung surfactant, TG stores energy in adipose, and cholesterol is the steroid precursor and fluidity regulator." },
 
     { t: "c", id: "L-C2", title: "Cholesterol Synthesis, Esterification (ACAT vs LCAT) & Bile Acid Excretion", src: "Lipid slides p.12–18",
       html: CVS.fig("l-chosyn", "Cytosolic cholesterol synthesis from acetyl-CoA via HMG-CoA reductase", "lipid", 13) +

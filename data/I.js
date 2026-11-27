@@ -30,6 +30,17 @@ CVS.add({
       ],
       a: 0,
       ex: "Reversing A → B (i.e., B → A) has ΔG &gt; 0 (endergonic, non-spontaneous). Because ΔG is additive, coupling it with a sufficiently exergonic reaction (ΔG &lt; 0) makes net ΔG &lt; 0. Exothermic (ΔH &lt; 0) alone does not guarantee ΔG &lt; 0." },
+    { t: "q", id: "I10", src: "AC82 draft", core: false, keep: true,
+      q: "อยากให้ reaction spontaneous, entrophy = negative enthalpy = negative ต้องทำไง <span class=\"muted\">(To make a reaction with negative entropy ΔS &lt; 0 and negative enthalpy ΔH &lt; 0 spontaneous, what should be done?)</span>",
+      o: [
+        "Decrease temperature",
+        "Increase temperature",
+        "Couple with exothermic reaction",
+        "Couple with endothermic reaction",
+        "Increase the concentration"
+      ],
+      a: 0,
+      ex: "From ΔG = ΔH − TΔS, when both ΔH &lt; 0 and ΔS &lt; 0, the −TΔS term is positive. Decreasing temperature (T) reduces the opposing −TΔS term so ΔG becomes negative (spontaneous, Intro slide p.11)." },
 
     { t: "c", id: "I-C2", title: "Activated Carrier Molecules (ATP, NADH/NADPH, FADH₂, Acetyl-CoA)", src: "Intro slides p.14–24",
       html: CVS.fig("i-nadph", "Separate cellular pools: NAD⁺/NADH (catabolism) vs NADP⁺/NADPH (anabolism)", "intro", 18) },
@@ -54,6 +65,17 @@ CVS.add({
       q: "The TCA cycle directly consumes O₂ as a substrate in the mitochondrial matrix to oxidize acetyl-CoA.",
       a: false,
       ex: "False. The TCA cycle does not directly use O₂, but O₂ is required downstream in the ETC to reoxidize NADH and FADH₂ back to NAD⁺ and FAD." },
+    { t: "q", id: "I11", src: "AC82 draft", core: true, keep: true,
+      q: "In glycolysis, which enzyme allows erythrocytes to regenerate NAD⁺ after it has been used to produce 3-phosphoglycerate?",
+      o: [
+        "Pyruvate kinase",
+        "Lactate dehydrogenase",
+        "Glyceraldehyde-3-phosphate dehydrogenase",
+        "Phosphoglycerate dehydrogenase",
+        "Malate dehydrogenase"
+      ],
+      a: 1,
+      ex: "Mature erythrocytes lack mitochondria and cannot regenerate NAD⁺ via the ETC. Lactate dehydrogenase (LDH) reduces pyruvate + NADH → lactate + NAD⁺, restoring NAD⁺ so GAPDH can keep running glycolysis." },
 
     { t: "c", id: "I-C4", title: "Electron Transport Chain & Chemiosmotic ATP Synthase", src: "Intro slides p.32–44",
       html: CVS.fig("i-etc", "ETC complexes I, III, and IV pumping H⁺ across the inner mitochondrial membrane", "intro", 37) +

@@ -8,13 +8,13 @@ Question-first peer-tutoring material for **3050108 Cell Biology & Medical Bioch
 |---|---|
 | **Student deck** (shown in the video) | https://punnawit9285.github.io/metabolism-peer-tutoring/student.html |
 | **Tutor deck** (second screen: answers, Thai notes, script) | https://punnawit9285.github.io/metabolism-peer-tutoring/tutor.html |
-| **Student handout PDF** | https://punnawit9285.github.io/metabolism-peer-tutoring/student.pdf?v=3af73937 |
+| **Student handout PDF** | https://punnawit9285.github.io/metabolism-peer-tutoring/student.pdf?v=9758473c |
 
 Open the student and tutor decks in the same browser and tick *Follow student* in the tutor deck: it jumps to whatever card the student deck shows.
 
 **QR codes** for a shared screen or a printed page: the start card of each deck shows QR codes that open the student deck and download the PDF, and the cover of the PDF carries the same two QR codes.
 
-## Sections (66 concepts · 129 questions · 418 cloze blanks · 97 figure uses)
+## Sections (66 concepts · 141 questions · 418 cloze blanks · 97 figure uses)
 
 | ID | Section | Source handout |
 |---|---|---|
@@ -31,7 +31,7 @@ Open the student and tutor decks in the same browser and tick *Follow student* i
 
 ## Where the questions come from
 
-The problems come directly from the **past papers** (**AC80 / ACtin80** and **AC81 / ACetaldehyde81** recalls with the Peer Support 81 and Peer Support 82 answer keys) plus the official **Case 3** (Von Gierke GSD Ia) and **Case 4** (OTCD & B12/methyl-folate trap) discussion problems. Each question sits right after the concept card it tests and is tagged with its source (`AC81`, `AC80`, `Case 3`, `Case 4` …).
+The problems come directly from the **past papers** (**AC80 / ACtin80**, **AC81 / ACetaldehyde81** with Peer Support 81/82 answer keys, and the Metabolism items from **AC82 draft / ACetoacetate 82**) plus the official **Case 3** (Von Gierke GSD Ia) and **Case 4** (OTCD & B12/methyl-folate trap) discussion problems. Each question sits right after the concept card it tests and is tagged with its source (`AC82 draft`, `AC81`, `AC80`, `Case 3`, `Case 4` …).
 
 - **Interactive flowcharts (5)**: clickable SVG decision trees and metabolic maps on **A-C4** (Urea cycle block localizer), **L-C4** (WHO hyperlipoproteinemia Type I–V & Friedewald LDL calculator), **E-C4** (High NADH/NAD⁺ → 4 acute alcohol complications), **W-C6** (Vitamin deficiency anemia: MCV → homocysteine → MMA), and **O-C1** (Fed → Fasting → Starvation → DKA fuel switch). Click any box to read why that step matters, load a past-paper or case preset, or enter your own values and press *Next step*. The PDF prints static copies without the interactive controls.
 - **Recall notes**: where a recalled answer key disagrees with the lecture or clinical teaching, or where recalled stems/options were incomplete, the item keeps the recalled wording and adds a *Recall note* that teaches the principle.

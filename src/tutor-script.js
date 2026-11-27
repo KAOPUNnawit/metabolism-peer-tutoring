@@ -27,6 +27,7 @@ window.TUTOR_SCRIPT = {
         "I-C2": "Notice how a single extra phosphate tag on NADPH lets the cell keep two separate redox pools: oxidized NAD⁺ for catabolism and reduced NADPH for biosynthesis.",
         "I3": "Link that extra phosphate directly to enzyme specificity, not redox energy.",
         "I-C3": "Glycolysis runs in the cytosol without oxygen, fermentation exists solely to recycle NAD⁺, and the TCA cycle still depends indirectly on oxygen to clear NADH.",
+        "I11": "No mitochondria in mature red cells means lactate dehydrogenase is the only way to recycle NAD⁺ back to GAPDH.",
         "I-C4": "Follow the electrons across the inner mitochondrial membrane: Complexes I, III, and IV pump protons with cardiolipin holding them together, while Complex II pumps zero.",
         "I6": "Pair succinate dehydrogenase (Complex II, zero H⁺ pumped) with cardiolipin holding the I–III–IV supercomplex.",
         "I-C5": "Compare the three poisons side by side: ETC blockers stop electrons, oligomycin plugs the turbine, and uncouplers poke holes in the membrane so oxygen burns wildly into heat.",
@@ -59,13 +60,15 @@ window.TUTOR_SCRIPT = {
         "C8": "No biotin means pyruvate carboxylase stalls, so oxaloacetate drops right at the entry of gluconeogenesis.",
         "C-C5": "Watch the subtle ATP bonus of glycogenolysis: phosphorylase hands you G1P already phosphorylated (3 anaerobic ATP), while debranching gives free glucose (2 ATP).",
         "C10": "Quick mental math for AC80: 30 G1P times 3 equals 90, plus 10 free glucose times 2 equals 20—110 ATP total.",
+        "C18": "Linear chains are α-1,4 cleaved by phosphorylase; the branch point cleaved by debranching enzyme is always α-1,6.",
         "C-C6": "Separate the two NADPH diseases cleanly: phagocyte killing fails when NADPH oxidase is missing, while red blood cells hemolyze when G6PD cannot supply NADPH for glutathione.",
         "C11": "Impaired phagocytic respiratory burst plus recurrent infections from infancy points straight to NADPH oxidase.",
         "C-C7": "Contrast the two monosaccharide traps: excess fructose bypasses PFK-1 into lactic acidosis, while a breastfed newborn with diarrhea and hepatomegaly points to GALT deficiency.",
         "C13": "Breast milk equals lactose equals galactose—with hepatomegaly on top of diarrhea, think classical galactosemia from GALT deficiency.",
         "C15": "Fructose skips the PFK-1 speed limit completely, flooding glycolysis faster than mitochondria can burn it—straight to lactate.",
         "C-C8": "Four GLUTs, four jobs: GLUT1 and 3 for constant basal uptake, high-Km GLUT2 for sensing meals in liver and β-cells, and GLUT4 waiting on insulin in muscle and fat.",
-        "C16": "Pair high-Km GLUT2 in liver and pancreas with insulin-regulated GLUT4 in skeletal muscle and adipose."
+        "C16": "Pair high-Km GLUT2 in liver and pancreas with insulin-regulated GLUT4 in skeletal muscle and adipose.",
+        "C19": "Apical SGLT1 concentrates glucose inside the enterocyte, so basolateral GLUT2 simply lets it glide downhill via facilitated uniport."
       }
     },
     A: {
@@ -148,6 +151,7 @@ window.TUTOR_SCRIPT = {
       ],
       say: {
         "L-C1": "Start with DPPC lung surfactant and the L/S &gt; 2 maturity rule, plus a quick scan of cardiolipin and sphingomyelin.",
+        "L18": "Phosphatidylinositol converts to PIP₂ and splits into IP₃ plus DAG—always pair PI with cell signaling, and DPPC with lung surfactant.",
         "L-C2": "Contrast ACAT inside the cell with LCAT on HDL, then see how statins and bile acid sequestrants work through different mechanisms to achieve the same goal: more hepatic LDL receptors.",
         "L2": "Depleting hepatic cholesterol by either statins or bile acid sequestrants forces hepatocytes to upregulate LDL receptors.",
         "L3": "Bile acid sequestrants NEVER touch HMG-CoA reductase—they trap bile acids in the gut lumen, making choice A the false statement.",
@@ -241,12 +245,15 @@ window.TUTOR_SCRIPT = {
         "W5": "Dermatitis, diarrhea, and dementia in an alcoholic is pellagra—supplement tryptophan to rebuild niacin.",
         "W-C4": "Flag the biggest trap in this chapter: anti-TB isoniazid binds pyridoxal and causes burning-foot peripheral neuropathy—always answer pyridoxine (B6)!",
         "W6": "Mycobacterium tuberculosis therapy means isoniazid, which strips away B6—supplement pyridoxine immediately.",
+        "W14": "Twelve raw egg whites equal avidin stripping biotin—blocking the single biotin-dependent exit from pyruvate: pyruvate to oxaloacetate.",
         "W-C5": "Walk Vitamin B12 down the entire GI tract from saliva to terminal ileum so you can spot every malabsorption cause in one glance.",
         "W8": "B12 exists only in animal products, so a meat eater is the least likely cause of this classic B12 deficiency.",
         "W-C6": "Run our interactive B-vitamin anemia flowchart on AC81, AC80, and Case 4: homocysteine and FIGLU rise in both, while elevated MMA and neuropathy belong solely to B12.",
         "W9": "Normal MMA and zero neurologic symptoms rule out B12 and pin down folate deficiency—defective methyl/one-carbon transfer.",
+        "W15": "Flag this AC82 draft error out loud: normal methylmalonic acid with high homocysteine ALWAYS means folate (B9), NOT cobalamin!",
         "W-C7": "No vitamin C means weak collagen: swollen bleeding gums, perifollicular petechiae, corkscrew hairs, and non-healing wounds.",
-        "W11": "Swollen gums, hair-follicle petechiae, easy bruising, and non-healing sacral wounds in an elderly smoker/drinker are textbook scurvy—ascorbic acid."
+        "W11": "Swollen gums, hair-follicle petechiae, easy bruising, and non-healing sacral wounds in an elderly smoker/drinker are textbook scurvy—ascorbic acid.",
+        "W16": "Beyond collagen hydroxylation, slide 78 boxes dopamine β-monooxygenase in red—vitamin C powers dopamine to noradrenaline and adrenaline."
       }
     },
     F: {
@@ -292,6 +299,7 @@ window.TUTOR_SCRIPT = {
         "O4": "Multi-answer alert from AC80: both autoimmune/insulin-resistance (A) and DKA/HHS (B) accurately distinguish Type 1 from Type 2 DM.",
         "O-C3": "Remember peroxisomes wear two exam hats: shortening VLCFAs and synthesizing bile acids from cholesterol.",
         "O5": "Elevated VLCFAs identify the organelle as the peroxisome, whose other key product is bile acids.",
+        "O12": "Infant hypotonia, seizures, facial deformity, and dangerously elevated VLCFAs is classic Zellweger—absent peroxisomes.",
         "O-C4": "Von Gierke is the ultimate integration case: trap G6P in the liver and it explodes into hypoglycemia, lactate, lipids, and uric acid via the pentose phosphate pathway.",
         "O7": "Trapped G6P spills into the pentose phosphate pathway, boosting ribose-5-P and PRPP to drive purine overproduction and hyperuricemia.",
         "O8": "Walk through both halves: why blocking G6Pase causes all four lab abnormalities, and why uncooked cornstarch works while fruit and milk make it worse.",
