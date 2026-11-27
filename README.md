@@ -6,9 +6,9 @@ Question-first peer-tutoring material for **3050108 Cell Biology & Medical Bioch
 
 | | Link |
 |---|---|
-| **Student deck** (shown in the video) | https://punnawit9285.github.io/metabolism-peer-tutoring/student.html |
-| **Tutor deck** (second screen: answers, Thai notes, script) | https://punnawit9285.github.io/metabolism-peer-tutoring/tutor.html |
-| **Student handout PDF** | https://punnawit9285.github.io/metabolism-peer-tutoring/student.pdf?v=9758473c |
+| **Student deck** (shown in the video) | https://kaopunnawit.github.io/metabolism-peer-tutoring/student.html |
+| **Tutor deck** (second screen: answers, Thai notes, script) | https://kaopunnawit.github.io/metabolism-peer-tutoring/tutor.html |
+| **Student handout PDF** | https://kaopunnawit.github.io/metabolism-peer-tutoring/student.pdf?v=34f87c03 |
 
 Open the student and tutor decks in the same browser and tick *Follow student* in the tutor deck: it jumps to whatever card the student deck shows.
 
@@ -52,7 +52,7 @@ node build.js all      # student.html, index.html, tutor.html, dist/deck.html, d
 tools/pdf.sh           # student.pdf (two headless-Chrome passes for real TOC & cross-reference page numbers)
 ```
 
-Engine adapted from [rs-peer-tutoring](https://github.com/Punnawit9285/rs-peer-tutoring) and [cvs-peer-tutoring](https://github.com/Punnawit9285/cvs-peer-tutoring).
+Engine adapted from [rs-peer-tutoring](https://github.com/KAOPUNnawit/rs-peer-tutoring) and [cvs-peer-tutoring](https://github.com/KAOPUNnawit/cvs-peer-tutoring).
 
 ## Use
 
