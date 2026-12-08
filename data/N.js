@@ -27,7 +27,7 @@ CVS.add({
     { t: "c", id: "N-C2", title: "Purine Salvage (HGPRT/APRT), Lesch-Nyhan & Purine Nucleotide Cycle", src: "Nucleotide slides p.34–37, 89",
       html: CVS.fig("n-salvage", "Purine salvage (~90% recycled) via phosphoribosyltransferases", "nucl", 34) +
             CVS.fig("n-pnc", "Purine nucleotide cycle in exercising muscle (TCA anaplerosis)", "nucl", 37) },
-    { t: "q", id: "N3", src: "AC80", core: true, keep: true,
+    { t: "q", id: "N3", src: "AC77 · AC78 · AC80", core: true, keep: true,
       q: "Which of the following pathways is impaired in patients with Lesch-Nyhan Syndrome?",
       o: [
         "De novo synthesis of purine",
@@ -37,7 +37,7 @@ CVS.add({
         "Purine nucleotide cycle"
       ],
       a: 2,
-      ex: "Lesch-Nyhan syndrome (X-linked recessive) is complete deficiency of HGPRT (purine salvage). Unused PRPP accumulates and drives de novo purine overproduction → severe hyperuricemia, gout, intellectual disability, and self-mutilation." },
+      ex: "Lesch-Nyhan syndrome (X-linked recessive) is complete deficiency of HGPRT (purine salvage). Unused PRPP accumulates and drives de novo purine overproduction → severe hyperuricemia, gout, intellectual disability, and self-mutilation. AC77/AC78 asked which process decreases in Lesch-Nyhan syndrome and keyed salvage of purine." },
     { t: "q", id: "N4", src: "Nucleotide slide p.37", core: false,
       q: "Deficiency of AMP deaminase in the purine nucleotide cycle prevents exercising skeletal muscle from generating which anaplerotic TCA intermediate from aspartate?",
       o: ["Fumarate", "Citrate", "Succinyl-CoA", "α-Ketoglutarate"],
@@ -60,12 +60,12 @@ CVS.add({
     { t: "c", id: "N-C4", title: "Deoxyribonucleotides: rNDP Reductase, Thymidylate Synthase & Antifolates", src: "Nucleotide slides p.29, 48–54, 75–77",
       html: CVS.fig("n-rndp", "Allosteric A-site (activity) and S-site (specificity) regulation of ribonucleotide reduction", "nucl", 51) +
             CVS.fig("n-5fu", "dUMP → dTMP pathway and its two key anticancer drug targets", "nucl", 76) },
-    { t: "q", id: "N6", src: "AC81", core: true, keep: true,
+    { t: "q", id: "N6", src: "AC75 · AC77 · AC78 · AC79 · AC81", core: true, keep: true,
       q: "What reaction is catalyzed by rNDP reductase?",
       o: ["dUMP to dTMP", "ADP to dADP", "GDP to GTP", "XMP to GTP", "AMP to IMP"],
       a: 1,
       flag: "Note: PS82 key table column correctly says B, though its explanation text header had a typo ('ตอบ C: ADP to dADP'). ADP → dADP is option B.",
-      ex: "Ribonucleotide reductase (rNDP reductase) reduces ribonucleoside diphosphates (rNDP: ADP, GDP, CDP, UDP) to dNDPs (e.g., ADP → dADP) using NADPH via thioredoxin." },
+      ex: "Ribonucleotide reductase (rNDP reductase) reduces ribonucleoside diphosphates (rNDP: ADP, GDP, CDP, UDP) to dNDPs (e.g., ADP → dADP) using NADPH via thioredoxin. The same reaction was tested by AC75 (hydroxyurea blocks reduction of ribose to deoxyribose), AC77/AC78 (main route to dATP: ADP → dADP by rNDP reductase, then phosphorylation) and AC79 (an RNR inhibitor blocks formation of deoxyribose from ribose)." },
     { t: "q", id: "N7", src: "AC80", core: true, keep: true,
       q: "Which of the following enzymes is directly inhibited by methotrexate?",
       o: [
@@ -81,7 +81,7 @@ CVS.add({
     { t: "c", id: "N-C5", title: "Purine & Pyrimidine Degradation, Gout & Allopurinol", src: "Nucleotide slides p.57–62, 86–87, 91",
       html: CVS.fig("n-purdeg", "Purine degradation pathway to its poorly soluble final product", "nucl", 58) +
             CVS.fig("n-allop", "Competitive/suicide inhibition of purine oxidation in chronic gout", "nucl", 87) },
-    { t: "q", id: "N8", src: "AC81", core: true, keep: true,
+    { t: "q", id: "N8", src: "AC76 · AC81", core: true, keep: true,
       q: "Regarding allopurinol, what is NOT true?",
       o: [
         "Increase salvage pathway of purine",
@@ -91,7 +91,7 @@ CVS.add({
         "Decrease of de novo purine synthesis"
       ],
       a: 1,
-      ex: "Allopurinol inhibits xanthine oxidase → hypoxanthine ↑, xanthine ↓, uric acid ↓. Excess hypoxanthine is salvaged by HGPRT into IMP, which CONSUMES PRPP (so PRPP decreases, NOT increases) and feedback-inhibits de novo purine synthesis." },
+      ex: "Allopurinol inhibits xanthine oxidase → hypoxanthine ↑, xanthine ↓, uric acid ↓. Excess hypoxanthine is salvaged by HGPRT into IMP, which CONSUMES PRPP (so PRPP decreases, NOT increases) and feedback-inhibits de novo purine synthesis. AC76 asked the same as an EXCEPT question and keyed 'decreased IMP synthesis in salvage pathway' (salvage increases); its option 'increased xanthine level' is also false, since xanthine falls." },
     { t: "q", id: "N9", src: "AC81", core: true, keep: true,
       q: "What is used to measure DNA turnover?",
       o: ["Uric acid", "β-alanine", "β-aminoisobutyrate", "NH₄⁺", "CO₂"],
@@ -100,7 +100,7 @@ CVS.add({
 
     { t: "c", id: "N-C6", title: "ADA Deficiency (SCID) & Nucleotide Analog Drugs", src: "Nucleotide slides p.74–82, 90–91",
       html: "" },
-    { t: "q", id: "N10", src: "AC80", core: true, keep: true,
+    { t: "q", id: "N10", src: "AC76 · AC78 · AC79 · AC80", core: true, keep: true,
       q: "A 10-month-old boy was brought to a hospital by his mother. His blood test shows an absence of T cell and B cell. Based on several examinations, he is diagnosed with severe combined immunodeficiency (SCID). Which of the following enzymes is most likely to defect in this boy?",
       o: [
         "PRPP amidotransferase",
@@ -110,7 +110,7 @@ CVS.add({
         "UMP synthase"
       ],
       a: 1,
-      ex: "Adenosine deaminase (ADA) deficiency causes deoxyadenosine → dATP accumulation. High dATP binds the A-site of rNDP reductase and shuts it OFF, blocking DNA synthesis and killing dividing T and B lymphocytes → SCID." },
+      ex: "Adenosine deaminase (ADA) deficiency causes deoxyadenosine → dATP accumulation. High dATP binds the A-site of rNDP reductase and shuts it OFF, blocking DNA synthesis and killing dividing T and B lymphocytes → SCID. AC76/AC79 asked the same SCID case (ADA keyed) and AC78 asked which process is abnormal (degradation of adenosine)." },
     { t: "q", id: "N11", src: "Nucleotide slides p.77, 80, 82", core: false,
       q: "Why does acyclovir selectively target HSV-infected cells without killing normal host cells?",
       o: [

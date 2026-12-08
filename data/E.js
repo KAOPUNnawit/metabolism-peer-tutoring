@@ -21,7 +21,7 @@ CVS.add({
 
     { t: "c", id: "E-C2", title: "ADH/ALDH2 Pathway & East Asian Flushing Response", src: "Alcohol slides p.14–21",
       html: CVS.fig("e-aldh2", "Normal mitochondrial dehydrogenase vs East Asian flushing variant", "alc", 21) },
-    { t: "q", id: "E2", src: "AC81", core: true, keep: true,
+    { t: "q", id: "E2", src: "AC77 · AC81", core: true, keep: true,
       q: "A 30-year-old East Asian man experiences facial flushing after moderate alcohol intake. Which enzyme is likely to be deficient?",
       o: [
         "Alcohol dehydrogenase",
@@ -31,7 +31,7 @@ CVS.add({
         "Catalase"
       ],
       a: 1,
-      ex: "Many East Asians carry the low-activity mitochondrial ALDH2*2 variant, blocking oxidation of toxic acetaldehyde → non-toxic acetate. Acetaldehyde accumulates → vasodilation (facial flushing), tachycardia, nausea, and elevated esophageal cancer risk." },
+      ex: "Many East Asians carry the low-activity mitochondrial ALDH2*2 variant, blocking oxidation of toxic acetaldehyde → non-toxic acetate. Acetaldehyde accumulates → vasodilation (facial flushing), tachycardia, nausea, and elevated esophageal cancer risk. AC77 asked which enzyme variant causes facial flushing after drinking and keyed ALDH." },
     { t: "q", id: "E3", src: "AC80", core: true, keep: true,
       q: "Which substance is the cause of red flushing in the faces of some Asian people?",
       o: ["Acetaldehyde", "Ethanol", "Methanol", "Acetic acid", "Acetyl-CoA"],
@@ -40,11 +40,11 @@ CVS.add({
 
     { t: "c", id: "E-C3", title: "MEOS (CYP2E1) Induction in Chronic Alcoholism & ROS Injury", src: "Alcohol slides p.15, 18, 31, 39",
       html: CVS.fig("e-meos", "Major cytosolic pathway vs inducible microsomal CYP2E1 pathway generating ROS", "alc", 15) },
-    { t: "q", id: "E4", src: "AC81", core: true, keep: true,
+    { t: "q", id: "E4", src: "AC79 · AC81", core: true, keep: true,
       q: "What is the primary enzyme used to metabolize ethanol in patients with chronic alcoholism?",
       o: ["CYP2E1", "ADH", "ALDH", "Catalase", "G6PD"],
       a: 0,
-      ex: "Chronic heavy alcohol intake induces the microsomal ethanol oxidizing system (MEOS / CYP2E1 in smooth ER) by 5–10 fold, shifting high-concentration ethanol oxidation to CYP2E1 (uses NADPH + O₂ and generates ROS + acetaminophen hepatotoxicity)." },
+      ex: "Chronic heavy alcohol intake induces the microsomal ethanol oxidizing system (MEOS / CYP2E1 in smooth ER) by 5–10 fold, shifting high-concentration ethanol oxidation to CYP2E1 (uses NADPH + O₂ and generates ROS + acetaminophen hepatotoxicity). AC79 asked how a patient with 4 years of heavy drinking eliminates most alcohol and keyed CYP2E1 in the microsome." },
     { t: "tf", id: "E5", src: "Alcohol slide p.18 & 37", core: false,
       q: "In the brain, roughly 60% of local ethanol oxidation is performed by catalase (and CYP2E1), because abundant ALDH in the blood-brain barrier limits direct entry of systemic acetaldehyde.",
       a: true,

@@ -90,11 +90,11 @@ CVS.add({
     { t: "c", id: "C-C5", title: "Glycogen Metabolism & Hormonal Switching", src: "Carb slides p.49–55",
       html: CVS.fig("c-glycogen", "Glycogenolysis: phosphorylase (→ G1P) plus debranching enzyme", "carb", 52) +
             CVS.fig("c-glycreg2", "Reciprocal phosphorylation: P activates glycogen phosphorylase but inactivates glycogen synthase", "carb", 54) },
-    { t: "q", id: "C10", src: "AC80", core: true, keep: true,
+    { t: "q", id: "C10", src: "AC76 · AC77 · AC80", core: true, keep: true,
       q: "In the process of glycogen breakdown in the liver, 30 glucose-1-phosphate molecules and 10 glucose molecules are produced. How many ATP molecules are generated through anaerobic glycolysis?",
       o: ["80", "110", "560", "1410", "1440"],
       a: 1,
-      ex: "Each G1P isomerizes to G6P without spending the hexokinase ATP → yields 3 net ATP in anaerobic glycolysis (30 × 3 = 90 ATP). Each free glucose (from α-1,6 debranching) spends 1 ATP at hexokinase → yields 2 net ATP (10 × 2 = 20 ATP). Total = 90 + 20 = 110 ATP." },
+      ex: "Each G1P isomerizes to G6P without spending the hexokinase ATP → yields 3 net ATP in anaerobic glycolysis (30 × 3 = 90 ATP). Each free glucose (from α-1,6 debranching) spends 1 ATP at hexokinase → yields 2 net ATP (10 × 2 = 20 ATP). Total = 90 + 20 = 110 ATP. AC76/AC77 asked the muscle version (40 G1P + 4 glucose, all anaerobic): 40 × 3 + 4 × 2 = 128 ATP." },
     { t: "q", id: "C18", src: "AC82 draft", core: true, keep: true,
       q: "ตัดตรงกิ่ง glycogen (ลึกสุด) · มี defect ที่ glycogen debranching enzyme ถามพันธะที่ตัด <span class=\"muted\">(A defect in glycogen debranching enzyme impairs cleavage of which glycosidic bond at glycogen branch points?)</span>",
       o: ["α-1,6", "α-1,4", "α-1,2", "β-1,4", "β-1,6"],
@@ -116,7 +116,7 @@ CVS.add({
       ],
       a: 1,
       ex: "Phagocytic respiratory burst begins when NADPH oxidase converts O₂ + NADPH → superoxide (O₂•⁻) + NADP⁺ (Carb slide p.57). Defect in NADPH oxidase impairs the respiratory burst (chronic granulomatous disease)." },
-    { t: "q", id: "C12", src: "Carb slide p.58", core: false,
+    { t: "q", id: "C12", src: "AC78 · Carb slide p.58", core: false,
       q: "Why does G6PD deficiency cause acute hemolytic anemia after fava beans, primaquine, or sulfonamides?",
       o: [
         "RBCs rely solely on PPP for NADPH needed by glutathione reductase to detoxify H₂O₂",
@@ -125,12 +125,12 @@ CVS.add({
         "G6PD directly neutralizes superoxide inside mitochondria of RBCs"
       ],
       a: 0,
-      ex: "Mature RBCs lack mitochondria and rely entirely on G6PD (rate-limiting enzyme of PPP) to produce NADPH, which glutathione reductase uses to regenerate GSH and detoxify H₂O₂." },
+      ex: "Mature RBCs lack mitochondria and rely entirely on G6PD (rate-limiting enzyme of PPP) to produce NADPH, which glutathione reductase uses to regenerate GSH and detoxify H₂O₂. AC78 asked the same idea after primaquine-induced hemolysis ('why are red blood cells most vulnerable to G6PD deficiency?'): they can generate NADPH only via the pentose phosphate pathway (no key was highlighted in that recall)." },
 
     { t: "c", id: "C-C7", title: "Fructose & Galactose Metabolism and Galactosemia", src: "Carb slides p.59–61",
       html: CVS.fig("c-fructgal", "Fructose (bypassing PFK-1 via F1P) and galactose entry into glycolysis", "carb", 60) +
             CVS.fig("c-galacto", "Classical vs non-classical galactose defects and polyol cataract formation", "carb", 61) },
-    { t: "q", id: "C13", src: "AC81", core: true, keep: true,
+    { t: "q", id: "C13", src: "AC77 · AC78 · AC79 · AC81", core: true, keep: true,
       q: "An infant patient was admitted to the hospital, presented with diarrhea after breastfeeding. She also has hypergalactosemia, galacturia, and mild hepatomegaly. What enzyme is likely impaired in this patient?",
       o: [
         "Galactose 1-phosphate uridyltransferase",
@@ -140,7 +140,7 @@ CVS.add({
         "Fructose 1,6-bisphosphatase"
       ],
       a: 0,
-      ex: "Breast milk contains lactose (glucose + galactose). Classical galactosemia is caused by galactose-1-phosphate uridyltransferase (GALT) deficiency, causing toxic accumulation of galactose-1-P and galactitol → diarrhea, jaundice, hepatomegaly, cataracts, and intellectual disability." },
+      ex: "Breast milk contains lactose (glucose + galactose). Classical galactosemia is caused by galactose-1-phosphate uridyltransferase (GALT) deficiency, causing toxic accumulation of galactose-1-P and galactitol → diarrhea, jaundice, hepatomegaly, cataracts, and intellectual disability. AC77–79 gave a similar neonate (vomiting and diarrhea after breastfeeding, jaundice, hepatomegaly) but offered no GALT option; the key was galactokinase, the only galactose enzyme listed." },
     { t: "q", id: "C14", src: "AC80", core: false, keep: true,
       q: "In the case of abnormal symptoms, such as diarrhea, during breastfeeding, which of the following enzymes is likely to be impaired in children?",
       o: [

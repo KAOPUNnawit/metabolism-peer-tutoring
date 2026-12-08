@@ -15,7 +15,7 @@ CVS.add({
       o: ["Beta oxidation", "Glycolysis", "Glycogenesis", "Ketolysis", "Citric acid cycle"],
       a: 0,
       ex: "A ketogenic (very low-carb, high-fat) diet mimics fasting: low insulin / high glucagon drives hepatic β-oxidation and ketogenesis. Liver lacks SCOT so it CANNOT perform ketolysis; glycolysis, glycogenesis, and hepatic TCA are suppressed." },
-    { t: "q", id: "O2", src: "AC80", core: true, keep: true,
+    { t: "q", id: "O2", src: "AC76 · AC80", core: true, keep: true,
       q: "A healthy man shifts from overnight to 1 week fasting. What metabolic processes are likely to occur in this individual?",
       o: [
         "Increased ketone body level in blood stream for brain",
@@ -25,12 +25,12 @@ CVS.add({
         "Decreased glucagon level in bloodstream"
       ],
       a: 0,
-      ex: "By 1 week of fasting (&gt; 3 days), hepatic ketogenesis elevates blood ketone bodies to become the brain's primary fuel (reducing glucose demand and sparing muscle protein). Note: choice B is a classic trap — although muscle switches toward FFAs after days 3–5, its ketone use at 1 week is still higher than after a brief overnight fast; choice D is wrong because muscle cannot do gluconeogenesis." },
+      ex: "By 1 week of fasting (&gt; 3 days), hepatic ketogenesis elevates blood ketone bodies to become the brain's primary fuel (reducing glucose demand and sparing muscle protein). Note: choice B is a classic trap — although muscle switches toward FFAs after days 3–5, its ketone use at 1 week is still higher than after a brief overnight fast; choice D is wrong because muscle cannot do gluconeogenesis. AC76 asked what is true in starvation and keyed 'ketone is produced for brain and muscle'." },
 
     { t: "c", id: "O-C2", title: "Skeletal Muscle Exercise Fuels & Diabetes Mellitus Type 1 vs Type 2", src: "Organ metab slides p.37–38, 47",
       html: CVS.fig("o-exercise", "Relative skeletal muscle energy systems from 2 s to 2 h: stored ATP → creatine phosphate → anaerobic → aerobic", "clin", 47) +
             CVS.fig("o-dm", "Comparison of Type 1 vs Type 2 diabetes mellitus: pathogenesis, insulin, and acute complications (DKA vs HHS)", "clin", 37) },
-    { t: "q", id: "O3", src: "AC80", core: true, keep: true,
+    { t: "q", id: "O3", src: "AC77 · AC80", core: true, keep: true,
       q: "(Case 6 – Fed Fast Metabolic and Metabolic Fuel use) A man performed in a 12 seconds 100 meter running competition. What is the primary source of the energy?",
       o: [
         "Phosphocreatine",
@@ -40,7 +40,7 @@ CVS.add({
         "Fatty acid oxidation"
       ],
       a: 0,
-      ex: "In maximal short-burst exercise (~10–12 s 100 m sprint), free intramuscular ATP lasts ~2 s and phosphocreatine (creatine phosphate) is the dominant energy source for the first ~10–12 seconds before anaerobic glycolysis takes over." },
+      ex: "In maximal short-burst exercise (~10–12 s 100 m sprint), free intramuscular ATP lasts ~2 s and phosphocreatine (creatine phosphate) is the dominant energy source for the first ~10–12 seconds before anaerobic glycolysis takes over. AC77 asked the energy source for a sprint over the last 50 m of a 10,000 m race and keyed creatine phosphate." },
     { t: "q", id: "O4", src: "AC80", core: true, keep: true,
       q: "(Case 4 – Alcohol ketoacidosis and Vitamin B1 Deficiency) Which of the following statements is correct regarding comparison between diabetes mellitus type 1 and 2?",
       o: [
@@ -125,7 +125,7 @@ CVS.add({
       ans: "High NH₃ + metabolic/chronic acidosis from hyperammonemia (and elevated organic/orotic acid excretion) drives acidic urine pH (Case 4 key: 'Chronic acidosis from hyperammonemia'). Prevention: protein-restricted diet with adequate calories to avoid catabolism, arginine/citrulline supplementation (to keep remaining urea cycle intermediates moving), and nitrogen-scavenging drugs (sodium benzoate / sodium phenylbutyrate)." },
 
     { t: "c", id: "O-C6", title: "Case 4.2: Strict Vegan B12 Deficiency & the Methyl-Folate Trap", src: "Case 4 p.2",
-      html: CVS.fig("a-tmp", "Folate–methionine one-carbon cycle linking MTHFR, B12/MS, SHMT, DHFR, and TS", "amino", 57) },
+      html: CVS.fig("a-tmp", "Folate–methionine one-carbon cycle linking MTHFR, B12/MS, SHMT, DHFR, and TS", "amino", 79) },
     { t: "q", id: "O11", src: "Case 4.2 Q1–Q2", core: true,
       q: "Jacob (strict vegan for 10 years, MCV high, ↑ MMA, ↑ homocysteine, ↑ FIGLU) stopped taking B12 during travel and took ONLY folic acid for 3 months. Why is his serum tetrahydrofolate (THF) STILL low?",
       o: [

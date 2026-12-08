@@ -23,7 +23,7 @@ CVS.add({
       html: CVS.fig("m-caph", "Blood pH shifts albumin binding of Ca²⁺ and alters neuromuscular excitability", "min", 17) +
             CVS.fig("m-capth", "Parathyroid response to low Ca²⁺: renal Ca²⁺ retention, calcitriol, and PO₄³⁻ excretion", "min", 21) +
             CVS.fig("m-ckdp", "Renal failure impairs phosphate excretion and suppresses calcitriol via bone hormone", "min", 29) },
-    { t: "q", id: "M2", src: "AC80", core: true, keep: true,
+    { t: "q", id: "M2", src: "AC77 · AC80", core: true, keep: true,
       q: "Which of the following causes plays a significant role in high phosphate level in chronic renal failure patients?",
       o: [
         "Decreased intestinal absorption",
@@ -34,7 +34,7 @@ CVS.add({
       ],
       a: 2,
       flag: "Primary cause of hyperphosphatemia in CKD is *decreased* renal phosphate excretion (Mineral slide p.29). Because 'decreased renal excretion' was absent from the recalled choices, PS81 keyed C by elimination: when kidneys cannot excrete phosphate, high dietary phosphate intake directly drives serum phosphate higher.",
-      ex: "In chronic renal failure, impaired renal phosphate excretion means dietary phosphate cannot be cleared (A, B, D, E all contradict CKD hyperphosphatemia) → high-phosphate food intake worsens hyperphosphatemia." },
+      ex: "In chronic renal failure, impaired renal phosphate excretion means dietary phosphate cannot be cleared (A, B, D, E all contradict CKD hyperphosphatemia) → high-phosphate food intake worsens hyperphosphatemia. AC77 asked which mineral a renal-failure patient cannot take in and keyed phosphate (Mineral slide p.12 names phosphorus and magnesium as minerals to restrict; p.48 adds potassium)." },
     { t: "q", id: "M3", src: "Mineral slides p.17, 23", core: true,
       q: "Why can acute hyperventilation (respiratory alkalosis) trigger carpopedal spasm and tetany even when total serum calcium is normal?",
       o: [

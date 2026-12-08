@@ -8,11 +8,11 @@ CVS.add({
   items: [
     { t: "c", id: "A-C1", title: "Essential vs Non-Essential AAs, Nitrogen Balance & Proteolysis", src: "Amino slides p.8–21",
       html: "" },
-    { t: "q", id: "A1", src: "AC80", core: true, keep: true,
+    { t: "q", id: "A1", src: "AC79 · AC80", core: true, keep: true,
       q: "Which amino acid cannot be synthesized in children due to an underdeveloped gut microbiota?",
       o: ["Arginine", "Histidine", "Glycine", "Cysteine", "Tyrosine"],
       a: 1,
-      ex: "Per Amino slides p.10, histidine is semi-essential: adults receive sufficient supply from gut microbiota, whereas children cannot. Arginine is semi-essential via the urea cycle (less active in newborns)." },
+      ex: "Per Amino slides p.10, histidine is semi-essential: adults receive sufficient supply from gut microbiota, whereas children cannot. Arginine is semi-essential via the urea cycle (less active in newborns). AC79 asked which amino acid is not essential in adults because of a mature gut microbiome and keyed histidine." },
     { t: "q", id: "A2", src: "AC80", core: true, keep: true,
       q: "Which of the following is the enzyme that has major functions in selective protein degradation?",
       o: [
@@ -29,7 +29,7 @@ CVS.add({
       o: ["Proline", "Glycine", "Glutamate", "Methionine", "Asparagine"],
       a: 3,
       ex: "Methionine is an essential amino acid (Try THis VIP MaLL). Lack of any essential AA forces negative nitrogen balance and breakdown of body (muscle) proteins." },
-    { t: "q", id: "A4", src: "Amino pre-Q p.6", core: false, keep: true,
+    { t: "q", id: "A4", src: "AC75 · AC76 · AC77 · AC78 · Amino pre-Q p.6", core: false, keep: true,
       q: "Protein containing which of the following characteristics will be best recognized by ubiquitin-dependent proteolysis?",
       o: [
         "PEST sequence",
@@ -38,7 +38,7 @@ CVS.add({
         "Methionine as N-terminal amino acid"
       ],
       a: 0,
-      ex: "PEST sequences (Pro-Glu-Ser-Thr) and destabilizing N-terminal residues (Arg, Asp, Leu, Lys, Phe) mark proteins for rapid ubiquitin-proteasome degradation. (K48 is on ubiquitin itself, not the target protein; Met at N-terminus gives slow degradation.)" },
+      ex: "PEST sequences (Pro-Glu-Ser-Thr) and destabilizing N-terminal residues (Arg, Asp, Leu, Lys, Phe) mark proteins for rapid ubiquitin-proteasome degradation. (K48 is on ubiquitin itself, not the target protein; Met at N-terminus gives slow degradation.) AC75–78 asked the same with options Lys48, Lys63, Ala N-terminus, Met N-terminus and the PEST sequence, and keyed PEST." },
     { t: "q", id: "A28", src: "AC82 draft", core: false, keep: true,
       q: "การทำลาย polyubiquitin bind protein เกิดโดยเอนไซม์ใด <span class=\"muted\">(Degradation of a polyubiquitin-bound protein is carried out by which enzyme/complex?)</span>",
       o: ["E1", "E2", "E3", "Proteasome", "Lysine 48"],
@@ -196,7 +196,7 @@ CVS.add({
     { t: "c", id: "A-C9", title: "Specialized Biomolecules from Amino Acids (Melanin, Catecholamines, NO, Creatine)", src: "Amino slides p.103–115",
       html: CVS.fig("a-catechol", "Aromatic amino acid → L-DOPA → dopamine → norepinephrine → epinephrine", "amino", 111) +
             CVS.fig("a-melanin", "Pigment synthesis pathway (Cu⁺-dependent) → eumelanin & pheomelanin", "amino", 112) },
-    { t: "q", id: "A25", src: "AC81", core: true, keep: true,
+    { t: "q", id: "A25", src: "AC79 · AC81", core: true, keep: true,
       q: "A 5-year-old patient has an absence of melanin pigment in the skin and hair but is otherwise healthy. What enzyme is likely impaired?",
       o: [
         "Phenylalanine hydroxylase",
@@ -206,7 +206,7 @@ CVS.add({
         "Tyrosine aminotransferase"
       ],
       a: 1,
-      ex: "Oculocutaneous albinism (isolated lack of melanin, otherwise healthy) is caused by tyrosinase deficiency (first step of tyrosine → melanin). PAH defect would cause PKU with neurological symptoms." },
+      ex: "Oculocutaneous albinism (isolated lack of melanin, otherwise healthy) is caused by tyrosinase deficiency (first step of tyrosine → melanin). PAH defect would cause PKU with neurological symptoms. AC79 described a girl with very fair skin, white hair and red iris and keyed tyrosinase." },
     { t: "q", id: "A26", src: "AC80", core: false, keep: true,
       q: "Which amino acid is a precursor of the melanin synthesis?",
       o: ["Arginine", "Glutamate", "Tyrosine", "Threonine", "Lysine"],

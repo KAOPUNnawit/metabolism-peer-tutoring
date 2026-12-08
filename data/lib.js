@@ -19,7 +19,8 @@ window.CVS = {
     case3: 'Case Discussion 3 (GSD Ia)',
     case4: 'Case Discussion 4 (Urea Cycle &amp; B12)',
     ac80: 'ACtin80 (AC80)',
-    ac81: 'ACetaldehyde81 (AC81)'
+    ac81: 'ACetaldehyde81 (AC81)',
+    ac7579: 'AC75–79 Metabolism recall (MDCU 75–79)'
   },
   cloze: function (h) { return String(h).replace(/\{\{([\s\S]*?)\}\}/g, '<span class="cz">$1</span>'); },
   fig: function (name, cap, pdf, page, cls) {
@@ -30,6 +31,8 @@ window.CVS = {
   },
   /* Options are written with the answer first; shuffle them once, the same way everywhere (seeded by the item ID).
      Options such as "None ..." or "All ..." stay last. Set keep: true to leave an item's order alone. */
+  /* A figure that gives away the card's blanks: collapsed under a summary line in the decks (shown open in both PDFs). */
+  ans: function (fig, label) { return '<details class="figans"><summary>' + (label || 'The slide (shows the answers)') + '</summary>' + fig + '</details>'; },
   shuffle: function (it) {
     if (it.t !== 'q' || it.keep) return;
     var h = 2166136261, i;
@@ -47,5 +50,15 @@ window.CVS = {
   add: function (sec) {
     sec.items.forEach(function (it) { if (it.html) it.html = window.CVS.cloze(it.html); window.CVS.shuffle(it); });
     this.sections.push(sec);
+  },
+  /* Past-paper questions (data/past75.js): insert items after concept card cid and any questions already placed after it.
+     Past-paper options keep the recalled order (keep: true by default); a is the index of the key. */
+  after: function (cid, items) {
+    var S = this.sections, s, i, j;
+    for (s = 0; s < S.length; s++) { i = S[s].items.map(function (x) { return x.id; }).indexOf(cid); if (i >= 0) break; }
+    if (s === S.length) throw new Error('CVS.after: no card ' + cid);
+    for (j = i + 1; j < S[s].items.length && S[s].items[j].t !== 'c'; j++);
+    items.forEach(function (it) { if (it.t === undefined) it.t = 'q'; if (it.keep === undefined) it.keep = true; window.CVS.shuffle(it); });
+    S[s].items.splice.apply(S[s].items, [j, 0].concat(items));
   }
 };

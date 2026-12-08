@@ -40,7 +40,7 @@ CVS.add({
     { t: "c", id: "W-C3", title: "Riboflavin (B2) & Niacin (B3): FMN/FAD, NAD/NADP & Pellagra", src: "Water-soluble vit slides p.20–37",
       html: CVS.fig("w-b2", "Riboflavin (B2) deficiency: glossitis and angular stomatitis", "vitw", 24) +
             CVS.fig("w-pellagra", "Niacin (B3) deficiency: photosensitive Casal necklace dermatitis", "vitw", 35) },
-    { t: "q", id: "W4", src: "AC81", core: true, keep: true,
+    { t: "q", id: "W4", src: "AC76 · AC77 · AC79 · AC81", core: true, keep: true,
       q: "A patient presents with burning eyes, sore tongue and cracked lips. What test is the most appropriate for this patient?",
       o: [
         "Erythrocyte transketolase test",
@@ -50,12 +50,13 @@ CVS.add({
         "Schilling test"
       ],
       a: 1,
-      ex: "Burning eyes (corneal neovascularization), sore smooth tongue (glossitis), and cracked lips/mouth corners (cheilosis, angular stomatitis) are classic riboflavin (B2) deficiency → confirmed by erythrocyte glutathione reductase activity (EGRA &gt; 1.2–1.3)." },
-    { t: "q", id: "W5", src: "AC80", core: true, keep: true,
+      flag: "AC79 key marks E (Schilling test) for the same case. Water-soluble vit slides p.24–25 tie sore tongue, cheilosis and burning eyes to riboflavin (B2) deficiency, diagnosed by erythrocyte glutathione reductase; the Schilling test is for B12 absorption. Lecture answer: B.",
+      ex: "Burning eyes (corneal neovascularization), sore smooth tongue (glossitis), and cracked lips/mouth corners (cheilosis, angular stomatitis) are classic riboflavin (B2) deficiency → confirmed by erythrocyte glutathione reductase activity (EGRA &gt; 1.2–1.3). AC76 asked which finding fits an alcoholic with burning eyes, cracked lips and an inflamed tongue (decreased glutathione reductase); AC77 asked the test for cheilosis and glossitis (glutathione reductase activity); AC79 asked the test for painful tongue and burning eyes with this same option list." },
+    { t: "q", id: "W5", src: "AC77 · AC78 · AC79 · AC80", core: true, keep: true,
       q: "A patient with a past history of malnourishment and chronic alcoholism presents to the clinic with scaly skin dermatitis, watery diarrhea, and dementia. Which amino acid should be supplemented to this patient?",
       o: ["Serine", "Proline", "Tryptophan", "Leucine", "Tyrosine"],
       a: 2,
-      ex: "Scaly photosensitive dermatitis, watery diarrhea, and dementia = the 3 Ds of pellagra (niacin/B3 deficiency). Niacin can be synthesized endogenously from tryptophan (60 mg Trp → 1 mg niacin, requiring B1, B2, B6). Note: excess leucine in maize inhibits conversion to NAD⁺." },
+      ex: "Scaly photosensitive dermatitis, watery diarrhea, and dementia = the 3 Ds of pellagra (niacin/B3 deficiency). Niacin can be synthesized endogenously from tryptophan (60 mg Trp → 1 mg niacin, requiring B1, B2, B6). Note: excess leucine in maize inhibits conversion to NAD⁺. AC77, AC78 (twice) and AC79 asked pellagra-type cases (photosensitive rash, diarrhea, memory loss or hallucinations) and all keyed tryptophan." },
 
     { t: "c", id: "W-C4", title: "Pantothenic Acid (B5), Pyridoxine (B6) & Biotin (B7)", src: "Water-soluble vit slides p.38–52",
       html: "" },
@@ -128,7 +129,7 @@ CVS.add({
       fig: CVS.fig("w-macro", "Peripheral blood smear from AC80 showing macrocytes and a hypersegmented neutrophil", "ac80", 15),
       flag: "AC80 only recalled the blood smear image ('ให้รูป macrocytic anemia มา · ไม่มีข้อมูลคำถามและตัวเลือก'). Turned into an image-reading Think & Explain item.",
       ans: "The smear shows macrocytic ovalocytes (MCV &gt; 100 fL) and a hypersegmented neutrophil (≥ 6 nuclear lobes) = megaloblastic anemia from impaired DNA synthesis (folate B9 or cobalamin B12 deficiency). Both elevate homocysteine and FIGLU; ONLY B12 deficiency elevates methylmalonic acid (MMA) and causes subacute combined degeneration / peripheral neuropathy." },
-    { t: "q", id: "W15", src: "AC82 draft", core: true, keep: true,
+    { t: "q", id: "W15", src: "AC78 · AC82 draft", core: true, keep: true,
       q: "รูป megaloblastic anemia บอก homocysteine สูง methylmalonic ปกติ มีอาการ fatigue, dizziness และ palpitation <span class=\"muted\">(Megaloblastic anemia with HIGH homocysteine, NORMAL methylmalonic acid, fatigue, dizziness, and palpitation — which vitamin is deficient?)</span>",
       o: [
         "Folate (vitamin B9)",
@@ -139,7 +140,7 @@ CVS.add({
       ],
       a: 0,
       flag: "Recall note (DRAFT KEY CONFLICT): The raw AC82 draft table wrote 'cobalamin' in the answer column, which contradicts the recalled lab ('methylmalonic ปกติ' = normal MMA). Per Water-soluble vit slides p.68–69, ONLY B12 deficiency elevates MMA (methylmalonyl-CoA mutase); megaloblastic anemia with HIGH homocysteine + NORMAL MMA is Folate (B9) deficiency. Distractors B6/B1/C were added since the draft only listed 'folate, cobalamin, …'.",
-      ex: "Both folate (B9) and cobalamin (B12) deficiencies cause megaloblastic anemia with high homocysteine, but ONLY B12 deficiency raises methylmalonic acid (MMA). Normal MMA + high homocysteine identifies Folate (B9) deficiency." },
+      ex: "Both folate (B9) and cobalamin (B12) deficiencies cause megaloblastic anemia with high homocysteine, but ONLY B12 deficiency raises methylmalonic acid (MMA). Normal MMA + high homocysteine identifies Folate (B9) deficiency. AC78 asked the same lab picture (normal MMA, high homocysteine, MCV 105 fL) and keyed folic acid." },
 
     { t: "c", id: "W-C7", title: "Vitamin C (Ascorbic Acid): Collagen Hydroxylation & Scurvy", src: "Water-soluble vit slides p.77–83",
       html: CVS.fig("w-scurvy", "Scorbutic gingivitis (swollen, bleeding gums) in Vitamin C deficiency", "vitw", 80) },
@@ -148,11 +149,11 @@ CVS.add({
       o: ["Ascorbic acid", "Thiamine", "Niacin", "Riboflavin", "Folic acid"],
       a: 0,
       ex: "Swollen bleeding gums, perifollicular petechiae, easy bruising, and non-healing wounds = scurvy from vitamin C (ascorbic acid) deficiency (smokers and alcoholics are high-risk). Vitamin C is required for proline/lysine hydroxylation in collagen synthesis." },
-    { t: "q", id: "W12", src: "AC80", core: false, keep: true,
+    { t: "q", id: "W12", src: "AC76 · AC80", core: false, keep: true,
       q: "A 25-year-old patient presents with coiled hair, thickened skin, and edema in the gum. Which vitamin deficiency is most likely responsible for these clinical findings?",
       o: ["Ascorbic acid", "Thiamine", "Biotin", "Folate", "Cobalamin"],
       a: 0,
-      ex: "Corkscrew/coiled hairs, hyperkeratosis/thickened skin, and gingival swelling/bleeding are classic collagen-synthesis defects in scurvy (ascorbic acid / vitamin C deficiency)." },
+      ex: "Corkscrew/coiled hairs, hyperkeratosis/thickened skin, and gingival swelling/bleeding are classic collagen-synthesis defects in scurvy (ascorbic acid / vitamin C deficiency). AC76 described scorbutic gingivitis with hemorrhages at the nail bed and hair follicles and keyed ascorbic acid." },
     { t: "q", id: "W16", src: "AC82 draft", core: true, keep: true,
       q: "scurvy แล้วถามว่าขั้นตอนไหนผิดปกติ <span class=\"muted\">(In a patient with scurvy / vitamin C deficiency, which metabolic reaction is impaired?)</span>",
       o: [

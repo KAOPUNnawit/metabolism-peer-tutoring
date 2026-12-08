@@ -33,7 +33,7 @@ CVS.add({
     { t: "c", id: "L-C2", title: "Cholesterol Synthesis, Esterification (ACAT vs LCAT) & Bile Acid Excretion", src: "Lipid slides p.12–18",
       html: CVS.fig("l-chosyn", "Cytosolic cholesterol synthesis from acetyl-CoA via HMG-CoA reductase", "lipid", 13) +
             CVS.fig("l-choreg", "Regulation of HMG-CoA reductase by hormones, intracellular cholesterol, and drugs", "lipid", 17) },
-    { t: "q", id: "L2", src: "AC81", core: true, keep: true,
+    { t: "q", id: "L2", src: "AC78 · AC81", core: true, keep: true,
       q: "A patient is treated with statins and bile acid sequestrants. What is the consequence of this treatment?",
       o: [
         "ACAT is fully active after treatment",
@@ -43,7 +43,7 @@ CVS.add({
       ],
       a: 1,
       flag: "AC81 only recalled choices A–C (ไม่มีข้อมูลตัวเลือกอื่น); distractor D was added for practice.",
-      ex: "Statins inhibit HMG-CoA reductase (↓ de novo CHO) and bile acid sequestrants block bile acid reabsorption (diverting hepatic CHO to CYP7A1 bile acid synthesis). Both deplete intrahepatic cholesterol → upregulate LDL receptors → lower plasma LDL." },
+      ex: "Statins inhibit HMG-CoA reductase (↓ de novo CHO) and bile acid sequestrants block bile acid reabsorption (diverting hepatic CHO to CYP7A1 bile acid synthesis). Both deplete intrahepatic cholesterol → upregulate LDL receptors → lower plasma LDL. AC78 asked the statin-only version (atorvastatin) and keyed increased LDL receptor." },
     { t: "q", id: "L3", src: "AC80", core: true, keep: true,
       q: "When comparing the statin group of drugs with bile acid sequestrants, which of the following statements is incorrect?",
       o: [
@@ -62,11 +62,11 @@ CVS.add({
 
     { t: "c", id: "L-C3", title: "Lipoprotein Transport Pathways & Apolipoproteins", src: "Lipid slides p.20–27",
       html: CVS.fig("l-lipopro", "Exogenous (CM), endogenous (VLDL → IDL → LDL), and reverse (HDL) lipoprotein transport", "lipid", 22) },
-    { t: "q", id: "L5", src: "AC81", core: true, keep: true,
+    { t: "q", id: "L5", src: "AC76 · AC81", core: true, keep: true,
       q: "Dysfunction of which structure causes xanthoma at Achilles tendon?",
       o: ["LDL receptor", "LPL", "MTP", "Apo C-II", "CPT-I"],
       a: 0,
-      ex: "Familial hypercholesterolemia (WHO Type IIa) is caused by LDL receptor defect → very high plasma LDL → oxidized LDL phagocytosed by macrophages → foam cells deposit in skin and Achilles tendon (xanthomas)." },
+      ex: "Familial hypercholesterolemia (WHO Type IIa) is caused by LDL receptor defect → very high plasma LDL → oxidized LDL phagocytosed by macrophages → foam cells deposit in skin and Achilles tendon (xanthomas). AC76 showed a photo of these lesions and keyed LDL receptor deficiency." },
 
     { t: "c", id: "L-C4", title: "Friedewald Formula & WHO Hyperlipoproteinemia Types I–V", src: "Lipid slides p.28–31",
       html: CVS.fig("l-who", "WHO hyperlipoproteinemia Types I–V: lipid changes, standing plasma, genetic defects, and therapy", "lipid", 29) +
@@ -83,16 +83,16 @@ CVS.add({
       a: 0,
       flag: "Friedewald LDL = 300 − 40 − (250/5) = 210 mg/dL (↑↑ LDL + ↑↑ TG + turbid plasma = WHO Type IIb). Lipid slide p.29 lists 'Apo B defect' under Type IIb, which is why PS82 keyed A. Note: clinically, Apo B *deficiency* causes hypobetalipoproteinemia (low LDL), whereas Type IIb involves Apo B-100 overproduction/defect.",
       ex: "LDL = 300 − 40 − 250/5 = 210 mg/dL (high) with TG 250 mg/dL (high) and turbid plasma → WHO Type IIb (familial combined hyperlipidemia; slide p.29 links Type IIb to Apo B defect)." },
-    { t: "q", id: "L7", src: "AC80", core: true, keep: true,
+    { t: "q", id: "L7", src: "AC76 · AC80", core: true, keep: true,
       q: "A 30-year-old patient presents with hyperlipoproteinemia, characterized by a turbid and creamy appearance of the plasma. Which enzyme deficiency is most likely responsible in this patient?",
       o: ["Apo E", "Lipoprotein lipase", "LDL receptor", "LCAT", "MTP"],
       a: 1,
-      ex: "Lipoprotein lipase (LPL) hydrolyzes TG in chylomicrons and VLDL. LPL deficiency (WHO Type I) causes massive chylomicron accumulation → creamy top layer on standing plasma. (Apo E is an apolipoprotein, not an enzyme.)" },
+      ex: "Lipoprotein lipase (LPL) hydrolyzes TG in chylomicrons and VLDL. LPL deficiency (WHO Type I) causes massive chylomicron accumulation → creamy top layer on standing plasma. (Apo E is an apolipoprotein, not an enzyme.) AC76 asked the same (hypertriglyceridemia + creamy plasma) and keyed LPL deficiency." },
 
     { t: "c", id: "L-C5", title: "Triacylglycerol Synthesis (Glycerol Kinase) & Lipolysis (LPL vs HSL)", src: "Lipid slides p.34–41",
       html: CVS.fig("l-tgsyn", "TG backbone sources: liver phosphorylation vs adipose glycolytic DHAP", "lipid", 36) +
             CVS.fig("l-tgreg", "Fed (insulin → LPL ↑) vs fasting (glucagon/epinephrine → cAMP → PKA → HSL ↑)", "lipid", 39) },
-    { t: "q", id: "L8", src: "AC80", core: true, keep: true,
+    { t: "q", id: "L8", src: "AC75 · AC78 · AC79 · AC80", core: true, keep: true,
       q: "Glycerol phosphate is one of the key substrates in triglyceride synthesis. Unlike adipocytes, glycerol phosphate can be synthesized directly from glycerol in the liver. Which of the following is the enzyme involved in this process?",
       o: [
         "Phosphofructokinase-1 (PFK-1)",
@@ -102,7 +102,7 @@ CVS.add({
         "Glycerol-3-phosphate dehydrogenase"
       ],
       a: 3,
-      ex: "Liver expresses glycerol kinase (glycerol + ATP → glycerol-3-P). Adipocytes lack glycerol kinase and must obtain glycerol-3-P from glycolysis (DHAP via glycerol-3-P dehydrogenase)." },
+      ex: "Liver expresses glycerol kinase (glycerol + ATP → glycerol-3-P). Adipocytes lack glycerol kinase and must obtain glycerol-3-P from glycolysis (DHAP via glycerol-3-P dehydrogenase). AC75 asked which enzyme lets the liver make triacylglycerol from glycerol (glycerokinase); AC78/AC79 asked why adipose tissue must rely on carbohydrate metabolism for TG synthesis (it lacks glycerol kinase)." },
     { t: "q", id: "L9", src: "AC81", core: true, keep: true,
       q: "A patient is presented to the out-patient department. Lab investigations showed hyperglycerolemia and glyceroluria. Which of the following is true?",
       o: [
