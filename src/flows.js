@@ -6,7 +6,7 @@
   var F = window.FLOWS = {};
   var ST = {};
   function r1(x) { return Math.round(x * 10) / 10; }
-  function ul(a) { return '<ul>' + a.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>'; }
+  function ul(a) { return '<ul>' + a.map(function (x) { return CVS.li(x); }).join('') + '</ul>'; }
 
   /* ---------- SVG drawing ---------- */
   function wrapText(x, y, lines, cls, lh) {
@@ -44,15 +44,15 @@
   /* ================= 1. LIPID: Friedewald & WHO Hyperlipoproteinemia (L-C4) ================= */
   var LIPID = { name: 'lipid', W: 960, H: 470, label: 'WHO hyperlipoproteinemia & Friedewald LDL flowchart (Lipid slides p.28–29)',
     N: [
-      { id: 'f1', k: 'q', x: 280, y: 12, w: 400, h: 60, t: ['① Check TG &amp; standing plasma'], s: ['normal TG 45–150 · CHO 120–200 · LDL 60–130 mg/dL'] },
+      { id: 'f1', k: 'q', x: 280, y: 12, w: 400, h: 60, t: ['① Check TG &amp; standing plasma'], s: ['normal TG 45–150, CHO 120–200, LDL 60–130 mg/dL'] },
       { id: 'f2', k: 'q', x: 50, y: 126, w: 320, h: 64, t: ['② Extreme TG (&gt; 500) + creamy layer?'], s: ['chylomicrons float to the top'] },
       { id: 'f3', k: 'q', x: 520, y: 126, w: 380, h: 64, t: ['② Friedewald LDL = TC − HDL − TG/5'], s: ['is calculated LDL &gt; 130 mg/dL?'] },
-      { id: 't1', k: 'leaf', x: 14, y: 256, w: 196, h: 80, t: ['WHO Type I'], s: ['↑↑↑ CM · LPL / Apo C-II', 'Rx: low LCFA + MCFA'] },
+      { id: 't1', k: 'leaf', x: 14, y: 256, w: 196, h: 80, t: ['WHO Type I'], s: ['↑↑↑ CM (LPL / Apo C-II)', 'Rx: low LCFA + MCFA'] },
       { id: 't5', k: 'leaf', x: 226, y: 256, w: 196, h: 80, t: ['WHO Type V'], s: ['↑ VLDL + CM', 'turbid + creamy top'] },
       { id: 'q2', k: 'q', x: 458, y: 256, w: 230, h: 68, t: ['③ TG also &gt; 150?'], s: ['clear vs turbid plasma'] },
       { id: 'q4', k: 'q', x: 716, y: 256, w: 230, h: 68, t: ['③ TG &gt; 150 (VLDL)?'], s: ['LDL normal (&lt; 130)'] },
-      { id: 't2a', k: 'leaf', x: 350, y: 380, w: 190, h: 76, t: ['WHO Type IIa (FH)'], s: ['↑↑ LDL · LDL-R defect', 'clear yellow · xanthoma'] },
-      { id: 't2b', k: 'leaf', x: 556, y: 380, w: 190, h: 76, t: ['WHO Type IIb'], s: ['↑ LDL + VLDL · Apo B', 'turbid plasma'] },
+      { id: 't2a', k: 'leaf', x: 350, y: 380, w: 190, h: 76, t: ['WHO Type IIa (FH)'], s: ['↑↑ LDL (LDL-R defect)', 'clear yellow, xanthoma'] },
+      { id: 't2b', k: 'leaf', x: 556, y: 380, w: 190, h: 76, t: ['WHO Type IIb'], s: ['↑ LDL + VLDL (Apo B)', 'turbid plasma'] },
       { id: 't4', k: 'leaf', x: 762, y: 380, w: 184, h: 76, t: ['WHO Type IV / Norm'], s: ['↑ VLDL (turbid) or normal'] }
     ],
     E: [
@@ -105,10 +105,10 @@
     return { steps: P, dx: dx };
   }
   var LIPID_TXT = {
-    f1: { h: '① Reference ranges &amp; plasma check', b: ['Normal: TC 120–200 · TG 45–150 · LDL 60–130 · HDL 35–75 mg/dL', 'Creamy top layer = chylomicrons (CM) · turbid plasma = VLDL/IDL'], th: 'ชั้นครีมลอยบน = chylomicron · พลาสมาขุ่น = VLDL/IDL' },
-    f2: { h: '② Extreme hypertriglyceridemia (CM)', b: ['Chylomicrons carry dietary TG and float as a creamy top layer on standing plasma', 'Clear underneath = Type I (CM only) · turbid underneath = Type V (CM + VLDL)'], th: 'TG สูงมาก + ชั้นครีม = CM คั่ง (Type I หรือ V)' },
+    f1: { h: '① Reference ranges &amp; plasma check', b: ['Normal (mg/dL):\n- TC 120–200\n- TG 45–150\n- LDL 60–130\n- HDL 35–75', 'Creamy top layer = chylomicrons (CM)', 'turbid plasma = VLDL/IDL'], th: '\n- ชั้นครีมลอยบน = chylomicron\n- พลาสมาขุ่น = VLDL/IDL' },
+    f2: { h: '② Extreme hypertriglyceridemia (CM)', b: ['Chylomicrons carry dietary TG and float as a creamy top layer on standing plasma', 'Clear underneath = Type I (CM only)', 'turbid underneath = Type V (CM + VLDL)'], th: 'TG สูงมาก + ชั้นครีม = CM คั่ง (Type I หรือ V)' },
     f3: { h: '② Friedewald formula', b: ['VLDL has CHO:TG = 1:5 → VLDL-CHO = TG ÷ 5', '<b>LDL = Total CHO − HDL − TG/5</b> (valid when TG &lt; 400 mg/dL)'], th: 'สูตร Friedewald: LDL = TC − HDL − TG/5' },
-    q2: { h: '③ High LDL: check TG', b: ['Isolated ↑ LDL + clear yellow plasma → Type IIa (FH)', '↑ LDL + ↑ TG + turbid plasma → Type IIb (familial combined)'], th: 'LDL สูงอย่างเดียว = IIa · สูงทั้ง LDL และ TG (ขุ่น) = IIb' },
+    q2: { h: '③ High LDL: check TG', b: ['Isolated ↑ LDL + clear yellow plasma → Type IIa (FH)', '↑ LDL + ↑ TG + turbid plasma → Type IIb (familial combined)'], th: '\n- LDL สูงอย่างเดียว = IIa\n- สูงทั้ง LDL และ TG (ขุ่น) = IIb' },
     q4: { h: '③ Normal LDL: check TG', b: ['Normal LDL + high TG + turbid plasma → Type IV (↑ VLDL)', 'Both normal → normal panel'], th: 'LDL ปกติแต่ TG สูง = Type IV (VLDL สูง)' },
     t1: { h: 'WHO Type I', b: ['LPL or Apo C-II deficiency → ↑↑↑ chylomicrons', 'Avoid dietary LCFA; supplement <b>MCFA</b> (bound to albumin, bypasses CM)'], th: 'ขาด LPL หรือ Apo C-II → กิน MCFA แทน LCFA' },
     t5: { h: 'WHO Type V', b: ['↑ VLDL + ↑ CM → turbid plasma with creamy layer', 'Low-fat/low-carb diet + lifestyle + statins'], th: 'สูงทั้ง VLDL และ CM → ขุ่น + มีชั้นครีม' },
@@ -121,7 +121,7 @@
   var ANEMIA = { name: 'anemia', W: 960, H: 440, label: 'B-vitamin anemia workup flowchart (Water-soluble vit slides p.62–73 & Case 4)',
     N: [
       { id: 'mcv', k: 'q', x: 310, y: 10, w: 340, h: 60, t: ['① Check MCV (normal 80–100 fL)'], s: ['microcytic (&lt; 80) vs macrocytic (&gt; 100)'] },
-      { id: 'b6', k: 'leaf', x: 24, y: 130, w: 260, h: 86, t: ['Microcytic Anemia (B6 / Fe)'], s: ['B6 (PLP) → ALA synthase (heme)', 'sideroblastic · normal/high Fe', 'TB/INH → neuropathy + anemia'] },
+      { id: 'b6', k: 'leaf', x: 24, y: 130, w: 260, h: 86, t: ['Microcytic Anemia (B6 / Fe)'], s: ['B6 (PLP) → ALA synthase (heme)', 'sideroblastic (normal/high Fe)', 'TB/INH → neuropathy + anemia'] },
       { id: 'hcy', k: 'q', x: 420, y: 130, w: 380, h: 66, t: ['② Macrocytic + hypersegmented PMNs'], s: ['Check plasma Homocysteine (&gt; 15 μmol/L) &amp; FIGLU'] },
       { id: 'mma', k: 'q', x: 420, y: 248, w: 380, h: 66, t: ['③ Check Methylmalonic Acid (MMA)'], s: ['&gt; 400 nmol/L? (requires adenosyl-B12 only)'] },
       { id: 'b12', k: 'leaf', x: 250, y: 356, w: 310, h: 76, t: ['Vitamin B12 Deficiency'], s: ['↑ MMA + ↑ Hcy + neurologic symptoms', 'folate trap if given B9 alone'] },
@@ -162,11 +162,11 @@
     return { steps: P, dx: dx };
   }
   var ANEMIA_TXT = {
-    mcv: { h: '① MCV splits heme vs DNA defects', b: ['MCV &lt; 80 fL = microcytic (heme synthesis: Fe or B6)', 'MCV &gt; 100 fL = macrocytic megaloblastic (DNA synthesis: B9 or B12)'], th: 'MCV &lt; 80 = ขาด heme (Fe/B6) · MCV &gt; 100 = ขาด DNA (B9/B12)' },
+    mcv: { h: '① MCV splits heme vs DNA defects', b: ['MCV &lt; 80 fL = microcytic (heme synthesis: Fe or B6)', 'MCV &gt; 100 fL = macrocytic megaloblastic (DNA synthesis: B9 or B12)'], th: '\n- MCV &lt; 80 = ขาด heme (Fe/B6)\n- MCV &gt; 100 = ขาด DNA (B9/B12)' },
     b6: { h: 'Vitamin B6 (Pyridoxine)', b: ['PLP is cofactor for ALA synthase (first step of heme synthesis)', 'Sideroblastic microcytic anemia with normal/high serum Fe; triggered by INH (TB drug)'], th: 'B6 เป็น cofactor ของ ALA synthase → ขาดแล้วซีดเม็ดเล็กแต่เหล็กปกติ/สูง' },
     hcy: { h: '② Homocysteine &amp; FIGLU', b: ['Methionine synthase needs BOTH 5-methyl-THF (B9) and methyl-B12 → Hcy ↑ in BOTH', 'Histidine loading (FIGLU) also rises in BOTH (due to methyl-folate trap in B12 def.)'], th: 'Homocysteine และ FIGLU สูงได้ทั้ง B9 และ B12 จึงแยกกันไม่ได้' },
     mma: { h: '③ Methylmalonic acid (MMA)', b: ['Methylmalonyl-CoA → succinyl-CoA requires adenosyl-B12 ONLY (no folate)', 'Elevated MMA + neurologic symptoms = B12 deficiency'], th: 'MMA สูงเฉพาะขาด B12 เพราะต้องใช้ adenosyl-B12 เปลี่ยนเป็น succinyl-CoA' },
-    b12: { h: 'Vitamin B12 Deficiency', b: ['Sources: animal foods only · Causes: vegan, pernicious anemia, gastrectomy, pancreatitis, D. latum, Crohn ileum', 'High MMA + neuropathies + methyl-folate trap'], th: 'ขาด B12: MMA สูง + มีอาการระบบประสาท + เกิด methyl-folate trap' },
+    b12: { h: 'Vitamin B12 Deficiency', b: ['Sources: animal foods only', 'Causes: vegan, pernicious anemia, gastrectomy, pancreatitis, D. latum, Crohn ileum', 'High MMA + neuropathies + methyl-folate trap'], th: 'ขาด B12: MMA สูง + มีอาการระบบประสาท + เกิด methyl-folate trap' },
     b9: { h: 'Folate (B9) Deficiency', b: ['Normal MMA, NO neurologic symptoms, ↑ Hcy, ↑ FIGLU', 'Defective 1-carbon / methyl transfer → impaired dUMP → dTMP'], th: 'ขาด B9: MMA ปกติ ไม่มีอาการประสาท เสียการส่งหมู่เมทิล/1-C' }
   };
 
@@ -174,11 +174,11 @@
   var FUEL = { name: 'fuel', W: 960, H: 400, label: 'Fed to prolonged starvation metabolic fuel switch (Organ metabolism slides p.39–48)',
     N: [
       { id: 'ins', k: 'q', x: 310, y: 10, w: 340, h: 58, t: ['① Insulin / Glucagon ratio'], s: ['hours since last meal (or T1DM insulin loss)'] },
-      { id: 'fed', k: 'leaf', x: 14, y: 120, w: 206, h: 124, t: ['Fed State (0–3 h)'], s: ['↑ Insulin · ↓ Glucagon', 'Liver: glycogenesis, FA/TG', 'Adipose: LPL ↑, GLUT4 ↑', 'Brain: glucose'] },
-      { id: 'fast', k: 'leaf', x: 244, y: 120, w: 214, h: 124, t: ['Fasting (4–24 h)'], s: ['↓ Insulin · ↑ Glucagon', 'Liver: glycogenolysis + GNG', 'Adipose: HSL ↑ → FFA', 'Brain: glucose'] },
+      { id: 'fed', k: 'leaf', x: 14, y: 120, w: 206, h: 124, t: ['Fed State (0–3 h)'], s: ['↑ Insulin, ↓ Glucagon', 'Liver: glycogenesis, FA/TG', 'Adipose: LPL ↑, GLUT4 ↑', 'Brain: glucose'] },
+      { id: 'fast', k: 'leaf', x: 244, y: 120, w: 214, h: 124, t: ['Fasting (4–24 h)'], s: ['↓ Insulin, ↑ Glucagon', 'Liver: glycogenolysis + GNG', 'Adipose: HSL ↑ → FFA', 'Brain: glucose'] },
       { id: 's13', k: 'leaf', x: 482, y: 120, w: 214, h: 124, t: ['Starvation (1–3 d)'], s: ['Glycogen depleted (~24 h)', 'Liver + Kidney GNG ↑↑', 'Muscle shifts to FFA', 'Ketogenesis ramping up'] },
       { id: 's3p', k: 'leaf', x: 720, y: 120, w: 226, h: 124, t: ['Starvation (&gt; 3 d) / Keto'], s: ['↑↑ β-ox &amp; Ketogenesis', 'Brain switches to KETONES', 'GNG &amp; proteolysis ↓', 'RBCs still need glucose'] },
-      { id: 'dka', k: 'cause', x: 260, y: 292, w: 440, h: 92, t: ['T1DM / DKA (uncontrolled fasting mimic)'], s: ['Absent insulin → HSL ↑↑, β-ox ↑↑, ketogenesis ↑↑ despite hyperglycemia', 'Fruity acetone breath · ketonemia · ketonuria · Kussmaul breathing'] }
+      { id: 'dka', k: 'cause', x: 260, y: 292, w: 440, h: 92, t: ['T1DM / DKA (uncontrolled fasting mimic)'], s: ['Absent insulin → HSL ↑↑, β-ox ↑↑, ketogenesis ↑↑ despite hyperglycemia', 'Fruity acetone breath, ketonemia, ketonuria, Kussmaul breathing'] }
     ],
     E: [
       { f: 'ins', to: 'fed', p: [[360, 68], [360, 92], [117, 92], [117, 120]], l: [210, 86, '0–3 h (High I/G)'] },
@@ -225,7 +225,7 @@
     return { steps: P, dx: ['Prolonged starvation (brain uses ketone bodies)'] };
   }
   var FUEL_TXT = {
-    ins: { h: '① Insulin / Glucagon switch', b: ['High I/G → storage (LPL, ACC, glycogen synthase, PFK-1 ON)', 'Low I/G → mobilization (HSL, CPT-I, glycogen phosphorylase, FBPase-1 ON)'], th: 'Insulin สูง = เก็บสะสม · Glucagon สูง = สลายมาใช้' },
+    ins: { h: '① Insulin / Glucagon switch', b: ['High I/G → storage (LPL, ACC, glycogen synthase, PFK-1 ON)', 'Low I/G → mobilization (HSL, CPT-I, glycogen phosphorylase, FBPase-1 ON)'], th: '\n- Insulin สูง = เก็บสะสม\n- Glucagon สูง = สลายมาใช้' },
     fed: { h: 'Fed state (0–3 h)', b: ['Exogenous glucose fuels all organs; excess stored as liver/muscle glycogen and adipose TG'], th: 'หลังอาหาร: เก็บไกลโคเจน + สร้างกรดไขมัน/TG' },
     fast: { h: 'Fasting (4–24 h)', b: ['Liver glycogenolysis maintains blood glucose; adipose HSL releases FFA (for muscle/liver) and glycerol (for GNG)'], th: 'อดอาหารระยะสั้น: สลายไกลโคเจนตับ + เริ่ม GNG + HSL ปล่อย FFA' },
     s13: { h: 'Starvation days 1–3', b: ['Liver glycogen exhausted after ~1 day; hepatic + renal GNG peaks using lactate, alanine (Cahill cycle), and glycerol'], th: 'อด 1–3 วัน: ไกลโคเจนหมด ต้องพึ่ง GNG จากตับและไต' },
@@ -265,10 +265,10 @@
     dxLabel: 'Lab signature',
     def: { name: 'urea', W: 960, H: 410, label: 'Urea cycle defect and lab signature map',
       N: [
-        { id: 'nh3', k: 'st', x: 16, y: 20, w: 170, h: 58, t: ['NH₄⁺ + HCO₃⁻'], s: ['matrix · +2 ATP'] },
+        { id: 'nh3', k: 'st', x: 16, y: 20, w: 170, h: 58, t: ['NH₄⁺ + HCO₃⁻'], s: ['matrix; +2 ATP'] },
         { id: 'cpsi', k: 'q', x: 224, y: 20, w: 190, h: 58, t: ['① CPS-I'], s: ['needs N-acetylglutamate'] },
         { id: 'cp', k: 'st', x: 452, y: 20, w: 176, h: 58, t: ['Carbamoyl-P'], s: ['mitochondria'] },
-        { id: 'otc', k: 'q', x: 666, y: 20, w: 160, h: 58, t: ['② OTC'], s: ['X-linked · + ornithine'] },
+        { id: 'otc', k: 'q', x: 666, y: 20, w: 160, h: 58, t: ['② OTC'], s: ['X-linked; + ornithine'] },
         { id: 'oro', k: 'cause', x: 452, y: 136, w: 176, h: 64, t: ['Orotic Acid ↑↑'], s: ['leaks to cytosol', 'pyrimidine pathway'] },
         { id: 'cit', k: 'st', x: 666, y: 136, w: 160, h: 64, t: ['Citrulline'], s: ['exits to cytosol'] },
         { id: 'ass', k: 'q', x: 666, y: 248, w: 160, h: 58, t: ['③ ASS (+ Asp)'], s: ['→ argininosuccinate'] },
@@ -292,11 +292,11 @@
     },
     txt: {
       nh3: { h: 'Free NH₄⁺ + HCO₃⁻', b: ['From hepatic glutamate dehydrogenase (GDH); toxic to brain if urea cycle blocks'], th: 'แอมโมเนียอิสระจาก GDH → เป็นพิษต่อสมองหากเข้า urea cycle ไม่ได้' },
-      cpsi: { h: '① CPS-I (mitochondria)', b: ['Rate-limiting step; requires allosteric activator N-acetylglutamate (from NAGS)', 'Deficiency: severe ↑ NH₃, ↓ citrulline, NO orotic acid'], th: 'CPS-I ต้องใช้ N-acetylglutamate กระตุ้น · ขาดแล้วไม่มี orotic acid สูง' },
+      cpsi: { h: '① CPS-I (mitochondria)', b: ['Rate-limiting step; requires allosteric activator N-acetylglutamate (from NAGS)', 'Deficiency: severe ↑ NH₃, ↓ citrulline, NO orotic acid'], th: 'CPS-I:\n- ต้องใช้ N-acetylglutamate กระตุ้น\n- ขาดแล้วไม่มี orotic acid สูง' },
       cp: { h: 'Carbamoyl phosphate', b: ['Made in mitochondria by CPS-I; backs up only when OTC is blocked'], th: 'คั่งเมื่อขาด OTC เท่านั้น' },
       otc: { h: '② Ornithine transcarbamoylase (OTC)', b: ['Most common urea cycle defect (X-linked); joins carbamoyl-P + ornithine → citrulline'], th: 'ขาด OTC พบบ่อยสุด (X-linked) → carbamoyl-P รั่วไปสร้าง orotic acid' },
       oro: { h: 'Orotic acid ↑↑', b: ['Mitochondrial carbamoyl-P leaks into cytosol and enters pyrimidine synthesis → ↑ orotic acid in blood/urine'], th: 'แยก OTCD จาก CPS-I def. ด้วย orotic acid ที่สูงมาก' },
-      cit: { h: 'Citrulline', b: ['Low in CPS-I / NAGS / OTC defects; high in ASS defect (citrullinemia)'], th: 'Citrulline ต่ำใน CPS-I/OTC · สูงใน ASS def.' },
+      cit: { h: 'Citrulline', b: ['Low in CPS-I / NAGS / OTC defects; high in ASS defect (citrullinemia)'], th: 'Citrulline:\n- ต่ำใน CPS-I/OTC\n- สูงใน ASS def.' },
       ass: { h: '③ Argininosuccinate synthetase (ASS)', b: ['Adds 2nd nitrogen from aspartate (costs ATP → AMP + PPi)'], th: 'รับไนโตรเจนตัวที่ 2 จาก aspartate' },
       asl: { h: '④ Argininosuccinate lyase (ASL)', b: ['Cleaves to arginine + fumarate (links urea cycle to TCA cycle)'], th: 'ปล่อย fumarate เชื่อมเข้า TCA cycle' },
       arg: { h: 'Arginine', b: ['Accumulates ONLY in arginase deficiency; normally activates NAGS'], th: 'Arginine สูงเฉพาะขาด arginase' },
@@ -339,7 +339,7 @@
         { id: 'gng', k: 'q', x: 14, y: 204, w: 214, h: 66, t: ['Pyruvate → Lactate', 'OAA → Malate'], s: ['GNG substrates stolen'] },
         { id: 'lac', k: 'q', x: 254, y: 204, w: 214, h: 66, t: ['Blood Lactate ↑↑'], s: ['competes at renal URAT1'] },
         { id: 'fat', k: 'q', x: 494, y: 204, w: 214, h: 66, t: ['DHAP → G3P ↑', 'β-Oxidation ↓'], s: ['fatty acyl-CoA + G3P → TG'] },
-        { id: 'tca', k: 'q', x: 734, y: 204, w: 212, h: 66, t: ['TCA Cycle Stalls'], s: ['OAA depleted · ATP high'] },
+        { id: 'tca', k: 'q', x: 734, y: 204, w: 212, h: 66, t: ['TCA Cycle Stalls'], s: ['OAA depleted', 'ATP high'] },
         { id: 'hypo', k: 'leaf', x: 14, y: 318, w: 214, h: 66, t: ['Hypoglycemia'], s: ['gluconeogenesis blocked', '(AC80 E6)'] },
         { id: 'gout', k: 'leaf', x: 254, y: 318, w: 214, h: 66, t: ['Lactic Acidosis', '&amp; Hyperuricemia'], s: ['↓ urate excretion → gout'] },
         { id: 'fliv', k: 'leaf', x: 494, y: 318, w: 214, h: 66, t: ['Fatty Liver', '&amp; Hyperlipidemia'], s: ['hepatic TG &amp; VLDL ↑'] },
@@ -438,14 +438,14 @@
   function panel(name, st, vs) {
     var D = DEFS[name], steps = st.res ? st.res.steps : [], h = '';
     if (st.res && steps.length && st.step) {
-      h += '<ol class="fx-trail">' + steps.slice(0, st.step).map(function (s, i) { return '<li' + (i === st.step - 1 ? ' class="now"' : '') + '>' + s.why + '</li>'; }).join('') + '</ol>';
+      h += '<ol class="fx-trail">' + steps.slice(0, st.step).map(function (s, i) { return '<li' + (i === st.step - 1 ? ' class="now"' : '') + '>' + CVS.sub(s.why) + '</li>'; }).join('') + '</ol>';
       if (st.step >= steps.length && st.res.dx && st.res.dx.length) {
         h += '<p class="fx-dx"><span>' + (D.dxLabel || 'Result') + '</span>' + st.res.dx.join(' → ') + '</p>';
       }
     }
     var key = st.sel || vs.cur, t = key && D.txt[key];
     if (t) {
-      h += '<div class="fx-explain"><h4>' + t.h + '</h4>' + ul(t.b) + (t.th ? '<p class="fx-th">' + t.th + '</p>' : '') + '</div>';
+      h += '<div class="fx-explain"><h4>' + t.h + '</h4>' + ul(t.b) + (t.th ? '<div class="fx-th">' + CVS.sub(t.th) + '</div>' : '') + '</div>';
     } else if (!st.res) {
       h += '<p class="fx-idle">' + (D.idle || 'Click any box to read what it means, or load a case.') + '</p>';
     }

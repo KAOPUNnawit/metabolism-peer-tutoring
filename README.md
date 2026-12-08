@@ -8,8 +8,8 @@ Question-first peer-tutoring material for **3050108 Cell Biology & Medical Bioch
 |---|---|
 | **Student deck** (shown in the video) | https://kaopunnawit.github.io/metabolism-peer-tutoring/student.html |
 | **Tutor deck** (second screen: answers, Thai notes, script) | https://kaopunnawit.github.io/metabolism-peer-tutoring/tutor.html |
-| **AC-based learning PDF** (blanks empty, answers at the back) | https://kaopunnawit.github.io/metabolism-peer-tutoring/metabolism-part2-ac-based-learning.pdf?v=bacebd16 |
-| **Tutor PDF** (every blank, answer, SAY line and tutor note revealed) | https://kaopunnawit.github.io/metabolism-peer-tutoring/metabolism-part2-tutor.pdf?v=4cf0ca69 |
+| **AC-based learning PDF** (blanks empty, answers at the back) | https://kaopunnawit.github.io/metabolism-peer-tutoring/metabolism-part2-ac-based-learning.pdf?v=d91e8086 |
+| **Tutor PDF** (every blank, answer, SAY line and tutor note revealed) | https://kaopunnawit.github.io/metabolism-peer-tutoring/metabolism-part2-tutor.pdf?v=992e9877 |
 
 Open the student and tutor decks in the same browser and tick *Follow student* in the tutor deck: it jumps to whatever card the student deck shows.
 

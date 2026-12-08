@@ -96,7 +96,7 @@ CVS.add({
       a: 1,
       ex: "Each G1P isomerizes to G6P without spending the hexokinase ATP → yields 3 net ATP in anaerobic glycolysis (30 × 3 = 90 ATP). Each free glucose (from α-1,6 debranching) spends 1 ATP at hexokinase → yields 2 net ATP (10 × 2 = 20 ATP). Total = 90 + 20 = 110 ATP. AC76/AC77 asked the muscle version (40 G1P + 4 glucose, all anaerobic): 40 × 3 + 4 × 2 = 128 ATP." },
     { t: "q", id: "C18", src: "AC82 draft", core: true, keep: true,
-      q: "ตัดตรงกิ่ง glycogen (ลึกสุด) · มี defect ที่ glycogen debranching enzyme ถามพันธะที่ตัด <span class=\"muted\">(A defect in glycogen debranching enzyme impairs cleavage of which glycosidic bond at glycogen branch points?)</span>",
+      q: "ตัดตรงกิ่ง glycogen (ลึกสุด)<br>มี defect ที่ glycogen debranching enzyme ถามพันธะที่ตัด <span class=\"muted\">(A defect in glycogen debranching enzyme impairs cleavage of which glycosidic bond at glycogen branch points?)</span>",
       o: ["α-1,6", "α-1,4", "α-1,2", "β-1,4", "β-1,6"],
       a: 0,
       ex: "Glycogen phosphorylase cleaves linear α-1,4 linkages (yielding G1P), while the α-1,6-glucosidase activity of glycogen debranching enzyme cleaves the final α-1,6 branch-point linkage to release free glucose." },

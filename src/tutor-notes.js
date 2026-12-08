@@ -28,14 +28,14 @@ window.TUTOR_NOTES = {
     "FADH2 --> [II] (0H+) --/                                      ^ CN-, CO, N3-"
   ] },
   "I-C5": { b: [
-    "จำแยกกราฟ O₂ consumption กับ ATP synthesis (แบบรูป Lehninger ในเฉลย AC81): ใส่ Oligomycin → ทั้ง O₂ และ ATP นิ่งเป็นเส้นตรง · เติม DNP (uncoupler) → O₂ พุ่งชันขึ้นทันทีแต่ ATP ยังนิ่ง!",
+    "จำแยกกราฟ O₂ consumption กับ ATP synthesis (แบบรูป Lehninger ในเฉลย AC81):\n- ใส่ Oligomycin → ทั้ง O₂ และ ATP นิ่งเป็นเส้นตรง\n- เติม DNP (uncoupler) → O₂ พุ่งชันขึ้นทันทีแต่ ATP ยังนิ่ง!",
     "<b>จุดต้องระวังตอนสอน AC80 I8 (Cyanide)</b>: เฉลย PS81 ตอบ E (ROS) แต่ในคำอธิบายเฉลยเองก็ยอมรับว่า A (O₂ consumption ลด) และ B (glycolysis เพิ่ม) ก็ถูกทางชีวเคมีด้วย → ให้นิสิตจำแนวคิดครบทั้ง 3 ข้อ",
     "Thermogenin (UCP1) ใน brown adipose tissue ของทารกแรกเกิดคือ uncoupler ตามธรรมชาติ ใช้สร้างความร้อนโดยไม่ต้องสั่น (non-shivering thermogenesis)"
   ] },
 
   /* ---------- C · Carbohydrate Metabolism ---------- */
   "C-C1": { b: [
-    "วิธีจำ Epimer ของ D-Glucose: <b>M</b>annose = C-<b>2</b> (M คว่ำเหมือนเลข 2 โค้ง) · <b>G</b>alactose = C-<b>4</b> (Galactose มี 4 พยางค์ กา-แลก-โทส + เอนไซม์ 4-epimerase)",
+    "วิธีจำ Epimer ของ D-Glucose:\n- <b>M</b>annose = C-<b>2</b> (M คว่ำเหมือนเลข 2 โค้ง)\n- <b>G</b>alactose = C-<b>4</b> (Galactose มี 4 พยางค์ กา-แลก-โทส + เอนไซม์ 4-epimerase)",
     "แยก <b>Glycation</b> (น้ำตาลเกาะโปรตีนเองแบบ non-enzymatic → HbA1c, AGEs ในเบาหวาน) ออกจาก <b>Glycosylation</b> (ใช้เอนไซม์ใน ER/Golgi เติมสายน้ำตาลให้โปรตีน)",
     "ในคลินิกถ้าผู้ป่วยมีภาวะเม็ดเลือดแดงแตกง่าย (hemolysis) ค่า HbA1c จะต่ำหลอกเพราะ RBC อายุสั้นลง → เปลี่ยนไปตรวจ glycated albumin หรือ fructosamine (ย้อนหลัง 2–3 สัปดาห์) แทน"
   ] },
@@ -50,7 +50,7 @@ window.TUTOR_NOTES = {
   "C-C3": { b: [
     "สูตรจำ 5 coenzymes ของ PDHc / α-KGDH / BCKDH: <b>T</b>ender <b>L</b>oving <b>C</b>are <b>F</b>or <b>N</b>obody = TPP (B1), Lipoate, CoA (B5), FAD (B2), NAD⁺ (B3)",
     "การที่ PDH เป็นปฏิกิริยาผันกลับไม่ได้คือเหตุผลสำคัญว่าทำไมร่างกายจึง<b>เปลี่ยนกรดไขมัน (even-chain → acetyl-CoA) กลับเป็นกลูโคสไม่ได้</b>",
-    "Shuttle สองแบบที่ทำให้ได้ 36 vs 38 ATP: Malate-aspartate shuttle (หัวใจ, ตับ) คืนเป็น NADH ใน matrix → 38 ATP · Glycerol-3-P shuttle (กล้ามเนื้อลาย, สมอง) ส่งเข้า FADH₂ → 36 ATP"
+    "Shuttle สองแบบที่ทำให้ได้ 36 vs 38 ATP:\n- Malate-aspartate shuttle (หัวใจ, ตับ) คืนเป็น NADH ใน matrix → 38 ATP\n- Glycerol-3-P shuttle (กล้ามเนื้อลาย, สมอง) ส่งเข้า FADH₂ → 36 ATP"
   ] },
   "C-C4": { b: [
     "สูตรจำ 3 เอนไซม์หลักที่ใช้ <b>Biotin (B7)</b> ในคอร์สนี้ = <b>ABC</b> (หรือ PCC/PC/ACC): Pyruvate carboxylase (GNG), Acetyl-CoA carboxylase (FA synthesis), Propionyl-CoA carboxylase (odd-chain FA / VOMIT)",
@@ -59,20 +59,20 @@ window.TUTOR_NOTES = {
   ] },
   "C-C5": { b: [
     "เทคนิคคิดเลขข้อสอบ AC80 C10 อย่างไว: G1P จาก glycogen phosphorylase ข้ามด่าน hexokinase จึงประหยัดไป 1 ATP → <b>G1P = 3 ATP</b>, <b>Free glucose = 2 ATP</b> ในภาวะ anaerobic → 30×3 + 10×2 = 110 ATP",
-    "จำกฎ phosphorylation ง่าย ๆ ในช่วงอดอาหาร (Glucagon/Epinephrine = <b>P</b>hosphorylation): เอนไซม์ฝั่ง<b>สลาย</b> (Glycogen <b>P</b>hosphorylase, HSL) จะ <b>ON</b> · เอนไซม์ฝั่ง<b>สร้าง</b> (Glycogen synthase, ACC, HMG-CoA reductase) จะ <b>OFF</b>"
+    "จำกฎ phosphorylation ง่าย ๆ ในช่วงอดอาหาร (Glucagon/Epinephrine = <b>P</b>hosphorylation):\n- เอนไซม์ฝั่ง<b>สลาย</b> (Glycogen <b>P</b>hosphorylase, HSL) จะ <b>ON</b>\n- เอนไซม์ฝั่ง<b>สร้าง</b> (Glycogen synthase, ACC, HMG-CoA reductase) จะ <b>OFF</b>"
   ] },
   "C-C6": { b: [
-    "แยก 2 โรคที่เกี่ยวข้องกับ NADPH ให้ขาด: ขาด <b>NADPH oxidase</b> = Chronic Granulomatous Disease (WBC สร้าง O₂•⁻ ไม่ได้ → ติดเชื้อซ้ำซาก, ตรวจ DHR/NBT) · ขาด <b>G6PD</b> = RBC ขาด NADPH → GSH หมด → เม็ดเลือดแดงแตก (พบ Heinz bodies + bite cells)",
+    "แยก 2 โรคที่เกี่ยวข้องกับ NADPH ให้ขาด:\n- ขาด <b>NADPH oxidase</b> = Chronic Granulomatous Disease (WBC สร้าง O₂•⁻ ไม่ได้ → ติดเชื้อซ้ำซาก, ตรวจ DHR/NBT)\n- ขาด <b>G6PD</b> = RBC ขาด NADPH → GSH หมด → เม็ดเลือดแดงแตก (พบ Heinz bodies + bite cells)",
     "G6PD deficiency พบมากในเอเชียตะวันออกเฉียงใต้เพราะพาหะต้านมาลาเรียได้ดีกว่า (balanced polymorphism) เป็น X-linked recessive",
     "Transketolase ในช่วง non-oxidative ของ PPP ใช้ TPP (B1) → เป็นหลักการของ Erythrocyte Transketolase (ETK) test ในบทวิตามิน"
   ] },
   "C-C7": { b: [
-    "แยก 2 เอนไซม์ใน Galactosemia: ขาด <b>GALT</b> = Classical galactosemia (รุนแรง: ตับโต, ดีซ่าน, ท้องเสีย, เสี่ยงติดเชื้อ E. coli sepsis, ต้อกระจก) · ขาด <b>Galactokinase</b> = Non-classical (อาการเบากว่า เด่นที่ต้อกระจกจาก galactitol คั่งในเลนส์ตา)",
-    "เปรียบเทียบกับ Fructose: ขาด <b>Fructokinase</b> = Essential fructosuria (ไม่รุนแรง) · ขาด <b>Aldolase B</b> = Hereditary fructose intolerance (F1P คั่งดึง Pi หมด → น้ำตาลต่ำและตับวายหลังกินผลไม้/ซูโครส)",
+    "แยก 2 เอนไซม์ใน Galactosemia:\n- ขาด <b>GALT</b> = Classical galactosemia (รุนแรง: ตับโต, ดีซ่าน, ท้องเสีย, เสี่ยงติดเชื้อ E. coli sepsis, ต้อกระจก)\n- ขาด <b>Galactokinase</b> = Non-classical (อาการเบากว่า เด่นที่ต้อกระจกจาก galactitol คั่งในเลนส์ตา)",
+    "เปรียบเทียบกับ Fructose:\n- ขาด <b>Fructokinase</b> = Essential fructosuria (ไม่รุนแรง)\n- ขาด <b>Aldolase B</b> = Hereditary fructose intolerance (F1P คั่งดึง Pi หมด → น้ำตาลต่ำและตับวายหลังกินผลไม้/ซูโครส)",
     "Aldose reductase เปลี่ยนทั้ง glucose → sorbitol (ต้อกระจกในเบาหวาน) และ galactose → galactitol (ต้อกระจกใน galactosemia)"
   ] },
   "C-C8": { b: [
-    "จำ GLUT 1–4 แบบไว: <b>1</b> = หนึ่งเดียวที่เลี้ยง RBC/สมอง · <b>2</b> = สองทาง (bidirectional, ตับ/β-cell, Km สูง) · <b>3</b> = ทั่วไป + นิวโรน/WBC · <b>4</b> = โฟร์อินซูลิน (กล้ามเนื้อ + ไขมัน)",
+    "จำ GLUT 1–4 แบบไว:\n- <b>1</b> = หนึ่งเดียวที่เลี้ยง RBC/สมอง\n- <b>2</b> = สองทาง (bidirectional, ตับ/β-cell, Km สูง)\n- <b>3</b> = ทั่วไป + นิวโรน/WBC\n- <b>4</b> = โฟร์อินซูลิน (กล้ามเนื้อ + ไขมัน)",
     "กลไกที่การออกกำลังกายช่วยลดน้ำตาลในเบาหวานชนิดที่ 2: การหดตัวของกล้ามเนื้อ (AMPK) สามารถกระตุ้นให้ GLUT4 เคลื่อนขึ้นผิวเซลล์ได้โดยไม่ต้องพึ่งอินซูลิน"
   ] },
 
@@ -80,7 +80,7 @@ window.TUTOR_NOTES = {
   "A-C1": { b: [
     "สูตรจำ Essential AAs จากสไลด์: <b>Try THis VIP MaLL</b> = Trp, Thr, His, Val, Ile, Phe, Met, Leu, Lys (+ Arginine ในทารกที่ urea cycle ยังไม่เต็มที่)",
     "แยกบทบาท <b>E1 / E2 / E3</b>: E1 (activating, ใช้ ATP, มีน้อยชนิด) → E2 (conjugating) → <b>E3 (ligase, มีหลายร้อยชนิด เลือกจับโปรตีนเป้าหมายอย่างจำเพาะ)</b> จึงตอบ E3 ใน AC80 A2",
-    "จำความต่าง K48 vs K63 polyubiquitin: ต่อที่ <b>Lys48</b> = ส่งไปทำลายที่ 26S proteasome · ต่อที่ <b>Lys63</b> = สัญญาณ DNA repair / trafficking (ไม่ได้ส่งทำลาย)"
+    "จำความต่าง K48 vs K63 polyubiquitin:\n- ต่อที่ <b>Lys48</b> = ส่งไปทำลายที่ 26S proteasome\n- ต่อที่ <b>Lys63</b> = สัญญาณ DNA repair / trafficking (ไม่ได้ส่งทำลาย)"
   ] },
   "A-C2": { b: [
     "AST (GOT) และ ALT (GPT) ในผลตรวจเลือดคลินิกก็คือเอนไซม์ transaminase ที่รั่วออกมาเมื่อเซลล์ตับ (ALT จำเพาะตับกว่า) หรือกล้ามเนื้อ/หัวใจ (AST) บาดเจ็บ",
@@ -92,8 +92,9 @@ window.TUTOR_NOTES = {
     "เน้นว่า astrocyte เป็นเซลล์หลักที่มี glutamine synthetase ในสมอง เมื่อ glutamine คั่งจะเกิด osmotic swelling → cerebral edema"
   ] },
   "A-C4": { b: [
-    "จำเอนไซม์ 5 ขั้นของ Urea cycle: <b>C</b>PS-I → <b>O</b>TC (ในไมโทคอนเดรีย) → <b>A</b>SS → <b>A</b>SL → <b>A</b>rginase (ใน cytosol) · โดย NAGS สร้าง N-acetylglutamate มาเปิดสวิตช์ CPS-I (และ Arginine กระตุ้น NAGS)",
-    "จุดแยกข้อสอบที่ออกซ้ำบ่อยมาก: <b>OTCD</b> = Orotic acid สูง + Citrulline ต่ำ · <b>CPS-I / NAGS def.</b> = Orotic acid ปกติ/ต่ำ + Citrulline ต่ำ · <b>Arginase def.</b> = Arginine สูง + แอมโมเนียสูงไม่รุนแรง (AC81 A8)",
+    "จำเอนไซม์ 5 ขั้นของ Urea cycle: <b>C</b>PS-I → <b>O</b>TC (ในไมโทคอนเดรีย) → <b>A</b>SS → <b>A</b>SL → <b>A</b>rginase (ใน cytosol)",
+    "NAGS สร้าง N-acetylglutamate มาเปิดสวิตช์ CPS-I (และ Arginine กระตุ้น NAGS)",
+    "จุดแยกข้อสอบที่ออกซ้ำบ่อยมาก:\n- <b>OTCD</b> = Orotic acid สูง + Citrulline ต่ำ\n- <b>CPS-I / NAGS def.</b> = Orotic acid ปกติ/ต่ำ + Citrulline ต่ำ\n- <b>Arginase def.</b> = Arginine สูง + แอมโมเนียสูงไม่รุนแรง (AC81 A8)",
     "อย่าหลงกลตัวเลือก <b>CPS-II</b>! CPS-II อยู่ใน cytosol เพื่อสร้าง pyrimidine ไม่เกี่ยวกับ urea cycle เลย"
   ], d: [
     "Mitochondria: NH4+ + HCO3- --[CPS-I (+NAG)]--> Carbamoyl-P --[OTC]--> Citrulline",
@@ -102,7 +103,7 @@ window.TUTOR_NOTES = {
     "Cytosol:      Citrulline + Asp --[ASS]--> AS --[ASL]--> Arg (+Fumarate) --[Arginase]--> Urea"
   ] },
   "A-C5": { b: [
-    "จำง่ายสุดในโลก: Purely ketogenic มีแค่ <b>2L = Leucine &amp; Lysine</b> · ทั้งสองแบบมี 5 ตัว <b>WIFTY</b> (Trp, Ile, Phe, Thr, Tyr) · ที่เหลืออีก 13 ตัวเป็น glucogenic ล้วน",
+    "จำง่ายสุดในโลก:\n- Purely ketogenic มีแค่ <b>2L = Leucine &amp; Lysine</b>\n- ทั้งสองแบบมี 5 ตัว <b>WIFTY</b> (Trp, Ile, Phe, Thr, Tyr)\n- ที่เหลืออีก 13 ตัวเป็น glucogenic ล้วน",
     "สูตรจำกลุ่มที่เข้า <b>Succinyl-CoA</b>: <b>VOMIT</b> (Valine, Odd-chain FA, Methionine, Isoleucine, Threonine) — ดังนั้น AC81 A11 ถามตัวที่เข้า succinyl-CoA ไม่ได้ ตอบ <b>Leucine</b> ทันที!",
     "Glycine → Glyoxylate → Oxalate: ถ้าขาด alanine-glyoxylate aminotransferase ใน peroxisome จะเกิด Primary hyperoxaluria (นิ่วไตในเด็ก)"
   ] },
@@ -112,7 +113,7 @@ window.TUTOR_NOTES = {
     "BH₄ (tetrahydrobiopterin) ไม่ใช่วิตามิน ร่างกายสร้างจาก GTP ได้เอง และใช้ร่วมใน PAH, Tyr hydroxylase, Trp hydroxylase และ NOS"
   ] },
   "A-C7": { b: [
-    "Homocysteinemia มี 3 วิตามินที่เกี่ยวข้อง: <b>B6 (PLP)</b> สำหรับ cystathionine β-synthase (AC81 A20) · <b>B9 + B12</b> สำหรับ methionine synthase → ในคลินิกจึงมักเสริมทั้ง B6, B9, B12 เพื่อลดความเสี่ยงโรคหลอดเลือด",
+    "Homocysteinemia มี 3 วิตามินที่เกี่ยวข้อง:\n- <b>B6 (PLP)</b> สำหรับ cystathionine β-synthase (AC81 A20)\n- <b>B9 + B12</b> สำหรับ methionine synthase → ในคลินิกจึงมักเสริมทั้ง B6, B9, B12 เพื่อลดความเสี่ยงโรคหลอดเลือด",
     "Cystathionine β-synthase deficiency (Classic homocystinuria) นอกจากหลอดเลือดอุดตันแล้ว ยังมีลักษณะคล้าย Marfan (สูงผอม) แต่เลนส์ตาเคลื่อนลงล่างเข้าใน (downward &amp; inward, Organ metab slide p.51)",
     "MSUD (ขาด BCKDH — complex เดียวกับที่ต้องใช้ B1/TPP): บางรายที่เป็น thiamine-responsive MSUD ตอบสนองต่อวิตามิน B1 ขนาดสูงได้"
   ], d: [
@@ -128,14 +129,15 @@ window.TUTOR_NOTES = {
     "ในภาวะ metabolic acidosis ตับโซน periportal ลดการสร้าง urea (ซึ่งกิน HCO₃⁻ ไป 2 โมเลกุลต่อยูเรีย 1 ตัว) แล้วให้โซน perivenous สร้าง glutamine ส่งไปไตแทน → ประหยัด HCO₃⁻ และได้ NH₄⁺ พากรดออกทางปัสสาวะ"
   ] },
   "A-C9": { b: [
-    "สูตรจำวัตถุดิบสร้าง <b>Creatine</b>: <b>G-A-M</b> = Glycine + Arginine + Methionine (SAM) · ส่วน <b>Carnitine</b> = Lysine + Methionine (SAM) — ระวังสับสนใน Pre-Q p.103!",
+    "สูตรจำวัตถุดิบสร้าง <b>Creatine</b>: <b>G-A-M</b> = Glycine + Arginine + Methionine (SAM)",
+    "<b>Carnitine</b> = Lysine + Methionine (SAM) — ระวังสับสนใน Pre-Q p.103!",
     "จำสไลด์เสริมของ อ.พรชัยเรื่องสารทำให้ผิวขาว: Glutathione, Arbutin และ Thiamidol (จับ Cu⁺ ใน active site แรงกว่า arbutin 1,000 เท่า) ยับยั้ง tyrosinase",
     "Scombroid poisoning (แพ้ปลาทูน่า/แมคเคอเรลไม่สด): แบคทีเรียเปลี่ยน histidine เป็น histamine ทำให้หน้าแดง คัน คล้ายแพ้อาหารทะเลแต่จริง ๆ คือพิษ histamine"
   ] },
 
   /* ---------- N · Nucleotide Metabolism ---------- */
   "N-C1": { b: [
-    "ความต่างสำคัญระหว่าง Purine กับ Pyrimidine: <b>Purine</b> สร้างวงแหวนบน PRPP ทีละอะตอม (เหมือนต่อเลโก้บนฐาน) · <b>Pyrimidine</b> สร้างวงเสร็จก่อนค่อยเสียบลงบน PRPP",
+    "ความต่างสำคัญระหว่าง Purine กับ Pyrimidine:\n- <b>Purine</b> สร้างวงแหวนบน PRPP ทีละอะตอม (เหมือนต่อเลโก้บนฐาน)\n- <b>Pyrimidine</b> สร้างวงเสร็จก่อนค่อยเสียบลงบน PRPP",
     "ระวังอย่าจำสลับ <b>PRPP synthetase</b> (ขั้นเตรียม PRPP ซึ่งใช้ได้หลายทาง) กับ <b>PRPP amidotransferase</b> (committed step ตัวจริงของ purine de novo)",
     "ตัวจำแหล่งที่มาของอะตอมวง Purine: Glycine ให้ 3 อะตอมกลาง (C4-C5-N7), Glutamine ให้ 2 ไนโตรเจน (N3, N9), Aspartate ให้ N1, CO₂ ให้ C6, N¹⁰-formyl-THF ให้ C2 และ C8"
   ] },
@@ -144,12 +146,13 @@ window.TUTOR_NOTES = {
     "อาการเด่นที่ข้อสอบชอบถามใน Lesch-Nyhan: เด็กชาย (X-linked) + ผลึกยูริกสีส้มในผ้าอ้อม + เกาต์/นิ่ว + พฤติกรรมกัดริมฝีปาก/นิ้วตัวเอง (compulsive self-mutilation)"
   ] },
   "N-C3": { b: [
-    "แยก <b>Hereditary orotic aciduria</b> (ขาด UMP synthase) ออกจาก <b>OTCD</b> ให้แม่น: ทั้งคู่มี <b>orotic acid สูง</b> แต่ OTCD มี <b>แอมโมเนียสูงมาก (hyperammonemia)</b> ไม่มีเม็ดเลือดแดงใหญ่ · ส่วน Hereditary orotic aciduria <b>แอมโมเนียปกติ</b> แต่มี megaloblastic anemia ที่ไม่ตอบสนองต่อ B9/B12 (ต้องรักษาด้วย oral uridine)",
+    "แยก <b>Hereditary orotic aciduria</b> (ขาด UMP synthase) ออกจาก <b>OTCD</b> ให้แม่น:\n- ทั้งคู่มี <b>orotic acid สูง</b>\n- OTCD มี <b>แอมโมเนียสูงมาก (hyperammonemia)</b> ไม่มีเม็ดเลือดแดงใหญ่\n- Hereditary orotic aciduria <b>แอมโมเนียปกติ</b> แต่มี megaloblastic anemia ที่ไม่ตอบสนองต่อ B9/B12 (ต้องรักษาด้วย oral uridine)",
     "CAD เป็น trifunctional polypeptide ใน cytosol รวม 3 เอนไซม์แรก (CPS-II, ATCase, dihydroorotase)"
   ] },
   "N-C4": { b: [
     "rNDP reductase เป็นจุดคอขวดเดียวในการสร้าง deoxyribonucleotide ทั้ง 4 ชนิด (ADP, GDP, CDP, UDP → dNDP) และต้องใช้ <b>NADPH</b> (ผ่าน thioredoxin reductase) เป็นตัวรีดิวซ์",
-    "<b>5-FU</b> เป็น suicide inhibitor ของ thymidylate synthase (จับเป็น covalent complex กับ 5,10-CH₂-THF) · ส่วน <b>Methotrexate</b> ยับยั้ง DHFR ทำให้คืน THF ไม่ได้ → ใช้ทั้งต้านมะเร็งและโรคข้ออักเสบรูมาตอยด์/สะเก็ดเงิน"
+    "<b>5-FU</b> เป็น suicide inhibitor ของ thymidylate synthase (จับเป็น covalent complex กับ 5,10-CH₂-THF)",
+    "<b>Methotrexate</b> ยับยั้ง DHFR ทำให้คืน THF ไม่ได้ → ใช้ทั้งต้านมะเร็งและโรคข้ออักเสบรูมาตอยด์/สะเก็ดเงิน"
   ], d: [
     "rNDP (e.g. ADP) --[rNDP reductase + Thioredoxin/NADPH]--> dNDP (e.g. dADP)",
     "dUMP + 5,10-CH2-THF --[TS (blocked by 5-FU)]--> dTMP + DHF --[DHFR (blocked by MTX)]--> THF"
@@ -161,7 +164,7 @@ window.TUTOR_NOTES = {
   ] },
   "N-C6": { b: [
     "เชื่อมกลไก ADA-SCID กับสไลด์ rNDP reductase หน้า 51: เมื่อขาด ADA → deoxyadenosine เปลี่ยนเป็น <b>dATP</b> คั่งมหาศาล → dATP จับ <b>A-site (off switch)</b> ของ rNDP reductase → หยุดการสร้าง dNTP ทุกตัว → เม็ดเลือดขาว lymphocyte ที่ต้องแบ่งตัวเร็วตายหมด",
-    "เทียบยาต้านไวรัส 2 ตัวในสไลด์: <b>AZT</b> = anti-HIV (ยับยั้ง reverse transcriptase) · <b>Acyclovir</b> = anti-HSV (อาศัย viral thymidine kinase กระตุ้นขั้นแรก → ปลอดภัยต่อเซลล์คน)"
+    "เทียบยาต้านไวรัส 2 ตัวในสไลด์:\n- <b>AZT</b> = anti-HIV (ยับยั้ง reverse transcriptase)\n- <b>Acyclovir</b> = anti-HSV (อาศัย viral thymidine kinase กระตุ้นขั้นแรก → ปลอดภัยต่อเซลล์คน)"
   ] },
 
   /* ---------- L · Lipid Metabolism ---------- */
@@ -170,25 +173,25 @@ window.TUTOR_NOTES = {
     "Sphingolipid อื่น ๆ ที่ชอบออกในพาร์ท Clinical organ metabolism (หน้า 53): ขาด hexosaminidase A (Tay-Sachs), glucocerebrosidase (Gaucher), sphingomyelinase (Niemann-Pick)"
   ] },
   "L-C2": { b: [
-    "จำสโลแกนของ อ.ชาลิสาในสไลด์หน้า 14: <b>ACAT = Away inside the cell</b> (เก็บ CE ในเซลล์/foam cell) · <b>LCAT = Lipoprotein/HDL</b> (esterify CHO ในพลาสมาเพื่อส่งกลับตับ)",
+    "จำสโลแกนของ อ.ชาลิสาในสไลด์หน้า 14:\n- <b>ACAT = Away inside the cell</b> (เก็บ CE ในเซลล์/foam cell)\n- <b>LCAT = Lipoprotein/HDL</b> (esterify CHO ในพลาสมาเพื่อส่งกลับตับ)",
     "เหตุผลที่ให้ <b>Statin คู่ Bile acid sequestrant</b> แล้วเสริมฤทธิ์กัน: ถ้าให้ sequestrant อย่างเดียว ตับจะเร่ง HMG-CoA reductase ชดเชย (ดูรูปหน้า 12 เฉลย AC80) การเติม Statin จึงบล็อกการสร้างชดเชยและบังคับให้ตับเพิ่ม <b>LDL receptor</b> สุดกำลังเพื่อดึง LDL ออกจากเลือด",
     "Smith-Lemli-Opitz syndrome (SLOS): ขาด 7-dehydrocholesterol reductase (ขั้นสุดท้ายของการสร้าง CHO) → พิการแต่กำเนิด รักษาด้วยการเสริม CHO ในอาหาร"
   ] },
   "L-C3": { b: [
     "จำความต่างของ <b>LPL</b> ในหัวใจ/กล้ามเนื้อ (<b>Km ต่ำ</b> → ดึง TG มาใช้ได้แม้ระดับไขมันต่ำตอนอดอาหาร) vs ในเซลล์ไขมัน (<b>Km สูง</b> → ทำงานเฉพาะหลังอาหารเมื่อ CM/VLDL สูงและมี insulin กระตุ้น)",
-    "จำ Apolipoprotein ตัวสำคัญ 4 ตัว: <b>B-48</b> = ลำไส้ (48% ของ B-100, อยู่บน CM) · <b>B-100</b> = ตับ (VLDL/LDL, จับ LDL-R) · <b>C-II</b> = กุญแจเปิด LPL · <b>E</b> = ตั๋วส่ง remnant กลับตับ · <b>A-I</b> = กุญแจเปิด LCAT บน HDL"
+    "จำ Apolipoprotein ตัวสำคัญ 4 ตัว:\n- <b>B-48</b> = ลำไส้ (48% ของ B-100, อยู่บน CM)\n- <b>B-100</b> = ตับ (VLDL/LDL, จับ LDL-R)\n- <b>C-II</b> = กุญแจเปิด LPL\n- <b>E</b> = ตั๋วส่ง remnant กลับตับ\n- <b>A-I</b> = กุญแจเปิด LCAT บน HDL"
   ] },
   "L-C4": { b: [
-    "<b>จุดขัดแย้งสำคัญใน AC81 L6</b>: สูตร Friedewald ได้ LDL = 300 − 40 − 50 = 210 + TG 250 + พลาสมาขุ่น = WHO Type IIb · สไลด์หน้า 29 เขียนช่อง Type IIb ว่า 'Apo B defect' เฉลย PS82 จึงตอบ A (Apo B deficiency) · แต่ในตำราคลินิกจริง Apo B *deficiency* จะได้ LDL ต่ำ (hypobetalipoproteinemia) ส่วน Type IIb เกิดจาก Apo B-100 overproduction — ให้บอกนิสิตตามสไลด์พร้อมอธิบายความจริงทางคลินิก",
-    "เทคนิคจำ Standing plasma: <b>ชั้นครีมบน (creamy layer)</b> = Chylomicron (Type I ใสล่าง, Type V ขุ่นล่าง) · <b>ขุ่นทั่วหลอด (turbid)</b> = VLDL (Type IIb, IV) · <b>เหลืองใส (clear)</b> = LDL ล้วน (Type IIa)"
+    "<b>จุดขัดแย้งสำคัญใน AC81 L6</b>:\n- สูตร Friedewald ได้ LDL = 300 − 40 − 50 = 210 + TG 250 + พลาสมาขุ่น = WHO Type IIb\n- สไลด์หน้า 29 เขียนช่อง Type IIb ว่า 'Apo B defect' เฉลย PS82 จึงตอบ A (Apo B deficiency)\n- แต่ในตำราคลินิกจริง Apo B *deficiency* จะได้ LDL ต่ำ (hypobetalipoproteinemia) ส่วน Type IIb เกิดจาก Apo B-100 overproduction — ให้บอกนิสิตตามสไลด์พร้อมอธิบายความจริงทางคลินิก",
+    "เทคนิคจำ Standing plasma:\n- <b>ชั้นครีมบน (creamy layer)</b> = Chylomicron (Type I ใสล่าง, Type V ขุ่นล่าง)\n- <b>ขุ่นทั่วหลอด (turbid)</b> = VLDL (Type IIb, IV)\n- <b>เหลืองใส (clear)</b> = LDL ล้วน (Type IIa)"
   ] },
   "L-C5": { b: [
     "เชื่อมโยงกับคลินิก: เพราะเซลล์ไขมัน<b>ไม่มี glycerol kinase</b> จึงไม่สามารถรีไซเคิล glycerol ที่ตัวเองเพิ่งสลายจาก lipolysis ได้ ต้องส่ง glycerol ไปที่ตับ (ซึ่งมี glycerol kinase) เพื่อทำ gluconeogenesis หรือ TG synthesis",
     "เปรียบเทียบ <b>LPL</b> (อยู่ผิว capillary, insulin เปิด, เก็บไขมันเข้าเซลล์ตอนอิ่ม) vs <b>HSL</b> (อยู่ใน adipocyte, glucagon/epinephrine เปิดผ่าน PKA, สลายไขมันออกตอนอด)"
   ] },
   "L-C6": { b: [
-    "จำคำคล้องจองจากสไลด์ Organ metabolism p.28: <b>'Sytrate' = synthesis</b> (Citrate shuttle พา acetyl-CoA ออกมาสร้าง FA) · <b>Carnitine = carnage</b> (Carnitine shuttle พา FA เข้าไปเผา)",
-    "การคำนวณรอบสังเคราะห์ FA จากคาร์บอน n อะตอม: จำนวนรอบ = (n/2) − 1 · Palmitate (16C) = 7 รอบ ใช้ 8 Acetyl-CoA + 7 ATP + 14 NADPH",
+    "จำคำคล้องจองจากสไลด์ Organ metabolism p.28:\n- <b>'Sytrate' = synthesis</b> (Citrate shuttle พา acetyl-CoA ออกมาสร้าง FA)\n- <b>Carnitine = carnage</b> (Carnitine shuttle พา FA เข้าไปเผา)",
+    "การคำนวณรอบสังเคราะห์ FA จากคาร์บอน n อะตอม:\n- จำนวนรอบ = (n/2) − 1\n- Palmitate (16C) = 7 รอบ ใช้ 8 Acetyl-CoA + 7 ATP + 14 NADPH",
     "ในสไลด์หน้า 45 ระวัง EFA deficiency (หายาก): ผิวหนังลอกเป็นเกล็ด แผลหายช้า พัฒนาการช้า"
   ] },
   "L-C7": { b: [
@@ -197,12 +200,13 @@ window.TUTOR_NOTES = {
     "ใน <b>MCAD deficiency</b> จะพบ <b>hypoketotic hypoglycemia</b> + กรดไขมันสายกลางถูกเบี่ยงไป ω-oxidation ที่ ER กลายเป็น dicarboxylic acids ออกมาในปัสสาวะ"
   ] },
   "L-C8": { b: [
-    "จำอวัยวะที่ใช้ Ketone bodies ได้ด้วยคำย่อของสไลด์: <b>MBK in Heart</b> = Muscle, Brain, Kidney, Heart · และจำ 2 อวัยวะที่ใช้ไม่ได้: <b>Liver</b> (ขาด SCOT — สร้างส่งออกอย่างเดียว) และ <b>RBC</b> (ไม่มีไมโทคอนเดรีย)",
+    "จำอวัยวะที่ใช้ Ketone bodies ได้ด้วยคำย่อของสไลด์: <b>MBK in Heart</b> = Muscle, Brain, Kidney, Heart",
+    "จำ 2 อวัยวะที่ใช้ไม่ได้: <b>Liver</b> (ขาด SCOT — สร้างส่งออกอย่างเดียว) และ <b>RBC</b> (ไม่มีไมโทคอนเดรีย)",
     "อธิบาย AC81 L14 (SCOT deficiency): ผู้ป่วยมักเกิด ketoacidosis เป็นช่วง ๆ (<b>episodic</b>) ตอนอดอาหารหรือติดเชื้อ ไม่ใช่เป็นกรดรุนแรงตลอดเวลา (persistent ketoacidosis) แต่บางรายอาจตรวจเจอคีโตนในปัสสาวะเรื้อรัง (persistent ketonuria) ได้",
     "เครื่องตรวจคีโตนในปัสสาวะ (nitroprusside strip) ตรวจจับ acetoacetate และ acetone ได้ แต่จับ β-hydroxybutyrate ไม่ได้ (สำคัญใน DKA/AKA ที่มี NADH สูง)"
   ] },
   "L-C9": { b: [
-    "จำด่านยาต้านการอักเสบ 3 ระดับ: <b>Corticosteroids</b> บล็อกบนสุด (PLA₂ → ตัดทั้ง PG และ LT) · <b>NSAIDs/Aspirin</b> บล็อกเฉพาะ COX (Aspirin ถาวรโดย acetylate Ser, NSAIDs อื่นชั่วคราว) · <b>Zileuton/Montelukast</b> บล็อกฝั่ง 5-LOX/LT receptor (รักษาหอบหืด)",
+    "จำด่านยาต้านการอักเสบ 3 ระดับ:\n- <b>Corticosteroids</b> บล็อกบนสุด (PLA₂ → ตัดทั้ง PG และ LT)\n- <b>NSAIDs/Aspirin</b> บล็อกเฉพาะ COX (Aspirin ถาวรโดย acetylate Ser, NSAIDs อื่นชั่วคราว)\n- <b>Zileuton/Montelukast</b> บล็อกฝั่ง 5-LOX/LT receptor (รักษาหอบหืด)",
     "เหตุผลที่ Low-dose aspirin กันลิ่มเลือดได้ดี: เกล็ดเลือดไม่มีนิวเคลียส จึงสร้าง COX-1 ใหม่ไม่ได้ตลอดอายุ 7–10 วัน (TXA₂ ลดยาว) ส่วนเซลล์บุหลอดเลือดมีนิวเคลียส สร้าง COX-1 คืน PGI₂ ได้เร็ว",
     "หมายเหตุจุดพิมพ์ผิดในสไลด์หน้า 76 (หน้า 82 เลขสไลด์): เขียนคำว่า 'TXA4' 2 จุด ที่ถูกต้องคือ <b>TXA₂</b> (ตรงกับสไลด์หน้า 70 และ 74)"
   ], d: [
@@ -233,7 +237,7 @@ window.TUTOR_NOTES = {
     "ย้ำว่าผู้ป่วยเมาสุราที่มีภาวะน้ำตาลต่ำ <b>ต้องฉีด Thiamine (B1) ก่อนหรือพร้อมกลูโคสเสมอ</b> เพื่อกันการกระตุ้น Wernicke encephalopathy เฉียบพลัน"
   ] },
   "E-C5": { b: [
-    "แยกพิษแอลกอฮอล์ 3 ชนิด: <b>Methanol</b> (เหล้าเถื่อน) → formaldehyde → formic acid (ตาบอด + HAGMA) · <b>Isopropanol</b> (แอลกอฮอล์ล้างแผล) → acetone (ketosis, ไม่มี acidosis รุนแรง) · <b>Ethylene glycol</b> (น้ำยาหม้อน้ำ) → oxalic acid (ไตวาย + ผลึก calcium oxalate)",
+    "แยกพิษแอลกอฮอล์ 3 ชนิด:\n- <b>Methanol</b> (เหล้าเถื่อน) → formaldehyde → formic acid (ตาบอด + HAGMA)\n- <b>Isopropanol</b> (แอลกอฮอล์ล้างแผล) → acetone (ketosis, ไม่มี acidosis รุนแรง)\n- <b>Ethylene glycol</b> (น้ำยาหม้อน้ำ) → oxalic acid (ไตวาย + ผลึก calcium oxalate)",
     "เหตุผลที่ใช้ Ethanol หรือ Fomepizole รักษาพิษ Methanol: ทั้งคู่จับ ADH แน่นกว่า methanol (competitive inhibition) จึงซื้อเวลาให้ไตขับ methanol ออกไปก่อนถูกเปลี่ยนเป็น formaldehyde/formic acid"
   ] },
 
@@ -244,21 +248,22 @@ window.TUTOR_NOTES = {
   ] },
   "M-C2": { b: [
     "จำผลของ pH ต่อ Ca²⁺ ด้วยภาพเก้าอี้ดนตรี: Albumin มีเก้าอี้ลบ (COO⁻) ที่ H⁺ กับ Ca²⁺ แย่งกันนั่ง → <b>Alkalosis</b> = H⁺ หายไป → Ca²⁺ แย่งนั่งเต็ม → free Ca²⁺ ตก → ตะคริว/มือจีบ (เช่น คนไข้หอบจาก panic attack เป่า CO₂ ทิ้ง)",
-    "สูตรจำอาการ Hypercalcemia (&gt;10.5 mg/dL): <b>Stones, Bones, Groans, Psychiatric overtones</b> · และจำกฎคลินิกจากสไลด์หน้า 24: เมื่อพบ Ca²⁺ สูง <b>ให้ตรวจ PTH ก่อนเสมอ</b>",
+    "สูตรจำอาการ Hypercalcemia (&gt;10.5 mg/dL): <b>Stones, Bones, Groans, Psychiatric overtones</b>",
+    "จำกฎคลินิกจากสไลด์หน้า 24: เมื่อพบ Ca²⁺ สูง <b>ให้ตรวจ PTH ก่อนเสมอ</b>",
     "ใน CKD ระดับฟอสเฟตสูงกระตุ้น <b>FGF23</b> จากกระดูก ซึ่งกด 1α-hydroxylase ที่ไต → calcitriol ยิ่งต่ำ → Ca²⁺ ต่ำ → secondary hyperparathyroidism (renal osteodystrophy)"
   ] },
   "M-C3": { b: [
     "ความสัมพันธ์ <b>Mg²⁺–Ca²⁺–K⁺</b>: ในคลินิกถ้าผู้ป่วยมี hypocalcemia หรือ hypokalemia ที่ให้เสริมเท่าไรก็ไม่ขึ้น ต้องเจาะตรวจ <b>serum Mg²⁺</b> เสมอ (เพราะ Mg ต่ำกดการหลั่ง PTH และทำให้ไตทิ้ง K⁺)",
     "กลไก High Na⁺ → Hypertension (AC81 M4): นอกจากเพิ่ม ECF volume &amp; cardiac output แล้ว High Na⁺ ยัง<b>ยับยั้ง</b>การหลั่ง renin (ช้อยส์ B จึงผิดชัด)",
-    "จำการย้ายของ K⁺ กับ pH: <b>Acidosis = K⁺ สูง (hyperkalemia)</b> · <b>Alkalosis = K⁺ ต่ำ (hypokalemia)</b> — เป็นหลักการที่ใช้อินซูลิน + กลูโคสหรือ NaHCO₃ ดึง K⁺ กลับเข้าเซลล์ในภาวะ hyperkalemia ฉุกเฉิน"
+    "จำการย้ายของ K⁺ กับ pH:\n- <b>Acidosis = K⁺ สูง (hyperkalemia)</b>\n- <b>Alkalosis = K⁺ ต่ำ (hypokalemia)</b>\n- เป็นหลักการที่ใช้อินซูลิน + กลูโคสหรือ NaHCO₃ ดึง K⁺ กลับเข้าเซลล์ในภาวะ hyperkalemia ฉุกเฉิน"
   ] },
   "M-C4": { b: [
     "<b>หมายเหตุจุดพิมพ์ผิดในสไลด์หน้า 52</b>: ข้อความ 'Most adults require 1,000 mg/day; Woman aged 51–70 require 1,200 mg/day' ที่ติดอยู่บนสไลด์เหล็ก เป็นตัวเลขความต้องการ <b>Calcium</b> ที่คัดลอกติดมาผิดหน้า (เหล็กจริง ๆ ต้องการดูดซึม 1–2 mg/วัน หรือกิน ~8–18 mg/วัน)",
-    "แยก 1° vs 2° Hemochromatosis: <b>Primary</b> (HFE C282Y → ขาด hepcidin) รักษาด้วยเจาะเลือดออก (phlebotomy) · <b>Secondary</b> (ให้เลือดซ้ำในธาลัสซีเมีย) เจาะเลือดออกไม่ได้เพราะซีดอยู่แล้ว ต้องให้ยาขับเหล็ก (iron chelator เช่น deferoxamine)",
+    "แยก 1° vs 2° Hemochromatosis:\n- <b>Primary</b> (HFE C282Y → ขาด hepcidin) รักษาด้วยเจาะเลือดออก (phlebotomy)\n- <b>Secondary</b> (ให้เลือดซ้ำในธาลัสซีเมีย) เจาะเลือดออกไม่ได้เพราะซีดอยู่แล้ว ต้องให้ยาขับเหล็ก (iron chelator เช่น deferoxamine)",
     "อาการคลาสสิกของ iron overload = 'Bronze diabetes' (ผิวคล้ำ + เบาหวานจากเหล็กสะสมในตับอ่อน + ตับแข็ง + หัวใจล้มเหลว)"
   ] },
   "M-C5": { b: [
-    "จำความต่างระหว่าง <b>Menkes disease (ATP7A)</b> กับ <b>Wilson disease (ATP7B)</b>: ATP7A อยู่ที่ลำไส้ (ดูดซึม Cu ไม่ได้ → ขาด Cu, ผมหงิก) · <b>ATP7B</b> อยู่ที่ตับ (ส่ง Cu ออกทางน้ำดีและใส่ ceruloplasmin ไม่ได้ → Cu เกินสะสมในตับ สมอง กระจกตา)",
+    "จำความต่างระหว่าง <b>Menkes disease (ATP7A)</b> กับ <b>Wilson disease (ATP7B)</b>:\n- ATP7A อยู่ที่ลำไส้ (ดูดซึม Cu ไม่ได้ → ขาด Cu, ผมหงิก)\n- <b>ATP7B</b> อยู่ที่ตับ (ส่ง Cu ออกทางน้ำดีและใส่ ceruloplasmin ไม่ได้ → Cu เกินสะสมในตับ สมอง กระจกตา)",
     "ใน AC81 M8 คำว่า <b>Anterograde transport</b> คือการเคลื่อนที่ของ vesicle ที่มี ATP7B จาก Golgi ออกไปยัง bile-canalicular plasma membrane เมื่อทองแดงในเซลล์ตับสูงขึ้น"
   ] },
   "M-C6": { b: [
@@ -268,12 +273,12 @@ window.TUTOR_NOTES = {
 
   /* ---------- W · Water-Soluble Vitamins ---------- */
   "W-C1": { b: [
-    "ตาราง Lab test หน้า 5–6 ออกสอบแทบทุกปี! แนะนำให้นิสิตท่องคู่ 5 ตัวนี้ให้ขึ้นใจ: <b>B1 = ETK</b> · <b>B2 = EGRA</b> · <b>B6 = Tryptophan loading (xanthurenic acid)</b> · <b>B9 = Histidine loading (FIGLU)</b> · <b>B12 = Schilling test + MMA</b>",
-    "จำ 2 วิตามินละลายน้ำที่มีคลังสะสมในตับ: <b>Folate (B9)</b> เก็บได้ราว 3–4 เดือน · <b>Cobalamin (B12)</b> เก็บได้นาน 3–5 ปี (ดังนั้นคนเริ่มกินมังสวิรัติจะยังไม่แสดงอาการในปีแรก ๆ)"
+    "ตาราง Lab test หน้า 5–6 ออกสอบแทบทุกปี! แนะนำให้นิสิตท่องคู่ 5 ตัวนี้ให้ขึ้นใจ:\n- <b>B1 = ETK</b>\n- <b>B2 = EGRA</b>\n- <b>B6 = Tryptophan loading (xanthurenic acid)</b>\n- <b>B9 = Histidine loading (FIGLU)</b>\n- <b>B12 = Schilling test + MMA</b>",
+    "จำ 2 วิตามินละลายน้ำที่มีคลังสะสมในตับ:\n- <b>Folate (B9)</b> เก็บได้ราว 3–4 เดือน\n- <b>Cobalamin (B12)</b> เก็บได้นาน 3–5 ปี (ดังนั้นคนเริ่มกินมังสวิรัติจะยังไม่แสดงอาการในปีแรก ๆ)"
   ] },
   "W-C2": { b: [
     "จำลำดับการให้ในห้องฉุกเฉิน: คนไข้พิษสุราเรื้อรังที่มาด้วยซึม/น้ำตาลต่ำ <b>ต้องฉีด Thiamine (B1) ก่อนกลูโคส</b> เพราะกลูโคสจะใช้ TPP ที่เหลือน้อยนิดจนหมด ทำให้เกิด Wernicke encephalopathy ทันที",
-    "Wernicke's encephalopathy (เฉียบพลัน ยังพอฟื้นได้ถ้าให้ B1 ทัน): Triad = <b>C-A-O</b> (Confusion, Ataxia, Ophthalmoplegia/nystagmus) · ถ้าทิ้งไว้จะกลายเป็น <b>Korsakoff psychosis</b> (ความจำเสื่อม + confabulation + mammillary body เสียหายถาวร)"
+    "Wernicke's encephalopathy (เฉียบพลัน ยังพอฟื้นได้ถ้าให้ B1 ทัน):\n- Triad = <b>C-A-O</b> (Confusion, Ataxia, Ophthalmoplegia/nystagmus)\n- ถ้าทิ้งไว้จะกลายเป็น <b>Korsakoff psychosis</b> (ความจำเสื่อม + confabulation + mammillary body เสียหายถาวร)"
   ] },
   "W-C3": { b: [
     "จำอาการขาด B2 (Riboflavin): <b>2C</b> = <b>C</b>heilosis (ปากนกกระจอก) + <b>C</b>orneal neovascularization (ตาแสบ) + ลิ้นแดงเลี่ยน (glossitis)",
@@ -289,7 +294,7 @@ window.TUTOR_NOTES = {
     "จำข้อห้าม: ห้ามให้ Folate อย่างเดียวเพื่อรักษา megaloblastic anemia โดยยังไม่แยก B12 เพราะโฟเลตอาจแก้เม็ดเลือดให้ดูดีขึ้นชั่วคราว แต่<b>อาการเสื่อมของไขสันหลัง (subacute combined degeneration) จะยังลุกลามถาวร</b>!"
   ] },
   "W-C6": { b: [
-    "สรุปตารางแยก B9 vs B12 ใน 2 บรรทัด: ทั้งคู่ = MCV &gt; 100, hypersegmented PMNs, ↑ Hcy, ↑ FIGLU · <b>เฉพาะ B12 = ↑ MMA + Neurologic symptoms</b>",
+    "สรุปตารางแยก B9 vs B12 ใน 2 บรรทัด:\n- ทั้งคู่ = MCV &gt; 100, hypersegmented PMNs, ↑ Hcy, ↑ FIGLU\n- <b>เฉพาะ B12 = ↑ MMA + Neurologic symptoms</b>",
     "ทำไมขาด B12 ถึงมีอาการประสาท? การคั่งของ methylmalonyl-CoA ทำให้เกิดกรดไขมันสายคี่/ผิดปกติไปแทรกในปลอกไมอีลิน (demyelination ของ dorsal column และ lateral corticospinal tract)"
   ], d: [
     "                 MCV    Hcy    MMA    FIGLU   Neuro",
@@ -312,7 +317,7 @@ window.TUTOR_NOTES = {
     "เกร็ดจากสไลด์หน้า 8: แมวเป็นสัตว์กินเนื้อแท้ ขาด β-carotene 15,15'-dioxygenase จึงเปลี่ยนแคโรทีนจากพืชเป็นวิตามิน A ไม่ได้ ต้องกินจากเนื้อ/ตับสัตว์"
   ] },
   "F-C3": { b: [
-    "<b>จุดต้องเน้นเป็นพิเศษสำหรับ AC80 F4 (Bitot's spot)</b>: เฉลย PS81 ตอบ <b>C. Retinoic acid</b> ตามสไลด์หน้า 17 และ 20 ของ อ.ชัยบุตรที่โยง Bitot's spot (squamous metaplasia) กับการขาด RA signaling โดยตรง · แต่ในเวชปฏิบัติจริง แพทย์จะให้กิน <b>retinol / retinyl palmitate</b> เพราะ RA แปลงกลับเป็น retinal เพื่อแก้ตาบอดกลางคืนไม่ได้!",
+    "<b>จุดต้องเน้นเป็นพิเศษสำหรับ AC80 F4 (Bitot's spot)</b>:\n- เฉลย PS81 ตอบ <b>C. Retinoic acid</b> ตามสไลด์หน้า 17 และ 20 ของ อ.ชัยบุตรที่โยง Bitot's spot (squamous metaplasia) กับการขาด RA signaling โดยตรง\n- แต่ในเวชปฏิบัติจริง แพทย์จะให้กิน <b>retinol / retinyl palmitate</b> เพราะ RA แปลงกลับเป็น retinal เพื่อแก้ตาบอดกลางคืนไม่ได้!",
     "จำการรักษาสิวด้วย Isotretinoin (13-cis RA): กลไกคือกระตุ้น p53 → caspase apoptosis ของ sebocyte (ลดไขมัน) และ neural crest cell → ต้องคุมกำเนิดเคร่งครัดก่อนและระหว่างใช้ยา"
   ] },
   "F-C4": { b: [
@@ -327,7 +332,8 @@ window.TUTOR_NOTES = {
   ] },
   "F-C5": { b: [
     "ตอบคำถามชวนคิดในสไลด์หน้า 32 ('ทำไมถึงเลือกยับยั้ง Epoxide reductase?'): เพราะเมื่อผู้ป่วยได้ Warfarin เกินขนาดจนเลือดออก เรายังสามารถให้ <b>Vitamin K เป็น antidote</b> ได้ เนื่องจาก Vitamin K ที่ให้ใหม่จะถูกรีดิวซ์ผ่านเอนไซม์ทางเลือก (quinone reductase ที่ไม่ไวต่อ warfarin) เข้าสู่รอบ γ-carboxylation ข้ามด่าน epoxide reductase ได้!",
-    "Clotting factors ที่พึ่งวิตามิน K: <b>2, 7, 9, 10</b> (และโปรตีน C, S) · ตรวจติดตามผล warfarin ด้วย PT/INR"
+    "Clotting factors ที่พึ่งวิตามิน K: <b>2, 7, 9, 10</b> (และโปรตีน C, S)",
+    "ตรวจติดตามผล warfarin ด้วย PT/INR"
   ] },
 
   /* ---------- O · Organ Metabolism & Case Discussions ---------- */
@@ -355,10 +361,10 @@ window.TUTOR_NOTES = {
   ] },
   "O-C5": { b: [
     "เฉลย Case 4.1 อยู่ใน text layer ของไฟล์ PDF โดยตรง! ย้ำนิสิตให้ดูรูปหมายเลขใน Case 4: หมายเลข 1 = CPS-I, <b>หมายเลข 2 = OTC</b>, หมายเลข 3 = ASS, หมายเลข 4 = ASL, หมายเลข 5 = Arginase, หมายเลข 6 = ทางรั่วไป Orotic acid",
-    "กลไกยาจับไนโตรเจนใน OTCD: <b>Sodium benzoate</b> จับ glycine → hippurate · <b>Sodium phenylbutyrate</b> (→ phenylacetate) จับ glutamine → phenylacetylglutamine ขับออกทางปัสสาวะข้าม urea cycle ไปเลย"
+    "กลไกยาจับไนโตรเจนใน OTCD:\n- <b>Sodium benzoate</b> จับ glycine → hippurate\n- <b>Sodium phenylbutyrate</b> (→ phenylacetate) จับ glutamine → phenylacetylglutamine ขับออกทางปัสสาวะข้าม urea cycle ไปเลย"
   ] },
   "O-C6": { b: [
-    "Case 4.2 เป็นตัวอย่างสุดคลาสสิกของ <b>Methyl-folate trap</b>: MTHFR เป็นปฏิกิริยาทางเดียว (irreversible) ที่เปลี่ยน 5,10-CH₂-THF → 5-methyl-THF · เมื่อขาด B12 เอนไซม์ methionine synthase จึงหยุดทำงาน ต่อให้กินกรดโฟลิกเสริมเข้าไป โฟเลตทั้งหมดก็ไหลลงไปกองเป็น 5-methyl-THF ทำให้ระดับ active THF ยังต่ำและ FIGLU ยังสูง",
+    "Case 4.2 เป็นตัวอย่างสุดคลาสสิกของ <b>Methyl-folate trap</b>:\n- MTHFR เป็นปฏิกิริยาทางเดียว (irreversible) ที่เปลี่ยน 5,10-CH₂-THF → 5-methyl-THF\n- เมื่อขาด B12 เอนไซม์ methionine synthase จึงหยุดทำงาน ต่อให้กินกรดโฟลิกเสริมเข้าไป โฟเลตทั้งหมดก็ไหลลงไปกองเป็น 5-methyl-THF ทำให้ระดับ active THF ยังต่ำและ FIGLU ยังสูง",
     "ย้ำให้นิสิตจำ 2 จุดจากเคส Jacob: (1) ทำไม FIGLU สูงทั้งที่กินมังสวิรัติ (กินผักเยอะ โฟเลตเยอะ)? เพราะ methyl-folate trap ทำให้ขาด functional THF! (2) ต้องรักษาด้วย B12 ร่วมด้วยเสมอ"
   ] }
 };

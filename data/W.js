@@ -127,7 +127,7 @@ CVS.add({
     { t: "open", id: "W10", src: "AC80", core: false,
       q: "ให้รูป macrocytic anemia มา <span class=\"muted\">(AC80 showed this peripheral blood smear; exact stem and choices were not recalled.)</span> Identify the key morphologic findings on this smear and explain how to distinguish its two main vitamin causes.",
       fig: CVS.fig("w-macro", "Peripheral blood smear from AC80 showing macrocytes and a hypersegmented neutrophil", "ac80", 15),
-      flag: "AC80 only recalled the blood smear image ('ให้รูป macrocytic anemia มา · ไม่มีข้อมูลคำถามและตัวเลือก'). Turned into an image-reading Think & Explain item.",
+      flag: "AC80 only recalled the blood smear image ('ให้รูป macrocytic anemia มา; ไม่มีข้อมูลคำถามและตัวเลือก'). Turned into an image-reading Think & Explain item.",
       ans: "The smear shows macrocytic ovalocytes (MCV &gt; 100 fL) and a hypersegmented neutrophil (≥ 6 nuclear lobes) = megaloblastic anemia from impaired DNA synthesis (folate B9 or cobalamin B12 deficiency). Both elevate homocysteine and FIGLU; ONLY B12 deficiency elevates methylmalonic acid (MMA) and causes subacute combined degeneration / peripheral neuropathy." },
     { t: "q", id: "W15", src: "AC78 · AC82 draft", core: true, keep: true,
       q: "รูป megaloblastic anemia บอก homocysteine สูง methylmalonic ปกติ มีอาการ fatigue, dizziness และ palpitation <span class=\"muted\">(Megaloblastic anemia with HIGH homocysteine, NORMAL methylmalonic acid, fatigue, dizziness, and palpitation — which vitamin is deficient?)</span>",

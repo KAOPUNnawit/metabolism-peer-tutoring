@@ -111,10 +111,10 @@ CVS.add({
     { t: "q", id: "M9", src: "Mineral slides p.68–73", core: false,
       q: "Which trace mineral pairing with its key biochemical function or clinical disorder is CORRECT?",
       o: [
-        "Selenium → glutathione peroxidase · Iodine → T3/T4 (cretinism/goiter) · Zinc → ADH & insulin storage",
-        "Selenium → ceruloplasmin · Iodine → superoxide dismutase · Fluoride → heme synthesis",
-        "Zinc → thyroid hormone backbone · Copper → glutathione peroxidase · Fluoride → visual pigment",
-        "Iodine → collagen cross-linking · Selenium → carbonic anhydrase · Zinc → calcitriol synthesis"
+        "Selenium → glutathione peroxidase; Iodine → T3/T4 (cretinism/goiter); Zinc → ADH & insulin storage",
+        "Selenium → ceruloplasmin; Iodine → superoxide dismutase; Fluoride → heme synthesis",
+        "Zinc → thyroid hormone backbone; Copper → glutathione peroxidase; Fluoride → visual pigment",
+        "Iodine → collagen cross-linking; Selenium → carbonic anhydrase; Zinc → calcitriol synthesis"
       ],
       a: 0,
       ex: "Se is essential for glutathione peroxidase; I is part of T3/T4 (deficiency → cretinism in fetus, goiter); Zn is a cofactor for ADH, carbonic anhydrase, LDH, SOD, and insulin crystallization; F forms acid-resistant hydroxyfluorapatite (excess → dental fluorosis)." }

@@ -8,11 +8,13 @@
      '@F1' '@F2'         place that figure here; figures not placed go to a column beside the text
      '@X1'               place that flow widget        {{...}}    cloze blank (keep 3–8 per card, key ideas only)
      '@flow:name'        an interactive chart from src/flows.js
-     '---'               what follows goes full width under the text and figure columns */
+     '---'               what follows goes full width under the text and figure columns 
+     Sub-points: 'Head:\n- point\n- point' in any block or table cell puts each point on its own line under the head.
+     One fact per line: never join separate facts with ' · ' (node check.js rejects it). */
 (function () {
   var C = window.CVS, byId = {};
   C.sections.forEach(function (s) { s.items.forEach(function (it) { byId[it.id] = it; }); });
-  function inl(t) { return C.cloze(String(t)).replace(/(→|↔|⇄)/g, '<span class="lt-ar">$1</span>'); }
+  function inl(t) { return C.sub(C.cloze(String(t)).replace(/(→|↔|⇄)/g, '<span class="lt-ar">$1</span>')); }
   function render(blocks, F, X) {
     var out = [], main = out, below = null, ul = null, tb = null, used = {};
     function flush() {
@@ -27,17 +29,17 @@
       b = b.replace(/<(?![A-Za-z\/!])/g, '&lt;');
       var k = b.slice(0, 2), t = b.slice(2);
       if (k === '- ') { if (tb) flush(); (ul = ul || []).push('<li>' + inl(t) + '</li>'); return; }
-      if (b[0] === '|') { if (ul) flush(); (tb = tb || []).push(b.replace(/^\|\s*|\s*\|\s*$/g, '').split(/\s*\|\s*/)); return; }
+      if (b[0] === '|') { if (ul) flush(); (tb = tb || []).push(b.replace(/^\| *| *\| *$/g, '').split(/ *\| */)); return; }
       flush();
       if (b === '---') { below = []; out = below; return; }
-      if (k === '> ') out.push('<p class="lt-chain">' + inl(t) + '</p>');
+      if (k === '> ') out.push('<div class="lt-chain">' + inl(t) + '</div>');
       else if (b.slice(0, 3) === '## ') out.push('<h4 class="lt-h">' + b.slice(3) + '</h4>');
-      else if (k === '! ') out.push('<p class="lt-trap">' + inl(t) + '</p>');
+      else if (k === '! ') out.push('<div class="lt-trap">' + inl(t) + '</div>');
       else if (k === '= ') out.push('<div class="eqn">' + inl(t) + '</div>');
       else if (/^@F\d+$/.test(b)) { var i = +b.slice(2) - 1; if (!F[i]) throw new Error('no figure ' + b); used[i] = 1; out.push(F[i]); }
       else if (/^@flow:\w+$/.test(b)) out.push('<div class="flowx" data-flow="' + b.slice(6) + '"></div>');
       else if (/^@X\d+$/.test(b)) { var j = +b.slice(2) - 1; if (!X[j]) throw new Error('no flow ' + b); out.push(X[j]); }
-      else out.push('<p class="lt-p">' + inl(b) + '</p>');
+      else out.push('<div class="lt-p">' + inl(b) + '</div>');
     });
     flush();
     var rest = F.filter(function (f, i) { return !used[i]; });
@@ -60,7 +62,8 @@ var S_ = CVS.short;
 /* ---------- I · Introduction to Metabolism ---------- */
 S_('I-C1', [
   '= ΔG = ΔH − TΔS',
-  '- ΔG &lt; 0 = {{exergonic}} (spontaneous) · ΔG &gt; 0 = {{endergonic}} (needs coupling)',
+  '- ΔG &lt; 0 = {{exergonic}} (spontaneous)',
+  '- ΔG &gt; 0 = {{endergonic}} (needs coupling)',
   '> Enzyme → lowers {{activation energy}} → speeds rate without changing ΔG, ΔH, or ΔS',
   '> Unfavorable reaction (ΔG &gt; 0) + favorable reaction (ΔG &lt; 0) → {{additive}} net ΔG &lt; 0',
   '! Exothermic (ΔH &lt; 0) alone does NOT guarantee spontaneity — check {{free energy}}'
@@ -75,28 +78,30 @@ S_('I-C2', [
 ]);
 S_('I-C3', [
   '> Cytosol glycolysis: 1 glucose → 2 {{pyruvate}} + 2 net ATP + 2 NADH (no O₂ needed)',
-  '> Anaerobic fermentation: muscle → {{lactate}} · yeast → ethanol (regenerates NAD⁺)',
+  '> Anaerobic fermentation (regenerates NAD⁺):\n- muscle → {{lactate}}\n- yeast → ethanol',
   '> Mitochondrial matrix: 3-carbon product → PDHc → acetyl-CoA → {{TCA cycle}} (3 NADH, 1 FADH₂, 1 GTP)',
   '! TCA does not consume {{O₂}} directly, yet stops in hypoxia because NAD⁺ cannot regenerate'
 ]);
 S_('I-C4', [
   '> Complex I (NADH) &amp; {{Complex II}} (succinate → FADH₂) → ubiquinone → Complex III → cyt c → Complex IV → H₂O',
-  '- Proton pumps: Complexes {{I, III, IV}} (assembled into a supercomplex by {{cardiolipin}}) · succinate dehydrogenase pumps 0 H⁺',
+  '- Proton pumps:\n- Complexes {{I, III, IV}} (assembled into a supercomplex by {{cardiolipin}})\n- succinate dehydrogenase pumps 0 H⁺',
   '> H⁺ gradient (PMF) → flows back via F₁F₀ {{ATP synthase}} → ADP + Pi → ATP',
-  '- Modern yield: 1 NADH ≈ {{2.5 ATP}} · 1 FADH₂ ≈ 1.5 ATP (classical: 3 &amp; 2)'
+  '- Modern yield (classical: 3 &amp; 2):\n- 1 NADH ≈ {{2.5 ATP}}\n- 1 FADH₂ ≈ 1.5 ATP'
 ]);
 S_('I-C5', [
   '| Class | Examples | Effect on ETC &amp; ATP |',
-  '| Complex I–IV blockers | rotenone, antimycin A, {{cyanide}}, CO | electron flow stops · O₂ use ↓ · {{ROS}} ↑ |',
-  '| ATP synthase blocker | {{oligomycin}} (blocks F₀) | H⁺ flow &amp; ATP stop · O₂ use ↓ |',
-  '| {{Uncouplers}} | DNP, FCCP, {{thermogenin}} (BAT) | H⁺ gradient collapses · O₂ use ↑ · ATP ↓ · {{heat}} ↑ |',
+  '| Complex I–IV blockers | rotenone, antimycin A, {{cyanide}}, CO | \n- electron flow stops\n- O₂ use ↓\n- {{ROS}} ↑ |',
+  '| ATP synthase blocker | {{oligomycin}} (blocks F₀) | \n- H⁺ flow &amp; ATP stop\n- O₂ use ↓ |',
+  '| {{Uncouplers}} | DNP, FCCP, {{thermogenin}} (BAT) | \n- H⁺ gradient collapses\n- O₂ use ↑\n- ATP ↓\n- {{heat}} ↑ |',
   '! Complex IV consumes ~90% of cellular O₂ and holds O₂ at heme-Fe/Cu until 4 e⁻ transfer'
 ]);
 
 /* ---------- C · Carbohydrate Metabolism ---------- */
 S_('C-C1', [
-  '- {{Epimers}}: differ at 1 carbon · C-2 = mannose · C-4 = galactose · {{Anomers}}: α vs β at C-1',
-  '- Homopolysaccharide: starch, glycogen, cellulose · {{Heteropolysaccharide}}: GAGs (e.g., {{hyaluronate}})',
+  '- {{Epimers}}: differ at 1 carbon\n- C-2 = mannose\n- C-4 = galactose',
+  '- {{Anomers}}: α vs β at C-1',
+  '- Homopolysaccharide: starch, glycogen, cellulose',
+  '- {{Heteropolysaccharide}}: GAGs (e.g., {{hyaluronate}})',
   '- Glycoconjugates: glycoproteins, proteoglycans, glycolipids (cerebroside), glycosides (digoxin)',
   '> Non-enzymatic glucose binding to Hb β-chain → {{HbA1c}} → tracks glycemia over {{2–3 months}}'
 ]);
@@ -105,26 +110,26 @@ S_('C-C2', [
   '| Hexose entry | hexokinase (low Km) / {{glucokinase}} (liver, high Km) | glucose-6-phosphatase |',
   '| Rate-limiting | {{PFK-1}} (+ AMP, {{F-2,6-BP}}; − ATP, citrate) | {{FBPase-1}} (− fructose-2,6-bisphosphate, AMP) |',
   '| Final step | pyruvate kinase (+ F-1,6-BP; − ATP, alanine) | PC + PEPCK |',
-  '! Insulin activates PFK-2 → ↑ allosteric signal → glycolysis ON · glucagon flips FBPase-2 → ↓ signal'
+  '! \n- Insulin activates PFK-2 → ↑ allosteric signal → glycolysis ON\n- Glucagon flips FBPase-2 → ↓ signal'
 ]);
 S_('C-C3', [
   '> Pyruvate → {{PDHc}} (mitochondria, irreversible) → acetyl-CoA + CO₂ + NADH',
   '- 5 shared coenzymes (this complex, α-KGDH, BCKDH): {{TPP}} (B1), {{lipoate}}, CoA (B5), FAD (B2), NAD⁺ (B3)',
-  '- TCA (1 acetyl-CoA): 3 NADH + 1 FADH₂ + 1 GTP + 2 CO₂ · regulated by {{energy state}}, not hormones',
+  '- TCA:\n- yield (1 acetyl-CoA): 3 NADH + 1 FADH₂ + 1 GTP + 2 CO₂\n- regulated by {{energy state}}, not hormones',
   '! Complete oxidation of 1 glucose yields {{36 or 38 ATP}} in this lecture (shuttle-dependent)'
 ]);
 S_('C-C4', [
   '> Substrates: pyruvate, lactate, TCA intermediates, glucogenic AAs, glycerol, {{propionate}} (odd-chain FA)',
   '- Cannot make net glucose from {{even-chain FAs}} (yield only 2-C acetyl units)',
   '> First bypass: pyruvate → {{pyruvate carboxylase}} ({{biotin}} B7, + acetyl-CoA) → {{oxaloacetate}} → PEPCK → PEP',
-  '- Sites: liver (~90%) &amp; {{renal cortex}} (~10%) · absent in muscle (lacks G6Pase)',
+  '- Sites:\n- liver (~90%) &amp; {{renal cortex}} (~10%)\n- absent in muscle (lacks G6Pase)',
   '> Active muscle lactate → blood → liver gluconeogenesis → glucose back to muscle ({{Cori cycle}})'
 ]);
 S_('C-C5', [
   '- Glycogen: α-D-glucose polymer with {{α-1,4}} linear chains and {{α-1,6}} branches (liver 10% wt; muscle 1–2%)',
-  '> Breakdown: glycogen phosphorylase → {{G1P}} (~3 anaerobic ATP) · debranching glucosidase → {{free glucose}} (2 ATP)',
-  '> Phosphorylation (glucagon/epinephrine): glycogen phosphorylase {{ON}} · glycogen synthase {{OFF}}',
-  '! Liver glycogen buffers blood glucose · muscle glycogen fuels contraction only (no G6Pase)'
+  '> Breakdown:\n- glycogen phosphorylase → {{G1P}} (~3 anaerobic ATP)\n- debranching glucosidase → {{free glucose}} (2 ATP)',
+  '> Phosphorylation (glucagon/epinephrine):\n- glycogen phosphorylase {{ON}}\n- glycogen synthase {{OFF}}',
+  '! \n- Liver glycogen buffers blood glucose\n- Muscle glycogen fuels contraction only (no G6Pase)'
 ]);
 S_('C-C6', [
   '> Oxidative PPP (rate-limiting {{G6PD}}): G6P → ribose-5-P + {{NADPH}} + CO₂',
@@ -151,16 +156,17 @@ S_('C-C8', [
 /* ---------- A · Amino Acid Metabolism ---------- */
 S_('A-C1', [
   '- Essential (Try THis VIP MaLL): Trp, Thr, His, Val, Ile, Phe, Met, Leu, Lys (+ Arg in newborns)',
-  '- Semi-essential: {{histidine}} (adult gut microbiota) · {{arginine}} (adult urea cycle)',
-  '- Positive N-balance: growth, pregnancy, recovery · Negative: starvation, fever, post-surgery, missing essential AA',
+  '- Semi-essential:\n- {{histidine}} (adult gut microbiota)\n- {{arginine}} (adult urea cycle)',
+  '- N-balance:\n- Positive: growth, pregnancy, recovery\n- Negative: starvation, fever, post-surgery, missing essential AA',
   '- Lysosome (non-selective): {{cathepsin}} (inhibited in cytosol by cystatin)',
   '> Selective degradation: E1 → E2 → {{E3 ligase}} tags K48 polyubiquitin → 26S {{proteasome}} (fast if {{PEST}} or Arg/Asp/Leu/Lys/Phe N-term)'
 ]);
 S_('A-C2', [
   '> Step 1 {{Transamination}} (PLP / B6): AA + α-KG ⇄ α-keto acid + {{glutamate}} (AST/ALT reversible, Keq ≈ 1)',
-  '- No human transaminase for {{lysine}} &amp; threonine · {{BCAA}} transaminase absent in liver (high in muscle)',
+  '- No human transaminase for {{lysine}} &amp; threonine',
+  '- {{BCAA}} transaminase absent in liver (high in muscle)',
   '> Step 2 Oxidative deamination (liver): that product → {{GDH}} → α-KG + free NH₄⁺',
-  '- GDH regulation: {{ADP/GDP}} activate (low energy) · ATP/GTP/NADPH inhibit (high energy)',
+  '- GDH regulation:\n- {{ADP/GDP}} activate (low energy)\n- ATP/GTP/NADPH inhibit (high energy)',
   '- Muscle exports amino groups safely as {{alanine}} and glutamine (non-toxic carriers)'
 ]);
 S_('A-C3', [
@@ -172,17 +178,20 @@ S_('A-C3', [
 S_('A-C4', [
   '- Mitochondria: NH₄⁺ + HCO₃⁻ → {{CPS-I}} (+ {{N-acetylglutamate}}) → carbamoyl-P → {{OTC}} → citrulline',
   '- Cytosol: citrulline + Asp → ASS → argininosuccinate → ASL → {{fumarate}} (TCA link) + arginine → {{arginase}} → urea + ornithine',
-  '- Cost: 3 ATP (4 high-energy bonds) · CPS-II is cytosolic for pyrimidine synthesis, NOT urea',
-  '> Proximal blocks (steps 1–2, NAGS) → severe hyperammonemia · final-step defect → mild NH₃ ↑ + high plasma Arg',
+  '- Cost: 3 ATP (4 high-energy bonds)',
+  '- CPS-II is cytosolic for pyrimidine synthesis, NOT urea',
+  '> \n- Proximal blocks (steps 1–2, NAGS) → severe hyperammonemia\n- Final-step defect → mild NH₃ ↑ + high plasma Arg',
   '---',
   '@flow:urea'
 ]);
 S_('A-C5', [
   '- Purely {{ketogenic}}: {{leucine}} &amp; lysine (cannot form glucose or succinyl-CoA)',
-  '- Both (WIFTY): Trp, Ile, Phe, Thr, Tyr · All other 13 AAs = purely glucogenic',
+  '- Both (WIFTY): Trp, Ile, Phe, Thr, Tyr',
+  '- All other 13 AAs = purely glucogenic',
   '> Serine ⇄ glycine via {{SHMT}} (PLP + THF) → feeds 5,10-CH₂-THF to thymidylate synthase (DNA)',
-  '> {{Tryptophan}} → niacin (B3; needs B2, B6) · B6 defect → Trp load yields urinary {{xanthurenate}}',
-  '! Impaired gut Trp absorption ({{Hartnup}} disease) → pellagra-like 3Ds · excess glycine → glyoxylate → oxalate stones'
+  '> \n- {{Tryptophan}} → niacin (B3; needs B2, B6)\n- B6 defect → Trp load yields urinary {{xanthurenate}}',
+  '! Impaired gut Trp absorption ({{Hartnup}} disease) → pellagra-like 3Ds',
+  '! Excess glycine → glyoxylate → oxalate stones'
 ]);
 S_('A-C6', [
   '> Aspartate ⇄ {{oxaloacetate}} → {{malate dehydrogenase}} → malate leaves mitochondria → OAA → PEP → glucose',
@@ -212,38 +221,39 @@ S_('A-C9', [
   '| Tryptophan | BH₄, PLP, acetyl-CoA, SAM | {{serotonin}} (mood) &amp; melatonin (sleep) |',
   '| Arginine | NOS (nNOS, eNOS, iNOS; BH₄) | {{nitric oxide}} (vasodilator) |',
   '| Arg + Gly + Met | kidney + liver → muscle | {{creatine}} (phosphagen → creatinine) |',
-  '! Lys + Met (SAM) → carnitine (gut bacteria → TMAO) · Glu-Cys-Gly = GSH · His → histamine (scombroid)'
+  '! \n- Lys + Met (SAM) → carnitine (gut bacteria → TMAO)\n- Glu-Cys-Gly = GSH\n- His → histamine (scombroid)'
 ]);
 
 /* ---------- N · Nucleotide Metabolism ---------- */
 S_('N-C1', [
   '> Ribose-5-P + ATP → synthase → {{PRPP}} → {{PRPP amidotransferase}} (committed step) → → IMP',
   '- Ring atoms: {{glycine}}, aspartate, glutamine, CO₂, and N¹⁰-formyl-THF',
-  '- Regulation: feed-forward activation by substrate · feedback inhibition by {{IMP, AMP, GMP}}',
-  '> Cross-regulation: IMP → AMP uses {{GTP}} · IMP → GMP uses {{ATP}} (keeps pools balanced)'
+  '- Regulation:\n- feed-forward activation by substrate\n- feedback inhibition by {{IMP, AMP, GMP}}',
+  '> Cross-regulation (keeps pools balanced):\n- IMP → AMP uses {{GTP}}\n- IMP → GMP uses {{ATP}}'
 ]);
 S_('N-C2', [
   '- Salvage recycles ~{{90%}} of purines (only ~10% oxidized to uric acid)',
-  '> {{HGPRT}}: hypoxanthine/guanine + PRPP → IMP/GMP · APRT: adenine + PRPP → AMP',
+  '> \n- {{HGPRT}}: hypoxanthine/guanine + PRPP → IMP/GMP\n- APRT: adenine + PRPP → AMP',
   '> Complete loss = {{Lesch-Nyhan}} (X-linked): PRPP ↑ → de novo purines ↑↑ → hyperuricemia + {{self-mutilation}}',
-  '> Exercising muscle purine nucleotide cycle: Asp → {{fumarate}} (TCA anaplerosis) · AMP deaminase loss → cramps'
+  '> Exercising muscle purine nucleotide cycle:\n- Asp → {{fumarate}} (TCA anaplerosis)\n- AMP deaminase loss → cramps'
 ]);
 S_('N-C3', [
   '- Ring assembled FIRST (from cytosolic {{CPS-II}} + {{aspartate}}), then attached to PRPP → OMP → UMP',
-  '- Rate-limiting trifunctional {{CAD}}: activated by {{ATP}} · inhibited by {{UTP, CTP}}',
+  '- Rate-limiting trifunctional {{CAD}}:\n- activated by {{ATP}}\n- inhibited by {{UTP, CTP}}',
   '> UMP synthase defect = hereditary {{orotic aciduria}} → treat with oral {{uridine}} (bypasses block via salvage to UMP)'
 ]);
 S_('N-C4', [
   '> {{rNDP reductase}} (uses thioredoxin + NADPH): reduces rNDP (e.g., {{ADP → dADP}}) to dNDP',
-  '- A-site switch: ATP = ON · {{dATP}} = OFF (shuts down all DNA precursor synthesis)',
+  '- A-site switch:\n- ATP = ON\n- {{dATP}} = OFF (shuts down all DNA precursor synthesis)',
   '> dUMP + 5,10-CH₂-THF → {{thymidylate synthase}} → dTMP + DHF → {{DHFR}} → THF',
-  '- Anticancer blocks: {{5-FU}} (as F-dUMP) inhibits TS · {{methotrexate}} competitively blocks folate reduction'
+  '- Anticancer blocks:\n- {{5-FU}} (as F-dUMP) inhibits TS\n- {{methotrexate}} competitively blocks folate reduction'
 ]);
 S_('N-C5', [
   '> Purine catabolism: AMP/GMP → hypoxanthine/guanine → {{xanthine oxidase}} → xanthine → {{uric acid}} (poorly soluble → gout)',
   '> {{Allopurinol}} blocks this oxidase → hypoxanthine ↑, xanthine ↓, end-product ↓ → salvage ↑ → {{PRPP ↓}} → de novo ↓',
-  '- Acute gout inflammation: colchicine / NSAIDs · Chronic overproduction: xanthine-oxidase inhibitor',
-  '> Pyrimidine catabolism: C/U → β-alanine · {{thymine}} (DNA only) → {{β-aminoisobutyrate}} (measures DNA turnover)'
+  '- Acute gout inflammation: colchicine / NSAIDs',
+  '- Chronic overproduction: xanthine-oxidase inhibitor',
+  '> Pyrimidine catabolism:\n- C/U → β-alanine\n- {{thymine}} (DNA only) → {{β-aminoisobutyrate}} (measures DNA turnover)'
 ]);
 S_('N-C6', [
   '> {{ADA deficiency}} (AR) → deoxyadenosine → {{dATP}} ↑↑ → shuts off rNDP reductase A-site → T &amp; B cells die → {{SCID}}',
@@ -256,8 +266,8 @@ S_('N-C6', [
 S_('L-C1', [
   '- Amphipathic membrane lipids: phospholipids (SER) &amp; sphingolipids (SER/Golgi)',
   '> {{DPPC}} (lecithin) = lung surfactant → lowers alveolar surface tension → deficit in preterms = {{NRDS}}',
-  '- Lung maturity test: amniotic fluid {{L/S ratio &gt; 2}} · antenatal {{dexamethasone}} boosts surfactant',
-  '- Special roles: {{cardiolipin}} (IMM) · PS (apoptosis signal) · PI→PIP₂ (signaling) · {{sphingomyelin}} (myelin) · ganglioside (cholera toxin receptor)'
+  '- Lung maturity:\n- test = amniotic fluid {{L/S ratio &gt; 2}}\n- antenatal {{dexamethasone}} boosts surfactant',
+  '- Special roles:\n- {{cardiolipin}} (IMM)\n- PS (apoptosis signal)\n- PI→PIP₂ (signaling)\n- {{sphingomyelin}} (myelin)\n- ganglioside (cholera toxin receptor)'
 ]);
 S_('L-C2', [
   '> Cytosol (liver main): acetyl-CoA → HMG-CoA → {{mevalonate}} (rate-limiting enzyme: insulin dephosphorylates ON, glucagon OFF)',
@@ -271,40 +281,43 @@ S_('L-C3', [
   '| VLDL | hepatic TG | B-100 (+ C-II, E) | liver export |',
   '| {{LDL}} | cholesterol | {{Apo B-100}} | peripheral delivery ("bad") |',
   '| {{HDL}} | cholesterol | {{Apo A-I}} (activates LCAT) | reverse transport ("good") |',
-  '! Apo C-II activates LPL (heart low Km, adipose high Km) · Apo E mediates hepatic remnant clearance · MTP defect = abetalipoproteinemia'
+  '! \n- Apo C-II activates LPL (heart low Km, adipose high Km)\n- Apo E mediates hepatic remnant clearance\n- MTP defect = abetalipoproteinemia'
 ]);
 S_('L-C4', [
   '= LDL = Total CHO − HDL − (TG ÷ 5)',
   '- Type I (LPL / Apo C-II): ↑↑↑ TG, ↑ CM, {{creamy layer}} → treat with low LCFA + {{MCFA}}',
   '- Type IIa (FH, {{LDL-R}} defect): ↑↑ CHO, ↑ LDL, clear yellow plasma → tendon {{xanthomas}}, early MI',
   '- Type IIb ({{Apo B}} defect per slide): ↑↑ CHO + ↑↑ TG, ↑ LDL &amp; VLDL, {{turbid}} plasma',
-  '- Type III (Apo E): ↑ IDL · Type IV (↑ VLDL) · Type V (↑ VLDL + CM)',
+  '- Type III (Apo E): ↑ IDL',
+  '- Type IV (↑ VLDL)',
+  '- Type V (↑ VLDL + CM)',
   '---',
   '@flow:lipid'
 ]);
 S_('L-C5', [
   '> TG synthesis needs {{glycerol-3-P}} + 3 fatty acyl-CoA',
-  '- Liver has {{glycerol kinase}} (glycerol → G3P) · {{adipocytes}} lack it (must use glycolytic DHAP)',
+  '- Liver vs adipose:\n- liver has {{glycerol kinase}} (glycerol → G3P)\n- {{adipocytes}} lack it (must use glycolytic DHAP)',
   '> Hepatic kinase defect → {{hyperglycerolemia}} + glyceroluria',
-  '> Fed (↑ insulin): activates capillary {{LPL}} → TG stored · Fasting (↑ glucagon/epi): cAMP/PKA activates {{HSL}} → FFA + glycerol released'
+  '> \n- Fed (↑ insulin): activates capillary {{LPL}} → TG stored\n- Fasting (↑ glucagon/epi): cAMP/PKA activates {{HSL}} → FFA + glycerol released'
 ]);
 S_('L-C6', [
   '> Cytosol (fed, ↑ insulin): mitochondrial acetyl-CoA exported via {{citrate shuttle}} → {{ACC}} ({{biotin}}) → {{malonyl-CoA}}',
   '- Fatty acid synthase uses 14 {{NADPH}} (PPP + malic enzyme) over 7 cycles → {{palmitate}} (16:0)',
-  '- ACC control: citrate + insulin dephosphorylate ON · palmitoyl-CoA + glucagon phosphorylate OFF',
+  '- ACC control:\n- citrate + insulin dephosphorylate ON\n- palmitoyl-CoA + glucagon phosphorylate OFF',
   '! Mammalian ER desaturases cannot add double bonds past {{Δ9}} → ω-6 linoleic &amp; ω-3 α-linolenic acids are essential'
 ]);
 S_('L-C7', [
   '> Activation (2 ATP) → LCFA (C13–22) enters matrix via {{carnitine}} shuttle: {{CPT-I}} (rate-limiting) → translocase → {{CPT-II}}',
-  '- Reciprocal brake: fed {{malonyl-CoA}} inhibits outer shuttle enzyme (blocks futile cycling) · SCFA/MCFA bypass shuttle',
-  '- Defects: 1° carrier loss (↓ plasma levels, ↑ FFA) · outer enzyme (hypoglycemia) · inner enzyme (toxic acyl esters → {{cardiac arrest}}) · {{MCAD}} (↑ dicarboxylic acids via ω-ox)',
+  '- Reciprocal brake: fed {{malonyl-CoA}} inhibits outer shuttle enzyme (blocks futile cycling)',
+  '- SCFA/MCFA bypass shuttle',
+  '- Defects:\n- 1° carrier loss (↓ plasma levels, ↑ FFA)\n- outer enzyme (hypoglycemia)\n- inner enzyme (toxic acyl esters → {{cardiac arrest}})\n- {{MCAD}} (↑ dicarboxylic acids via ω-ox)',
   '- Yield (palmitate 16:0): 7 cycles → 8 acetyl-CoA + 7 NADH + 7 FADH₂ = 106 actual (129 theoretical) ATP',
-  '! VLCFA (&gt;C22) → {{peroxisome}} first (defect = Zellweger) · odd-chain FA → propionyl-CoA → succinyl-CoA (biotin, B12)'
+  '! \n- VLCFA (&gt;C22) → {{peroxisome}} first (defect = Zellweger)\n- Odd-chain FA → propionyl-CoA → succinyl-CoA (biotin, B12)'
 ]);
 S_('L-C8', [
   '> Starvation / DKA: ↑ lipolysis → ↑ β-oxidation → OAA pulled to GNG → acetyl-CoA → {{HMG-CoA synthase}} (hepatic matrix) → acetoacetate + {{β-hydroxybutyrate}} + volatile ketone',
   '- Water-soluble ketones travel freely in blood → brain’s primary fuel after {{&gt; 2–3 days}} starvation',
-  '- Ketolysis uses {{SCOT}} in muscle, brain, kidney, heart (MBK in Heart) · absent in {{liver}} &amp; RBCs',
+  '- Ketolysis uses {{SCOT}}:\n- in muscle, brain, kidney, heart (MBK in Heart)\n- absent in {{liver}} &amp; RBCs',
   '> Ketolysis enzyme deficiency → {{episodic}} ketoacidosis during fasting/illness (normal glucose between attacks)',
   '! DKA (T1DM): ↓ insulin / ↑ glucagon → ketonemia, ketonuria, fruity {{acetone}} breath despite hyperglycemia'
 ]);
@@ -319,10 +332,13 @@ S_('L-C9', [
 /* ---------- E · Alcohol Metabolism ---------- */
 S_('E-C1', [
   '= Units = ABV (%) × volume (mL) ÷ 1,000',
-  '- Standard drink: {{10 g}} pure ethanol (Thailand) · 14 g (US) · 1 g ethanol = {{7 kcal}}',
-  '- Limit: ≤ 2 drinks/day (men), ≤ 1 drink/day (women) · absorbed by passive diffusion (portal vein hits liver first)',
-  '- First-pass metabolism: gastric ADH + liver · blood elimination ≈ {{15 mg%/h}} (~1 drink/hour)',
-  '- Hepatic routes: cytosolic {{ADH}} (~80%) · ER {{CYP2E1}} (~10–20%) · peroxisomal catalase (~2%)'
+  '- Standard drink:\n- {{10 g}} pure ethanol (Thailand)\n- 14 g (US)',
+  '- 1 g ethanol = {{7 kcal}}',
+  '- Limit: ≤ 2 drinks/day (men), ≤ 1 drink/day (women)',
+  '- Absorbed by passive diffusion (portal vein hits liver first)',
+  '- First-pass metabolism: gastric ADH + liver',
+  '- Blood elimination ≈ {{15 mg%/h}} (~1 drink/hour)',
+  '- Hepatic routes:\n- cytosolic {{ADH}} (~80%)\n- ER {{CYP2E1}} (~10–20%)\n- peroxisomal catalase (~2%)'
 ]);
 S_('E-C2', [
   '> Ethanol + NAD⁺ → cytosolic ADH → {{acetaldehyde}} (toxic) → mitochondrial {{ALDH2}} → {{acetate}} (non-toxic) → acetyl-CoA',
@@ -349,7 +365,8 @@ S_('E-C5', [
   '> {{Methanol}} ("wood alcohol") → ADH → {{formaldehyde}} → ALDH → {{formic acid}}',
   '- Clinical toxicity: severe metabolic acidosis, {{retinal}} damage, blurred vision, and blindness (fatal ~0.5 mL/kg)',
   '> Isopropanol → ADH → {{acetone}} (ketosis without severe acidosis)',
-  '- Antidotes: {{fomepizole}} (4-methylpyrazole) or ethanol inhibits ADH · disulfiram inhibits ALDH (aversion therapy)'
+  '- Antidotes: {{fomepizole}} (4-methylpyrazole) or ethanol inhibits ADH',
+  '- Disulfiram inhibits ALDH (aversion therapy)'
 ]);
 
 /* ---------- M · Mineral Metabolism ---------- */
@@ -358,24 +375,25 @@ S_('M-C1', [
   '- {{Trace}} elements (&lt; 5 g body, &lt; 100 mg/d): Fe, Cu, Zn, I, F, Se, Co, Cr, Mn, Mo',
   '- Bioavailability enhancers: physiological need ↑, {{gastric HCl}} (dissolves minerals), vitamin D (Ca), vitamin C (Fe)',
   '- Blockers: {{phytate}} (wheat fiber), {{oxalate}} (spinach), {{polyphenols}} (tea/cacao), competing 2+ cations (high Zn blocks Cu)',
-  '- Excretion: mainly urine (control P &amp; Mg in renal failure) · Cu excreted ONLY in {{bile}}'
+  '- Excretion:\n- mainly urine (control P &amp; Mg in renal failure)\n- Cu excreted ONLY in {{bile}}'
 ]);
 S_('M-C2', [
-  '- Plasma Ca²⁺ (8.5–10.5 mg/dL): {{ionized Ca²⁺}} is active · bound to albumin (competes with H⁺) · complexed with PO₄³⁻',
+  '- Plasma Ca²⁺ (8.5–10.5 mg/dL):\n- {{ionized Ca²⁺}} is active\n- bound to albumin (competes with H⁺)\n- complexed with PO₄³⁻',
   '> {{Alkalosis}} (↓ H⁺) → more Ca²⁺ binds albumin → free active Ca²⁺ ↓ → neuromuscular irritability ↑ → {{tetany}}',
   '> Low Ca²⁺ → ↑ {{PTH}} → kidney (↑ Ca²⁺ reabs, ↑ calcitriol, ↑ {{phosphaturia}}) + bone resorption + gut TRPV6/calbindin',
   '> {{CKD}} → ↓ renal PO₄³⁻ excretion (+ dietary P load) → hyperphosphatemia (&gt; 4.5 mg/dL) → ↑ {{FGF23}} → ↓ calcitriol'
 ]);
 S_('M-C3', [
-  '- {{Mg²⁺}} (2nd ICF cation): forms active {{Mg-ATP}} (&gt; 300 enzymes) · needed for PTH release ("deficiency drags Ca²⁺ &amp; K⁺ down")',
-  '- {{Na⁺}} (main ECF cation, 135–145 mM): sets osmolarity · high Na⁺ → {{ECF volume}} ↑ → cardiac output ↑ → hypertension (renin ↓)',
-  '- DASH diet: low Na⁺, high K⁺/Ca²⁺/magnesium/fiber · UL Na⁺ = 2,300 mg/d (1 tsp salt)',
-  '> {{K⁺}} (98% ICF, 3.5–5.0 mM): {{acidosis}} shifts K⁺ out of cells (hyperkalemia) · {{alkalosis}} shifts K⁺ into cells (hypokalemia)'
+  '- {{Mg²⁺}} (2nd ICF cation):\n- forms active {{Mg-ATP}} (&gt; 300 enzymes)\n- needed for PTH release ("deficiency drags Ca²⁺ &amp; K⁺ down")',
+  '- {{Na⁺}} (main ECF cation, 135–145 mM):\n- sets osmolarity\n- high Na⁺ → {{ECF volume}} ↑ → cardiac output ↑ → hypertension (renin ↓)',
+  '- DASH diet: low Na⁺, high K⁺/Ca²⁺/magnesium/fiber',
+  '- UL Na⁺ = 2,300 mg/d (1 tsp salt)',
+  '> {{K⁺}} (98% ICF, 3.5–5.0 mM):\n- {{acidosis}} shifts K⁺ out of cells (hyperkalemia)\n- {{alkalosis}} shifts K⁺ into cells (hypokalemia)'
 ]);
 S_('M-C4', [
   '- ~80% of daily erythropoietic Fe (~20 mg/d) is recycled from senescent RBCs by RES macrophages (diet = 1–2 mg/d)',
-  '> Duodenum: heme via HCP1 · non-heme Fe³⁺ → Dcytb → {{Fe²⁺}} → {{DMT1}} → stored as {{ferritin}} or exported via {{ferroportin}} → blood transferrin (Fe³⁺)',
-  '- Iron deficiency: microcytic hypochromic anemia · best diagnostic test = low {{serum ferritin}}',
+  '> Duodenum:\n- heme via HCP1\n- non-heme Fe³⁺ → Dcytb → {{Fe²⁺}} → {{DMT1}} → stored as {{ferritin}} or exported via {{ferroportin}} → blood transferrin (Fe³⁺)',
+  '- Iron deficiency:\n- microcytic hypochromic anemia\n- best diagnostic test = low {{serum ferritin}}',
   '> {{Hepcidin}} degrades the basolateral exporter → hormone deficiency (HFE C282Y) = 1° {{hemochromatosis}} (↑ iron absorption; Rx: phlebotomy; 2° Rx: deferoxamine)'
 ]);
 S_('M-C5', [
@@ -389,7 +407,7 @@ S_('M-C6', [
   '| {{Zinc}} | ADH, carbonic anhydrase, LDH, SOD, {{insulin}} storage | dermatitis, poor wound healing |',
   '| {{Selenium}} | {{glutathione peroxidase}} (antioxidant), thyroid | oxidative damage |',
   '| {{Iodine}} | T3 &amp; T4 thyroid hormones (75% in thyroid) | fetal {{cretinism}}, adult goiter |',
-  '| {{Fluoride}} | acid-resistant {{hydroxyfluorapatite}} in enamel | caries (low) · dental fluorosis (excess) |'
+  '| {{Fluoride}} | acid-resistant {{hydroxyfluorapatite}} in enamel | \n- caries (low)\n- dental fluorosis (excess) |'
 ]);
 
 /* ---------- W · Water-Soluble Vitamins ---------- */
@@ -400,7 +418,7 @@ S_('W-C1', [
   '| B1 | {{ETK}} &amp; TPP effect | erythrocyte transketolase (&gt;15–25%) |',
   '| B2 | {{EGRA}} &amp; FAD coeff | erythrocyte glutathione reductase (&gt;1.2–1.3) |',
   '| B6 | {{Tryptophan}} loading | urinary xanthurenic acid (or RBC ALT/AST) |',
-  '| B9 / B12 | {{Histidine}} loading / Schilling | urinary FIGLU (B9/B12) · IF absorption (B12) |'
+  '| B9 / B12 | {{Histidine}} loading / Schilling | \n- urinary FIGLU (B9/B12)\n- IF absorption (B12) |'
 ]);
 S_('W-C2', [
   '- Active {{TPP}} coenzyme: PDH, α-KGDH, BCKDH (oxidative decarboxylation), and PPP {{transketolase}}',
@@ -411,17 +429,20 @@ S_('W-C2', [
 ]);
 S_('W-C3', [
   '## Riboflavin (B2)',
-  '- Coenzymes {{FMN &amp; FAD}} (ETC, TCA, β-ox) · deficiency: {{cheilosis}} (cracked lips), angular stomatitis, glossitis, burning eyes (corneal neovascularization) · test = EGRA',
+  '- Coenzymes {{FMN &amp; FAD}} (ETC, TCA, β-ox)',
+  '- Deficiency: {{cheilosis}} (cracked lips), angular stomatitis, glossitis, burning eyes (corneal neovascularization)',
+  '- Test = EGRA',
   '## Niacin (B3)',
-  '- Coenzymes {{NAD &amp; NADP}} (200+ redox steps) · made from {{tryptophan}} (60 mg → 1 mg; needs B1, B2, B6)',
+  '- Coenzymes {{NAD &amp; NADP}} (200+ redox steps)',
+  '- Made from {{tryptophan}} (60 mg → 1 mg; needs B1, B2, B6)',
   '- Risks: maize-only diet (bound niacytin, low Trp, high Leu), alcoholism, Hartnup, carcinoid tumor',
-  '> Deficiency = {{pellagra}} (3Ds: photosensitive dermatitis, diarrhea, dementia) · high-dose Rx for lipids causes flushing/gout'
+  '> \n- Deficiency = {{pellagra}} (3Ds: photosensitive dermatitis, diarrhea, dementia)\n- High-dose Rx for lipids causes flushing/gout'
 ]);
 S_('W-C4', [
-  '- B5 (pantothenic acid): part of {{CoA}} &amp; ACP · deficiency rare (experimentally "burning foot syndrome")',
+  '- B5 (pantothenic acid):\n- part of {{CoA}} &amp; ACP\n- deficiency rare (experimentally "burning foot syndrome")',
   '- {{B6}} (pyridoxine → {{PLP}}): transamination (ALT/AST), {{ALA synthase}} (heme), glutamate decarboxylase (GABA), Trp→B3',
   '> {{Isoniazid}} (TB drug) forms hydrazone with pyridoxal → B6 deficiency → peripheral neuropathy (burning feet), {{sideroblastic}} microcytic anemia, seizures',
-  '- {{B7}} (biotin): CO₂ carrier for ACC, pyruvate carboxylase, propionyl-CoA carboxylase · raw egg white {{avidin}} induces deficiency'
+  '- {{B7}} (biotin):\n- CO₂ carrier for ACC, pyruvate carboxylase, propionyl-CoA carboxylase\n- raw egg white {{avidin}} induces deficiency'
 ]);
 S_('W-C5', [
   '- {{Folate}} (B9): reduced twice by {{DHFR}} → active THF (one-carbon carrier for dTMP, purines, Ser↔Gly, His→Glu, Met)',
@@ -432,7 +453,7 @@ S_('W-C5', [
 S_('W-C6', [
   '- Both B9 &amp; B12 defects impair DNA synthesis → {{MCV &gt; 100 fL}} + {{hypersegmented}} neutrophils + ↑ homocysteine + ↑ FIGLU',
   '- ONLY {{B12}} is cofactor for {{methylmalonyl-CoA mutase}} → ↑ {{methylmalonic acid}} (MMA) + neurologic degeneration',
-  '- {{Folate}} deficiency: normal MMA + NO neurologic symptoms · defective methyl/one-carbon transfer',
+  '- {{Folate}} deficiency:\n- normal MMA + NO neurologic symptoms\n- defective methyl/one-carbon transfer',
   '- {{B6}} deficiency: impaired heme synthesis → microcytic hypochromic anemia (normal/high serum Fe)',
   '---',
   '@flow:anemia'
@@ -453,7 +474,8 @@ S_('F-C1', [
   '- Bile/drugs: {{cholestasis}} (↓ bile salts), {{orlistat}} (lipase inhibitor), mineral oil'
 ]);
 S_('F-C2', [
-  '- Plant {{β-carotene}} (provitamin, cleaved by dioxygenase — absent in cats) · animal {{retinol}} (stored in liver as retinyl palmitate, carried by RBP)',
+  '- Plant {{β-carotene}} (provitamin, cleaved by dioxygenase — absent in cats)',
+  '- Animal {{retinol}} (stored in liver as retinyl palmitate, carried by RBP)',
   '> Visual cycle: light hits rhodopsin → {{11-cis retinal}} isomerizes to {{all-trans retinal}} → nerve impulse',
   '> Regeneration: {{RPE65}} isomerase converts all-trans back to the cis isomer',
   '! Isomerase mutation or Vitamin A deficiency → low cis-retinal → {{night blindness}} (retinoic acid CANNOT reverse this)'
@@ -461,11 +483,14 @@ S_('F-C2', [
 S_('F-C3', [
   '> Retinol → retinal → {{retinoic acid}} (RA, irreversible) → binds nuclear {{RAR/RXR}} → gene expression for development &amp; epithelial differentiation',
   '> Lack of RA → mucus/ciliated epithelia undergo {{squamous metaplasia}} (hard, dry keratin):',
-  '- Cornea = {{keratomalacia}} · Conjunctiva = {{Bitot’s spot}} (foamy patches) · Airway = infections · Skin = follicular keratosis',
+  '- Cornea = {{keratomalacia}}',
+  '- Conjunctiva = {{Bitot’s spot}} (foamy patches)',
+  '- Airway = infections',
+  '- Skin = follicular keratosis',
   '> {{Isotretinoin}} (13-cis RA): triggers p53/caspase apoptosis in {{sebocytes}} (acne Rx) AND {{neural crest}} cells → severe teratogenicity'
 ]);
 S_('F-C4', [
-  '- Sources: skin 7-dehydrocholesterol + {{UVB sunlight}} → D₃ (cholecalciferol) · plant D₂ · fish liver oil, dairy',
+  '- Sources:\n- skin 7-dehydrocholesterol + {{UVB sunlight}} → D₃ (cholecalciferol)\n- plant D₂\n- fish liver oil, dairy',
   '> Activation: liver {{25-hydroxylase}} → 25(OH)D → kidney {{1α-hydroxylase}} (stimulated by {{PTH}}) → active {{calcitriol}} (1,25(OH)₂D)',
   '> Gut action: active hormone + VDR → induces Ca²⁺ channels (TRPV5/6), calbindin-D, and PMCA → ↑ Ca²⁺ &amp; PO₄³⁻ absorption',
   '! Total {{nephrectomy}} / CKD abolishes renal activation → no active vitamin D → {{rickets}} (bowed legs in children) / {{osteomalacia}} (adults)'
@@ -473,7 +498,8 @@ S_('F-C4', [
 S_('F-C5', [
   '## Vitamin E (Tocopherol)',
   '- Membrane-embedded {{antioxidant}} → halts {{lipid peroxidation}} (rare deficiency in fat malabsorption → nerve/muscle damage)',
-  '## Vitamin K (Phylloquinone · green leafy veg + gut bacteria)',
+  '## Vitamin K (Phylloquinone)',
+  '- Sources: green leafy veg + gut bacteria',
   '> {{γ-Carboxylase}} activates clotting factors (II, VII, IX, X), oxidizing vitamin KH₂ → vitamin K epoxide',
   '> {{Epoxide reductase}} regenerates active {{reduced}} vitamin KH₂ → blocked by {{warfarin}} (bruising/bleeding; antidote = vitamin K)',
   '! Newborns get a Vitamin K shot (sterile gut, poor placental transfer) to prevent {{HDN}}'
@@ -481,7 +507,7 @@ S_('F-C5', [
 
 /* ---------- O · Organ Metabolism & Case Discussions ---------- */
 S_('O-C1', [
-  '- {{Fed}} (↑ insulin): ↑ glycogenesis, glycolysis, PPP, FA/TG synthesis · ↓ GNG, lipolysis',
+  '- {{Fed}} (↑ insulin):\n- ↑ glycogenesis, glycolysis, PPP, FA/TG synthesis\n- ↓ GNG, lipolysis',
   '- {{Fasting}} (4–24 h, ↑ glucagon): hepatic glycogenolysis → early GNG; adipose HSL releases FFA + glycerol',
   '- {{Starvation days 1–3}}: glycogen exhausted (after ~1 day); hepatic + renal GNG from lactate, Ala, glycerol; muscle switches to FFA',
   '- {{Starvation &gt; 3 days}} / ketogenic diet: hepatic β-oxidation &amp; {{ketogenesis}} surge → brain switches to {{ketone bodies}} (spares muscle protein)',
@@ -506,8 +532,8 @@ S_('O-C3', [
 S_('O-C4', [
   '> {{Von Gierke}} (GSD Ia): hepatic {{glucose-6-phosphatase}} deficiency → blocks final exit of BOTH glycogenolysis &amp; GNG',
   '- Clinical: doll-like face, massive {{hepatomegaly}} (glycogen + lipid droplets), severe fasting {{hypoglycemia}}',
-  '> Trapped G6P overflows 3 ways: glycolysis → {{lactic acidosis}} · acetyl-CoA/G3P → {{hyperlipidemia}} · PPP → ↑ PRPP → ↑ purines → {{hyperuricemia}}',
-  '! Rx: frequent high-carb feeds + uncooked {{cornstarch}} · AVOID sucrose, fructose, and galactose (feed G6P without giving free glucose)'
+  '> Trapped G6P overflows 3 ways:\n- glycolysis → {{lactic acidosis}}\n- acetyl-CoA/G3P → {{hyperlipidemia}}\n- PPP → ↑ PRPP → ↑ purines → {{hyperuricemia}}',
+  '! Rx:\n- frequent high-carb feeds + uncooked {{cornstarch}}\n- AVOID sucrose, fructose, and galactose (feed G6P without giving free glucose)'
 ]);
 S_('O-C5', [
   '> {{OTCD}} (X-linked, step 2 of urea cycle): blocks mitochondrial condensation of carbamoyl-P + ornithine',
