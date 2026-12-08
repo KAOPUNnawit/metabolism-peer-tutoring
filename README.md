@@ -8,8 +8,8 @@ Question-first peer-tutoring material for **3050108 Cell Biology & Medical Bioch
 |---|---|
 | **Student deck** (shown in the video) | https://kaopunnawit.github.io/metabolism-peer-tutoring/student.html |
 | **Tutor deck** (second screen: answers, Thai notes, script) | https://kaopunnawit.github.io/metabolism-peer-tutoring/tutor.html |
-| **AC-based learning PDF** (blanks empty, answers at the back) | https://kaopunnawit.github.io/metabolism-peer-tutoring/metabolism-part2-ac-based-learning.pdf?v=d91e8086 |
-| **Tutor PDF** (every blank, answer, SAY line and tutor note revealed) | https://kaopunnawit.github.io/metabolism-peer-tutoring/metabolism-part2-tutor.pdf?v=992e9877 |
+| **AC-based learning PDF** (blanks empty, answers at the back) | https://kaopunnawit.github.io/metabolism-peer-tutoring/metabolism-part2-ac-based-learning.pdf?v=352e9ef9 |
+| **Tutor PDF** (every blank, answer, SAY line and tutor note revealed) | https://kaopunnawit.github.io/metabolism-peer-tutoring/metabolism-part2-tutor.pdf?v=e937313b |
 
 Open the student and tutor decks in the same browser and tick *Follow student* in the tutor deck: it jumps to whatever card the student deck shows.
 
@@ -43,7 +43,7 @@ The problems come from the **past papers**, treated as one exam pool: **AC75–7
 
 - **`student.html`** (also `index.html`, `dist/deck.html`): Present and Browse modes, *Core only* filter, cloze blanks on every concept card (`Space` = next blank, `Enter` = all, `R` = hide, click a blank to flip it), click an option to check the answer, click a figure to zoom, `L` opens the Thai explanation, `B` toggles Browse. Swipe on phones.
 - **`tutor.html`** (also `dist/notes.html`): the same cards with every answer and blank revealed, Thai bullets, a SAY line on each concept card and core question, the 5-video recording plan on the start card, an "Understand it: the 80%" summary on each section card, and Thai tutor notes beyond the slides.
-- **`metabolism-part2-ac-based-learning.pdf`** (AC-based learning): A4 portrait. Cover with live QR codes and real TOC page numbers; each concept on one page with empty numbered blanks and every lecture slide shown open (even those that give the blanks away), followed by its two-column quiz (no answers); answer key with Thai explanations, numbered blank answers, and Thai concept summaries at the back. Both decks show the PDF page of each card (*PDF p. N*).
+- **`metabolism-part2-ac-based-learning.pdf`** (AC-based learning): A4 portrait. Cover with live QR codes, a Thai how-to note and real TOC page numbers; each concept on one page with empty numbered blanks and every lecture slide shown open (even those that give the blanks away), followed by its two-column quiz (no answers); answer key with Thai explanations, numbered blank answers, and Thai concept summaries at the back. Both decks show the PDF page of each card (*PDF p. N*).
 - **`metabolism-part2-tutor.pdf`** (Tutor guide, `node print.js --tutor`): cover with the video plan, a section intro page (Thai big picture, opening SAY, exam traps, the 80%), then every concept with its blanks filled in, Thai key points, SAY line and tutor notes, and its quiz with the answers, Thai bullets and SAY lines in place.
 - **Figures** are whole handout slides rendered at 2× (`tools/slides.py`), never crops: open them full size by clicking in the decks, or pinch-zoom in the PDFs (embedded at full pixel size). In the PDFs every slide stays at least 80 mm wide.
 - **Reset progress** (student deck bar): revealed blanks, answers and your place are kept in the browser; this button clears them all.
